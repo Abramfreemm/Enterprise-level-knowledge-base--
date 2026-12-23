@@ -1,0 +1,23 @@
+{
+  "id": "BD-02",
+  "title": "投标合规自查：否决投标与串标风险扫描",
+  "role": "bd",
+  "role_name": "招投标/商务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "否决投标",
+    "串标认定",
+    "合规扫描",
+    "投标保证金"
+  ],
+  "hook": "每份投标文件都盖了章 · 却没人在交标前逐条过一遍串标认定情形",
+  "slug": "tender-compliance-check",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

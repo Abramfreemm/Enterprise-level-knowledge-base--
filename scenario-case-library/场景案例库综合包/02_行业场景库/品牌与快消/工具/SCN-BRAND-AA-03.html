@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法规变更影响面筛查器 · 法规变更只推相关 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../01_演示主站/scenario/SCN-BRAND-AA-03.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_本月法规更新_全量.xlsx</td><td>中检院 + 国家药监局 + 海关总署本月发布的法规更新全量 —— 共 47 条</td><td></td></tr><tr><td>02_澄澜在售SKU台账.xlsx</td><td>本集团在售的全量 SKU（个护线 + 食品线）—— 用于交叉匹配</td><td>商品部 · 每月维护</td></tr><tr><td>03_本月涉己法规影响表.xlsx</td><td>47 条更新逐条与 SKU 交叉后的命中表 —— 命中 3 条</td><td></td></tr><tr><td>04_法规变更处理台账.xlsx</td><td>历次法规变更的分派、处理、闭环记录</td><td>法规岗 · 滚动维护</td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>药监/市监/国标公开公告（网页抓取清单）（每月汇总的更新条目，含文号与生效日期）</li><li>本企业产品与备案台账（Excel）（法规专员维护的在售产品、备案号、功效宣称、原料清单）</li><li>在用标准与法规要点表（Excel）（现行有效版本清单，标注每条对应的生效日期）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">法规变更影响面筛查器</h1>
+  <div class="meta">AA-03 · 标准 · 自述评分 10.0 · 产品法规与标签合规</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">新规名称</label><input type="text" data-k="reg" value="DEMO-化妆品标签新规"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">在售产品数</label><input type="number" data-k="products" value="120" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">命中关键词产品数</label><input type="number" data-k="affected" value="18" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">合规截止天数</label><input type="number" data-k="deadline" value="90" step="any"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：截止 ≤30 天 = 紧急；影响面 = 命中产品 ÷ 在售产品；生成按紧急度排序的推送清单。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 变更识别 · 上月公告与现行版本比对</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">文号、版本号、生效日期三项对齐，识别「新发布、修订、废止、过渡期临近」四类状态</span></div><div class="item"><span class="k">第2步 影响面筛查 · 台账对碰</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">每条变更比对产品台账：涉及哪些产品、哪些原料、哪些宣称；无关的过滤掉，只留有影响的</span></div><div class="item"><span class="k">第3步 紧迫度分级 · 生效日期倒推</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">按生效日期与整改工作量倒推，分「立即行动」「本季度内」「过渡期内」「仅知悉」四级</span></div><div class="item"><span class="k">第4步 动作建议 · 每条变更配一个具体动作</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">改标签、改宣称、补检测、更新台账——写明改哪份文件、谁负责、几号前、拿什么验收</span></div><div class="item"><span class="k">第5步 简报与台账回写 · 生成月度简报并登记待办</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">简报带文号与原文链接；台账新增「变更处理」页签，处理完由人勾销</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">每月初出上月法规简报；药监、市监、国标委的更新不定期，一旦遗漏，下一次知道的时候往往是客诉或协查函先到。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>韶山案的本质是细则 2023 年更新、标签 2025 年仍未改——不是企业不配合，是没有人盯得住所有标准的生效节奏<div class="hint">依据：韶山标签案：产品合格、原料合规，只因新细则要求的「胶原蛋白肠衣」未同步改标签被举报，货值 2868 元，立案、召回、跨五个月调查</div></li><li>法规岗在一人多岗下更新频率最低：台账半年不更新是常态，出事才发现<div class="hint">依据：食品论坛自述：小食品公司质量经理离职后从生产部选人顶替，化验员刚毕业自己摸索，品控一人管原料标准+工艺+成品+客诉</div></li><li>「首违不罚」的前提是能自查自纠——主动发现并改正才有从轻空间，等监管函到了再改就没有这个待遇<div class="hint">依据：韶山标签案：产品合格、原料合规，只因新细则要求的「胶原蛋白肠衣」未同步改标签被举报，货值 2868 元，立案、召回、跨五个月调查</div></li><li>微信群转发的话术也算宣传：京山案靠朋友圈与群发内容认定虚假功效宣传，罚 198 万——一线根本不知道哪些说法已入禁区<div class="hint">依据：京山案：微信群与朋友圈转发的祛斑美白抗衰话术被认定虚假功效宣传，罚 198 万元——日常转发的话术也是宣传</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>对外报送与备案由法规负责人执行（我方设计·非原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/reg-radar.html" target="_blank">腾讯场景库 · AA-03 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var ratio=num('products')?num('affected')/num('products')*100:0;
+  var urg=num('deadline')<=30?'紧急':'常规';
+  $('#result').innerHTML=row('影响面',pct(ratio))+row('紧急度',urg,urg==='紧急'?'v-red':'')+row('截止天数',num('deadline'));
+}
+
+
+function doExport(){
+  var name='SCN-BRAND-AA-03_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

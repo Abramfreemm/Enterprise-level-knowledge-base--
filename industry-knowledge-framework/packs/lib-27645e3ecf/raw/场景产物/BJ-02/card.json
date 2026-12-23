@@ -1,0 +1,23 @@
+{
+  "id": "BJ-02",
+  "title": "报价底线成本核算",
+  "role": "bj",
+  "role_name": "接单报价",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "成本联动",
+    "账期折算",
+    "低价拦截",
+    "留痕"
+  ],
+  "hook": "报出去的价客户满意了，公司亏了钱自己都不知道 · 报价单上根本没有「成本」这一栏",
+  "slug": "quote-cost-floor",
+  "has_case": true,
+  "library": "港航机场与轨道交通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Dv4aSqGXW0M41nCXo0qcFp"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "PO-02",
+  "title": "基于本行台账的贷后检查报告 —— 数据自动填充，消灭只改日期的雷同报告",
+  "role": "po",
+  "role_name": "放款与贷后管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2.5,
+  "tags": [
+    "台账驱动生成",
+    "流水分析",
+    "报告生成",
+    "证据引用"
+  ],
+  "hook": "贷后检查报告人人都在写 · 审计局的原话是「套用模板」",
+  "slug": "postloan-check-report",
+  "has_case": true,
+  "library": "银行场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZmFMYgh6tOecWzRaXE48qZ"
+}

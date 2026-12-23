@@ -1,0 +1,23 @@
+{
+  "id": "FR-02",
+  "title": "生鲜订货参考单（解释型）",
+  "role": "fr",
+  "role_name": "生鲜与损耗管理（生鲜主管/生鲜采购）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "订货参考",
+    "可解释建议",
+    "人拍板卡点",
+    "异常修正"
+  ],
+  "hook": "系统推荐的订货量店长从来不看 · 因为它不知道明天小学开学、不知道隔壁街拆迁、也不知道上周那批虾是谁家发的",
+  "slug": "fresh-order-advisor",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

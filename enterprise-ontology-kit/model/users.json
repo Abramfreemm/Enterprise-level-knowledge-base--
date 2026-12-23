@@ -1,0 +1,14 @@
+{
+  "E001": {"roles": ["sales_director"], "purpose": "销售管理"},
+  "E002": {"roles": ["sales_manager"], "purpose": "客户订单跟进"},
+  "E003": {"roles": ["supply_chain_analyst"], "purpose": "供应风险分析"},
+  "E004": {"roles": ["production_manager"], "purpose": "生产排程审批"},
+  "E005": {"roles": ["finance_analyst"], "purpose": "成本与订单金额分析"},
+  "E006": {"roles": ["it_knowledge_engineer"], "purpose": "知识库建设"},
+  "E007": {"roles": ["supply_chain_director"], "purpose": "供应链管理"},
+  "E008": {"roles": ["production_director"], "purpose": "生产管理"},
+  "E009": {"roles": ["finance_director"], "purpose": "财务管理"},
+  "E010": {"roles": ["it_director"], "purpose": "IT 管理"},
+  "E011": {"roles": ["hr_manager"], "purpose": "人力资源管理"},
+  "E012": {"roles": ["quality_owner"], "purpose": "质量评审"}
+}

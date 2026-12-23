@@ -1,0 +1,23 @@
+{
+  "id": "BB-02",
+  "title": "设备台账账实核对与检维修计划编制",
+  "role": "bb",
+  "role_name": "检修与设备管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "账实核对",
+    "备件齐套",
+    "检维修计划",
+    "重复报修"
+  ],
+  "hook": "台账上备件有 4 套、货架上是 0 套 · 同一台调压箱两年修了 5 次，每次都当新设备修",
+  "slug": "asset-ledger",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

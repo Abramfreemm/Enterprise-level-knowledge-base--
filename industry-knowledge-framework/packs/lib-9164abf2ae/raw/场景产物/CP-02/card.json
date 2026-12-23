@@ -1,0 +1,22 @@
+{
+  "id": "CP-02",
+  "title": "基于历史口径的投诉答复函初稿 —— 三要素齐全、口径有出处",
+  "role": "cp",
+  "role_name": "消费者权益保护专员",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "历史口径复用",
+    "文书生成",
+    "法规引用"
+  ],
+  "hook": "答复函看着是一封信 · 实际是监管评价里「纠纷化解」的计分题",
+  "slug": "complaint-reply-draft",
+  "has_case": true,
+  "library": "银行场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZmFMYgh6tOecWzRaXE48qZ"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "SO-01",
+  "title": "停滞商机识别与唤醒清单",
+  "role": "so",
+  "role_name": "销售运营与复盘",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "客观痕迹",
+    "实质互动",
+    "停滞归因",
+    "不用填的概率"
+  ],
+  "hook": "Pipeline 上写着推进中 · 最后一次实质互动是四个半月前",
+  "slug": "stalled-deal-detection",
+  "has_case": true
+}

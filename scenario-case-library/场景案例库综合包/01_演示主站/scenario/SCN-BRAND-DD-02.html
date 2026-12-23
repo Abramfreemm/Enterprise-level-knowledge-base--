@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>差评信号当天处置 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-BRAND.html">品牌与快消</a><span>›</span><a href="../role/BRAND-BRAND-care.html">消费者服务与质量协同</a>差评信号当天处置</div><div class="wrap"><div class="detail-hd">
+<div class="id" style="font-family:monospace;color:#0052D9;font-size:12px">SCN-BRAND-DD-02 · DD-02</div>
+<h1>差评信号当天处置</h1>
+<div class="hook">每天上午各平台评分与差评增量要看；「味道变了」「用了刺痛」这类词一旦形成趋势就是批次或配方的早期信号——等客服工单汇总上来至少晚一周。</div>
+<div><span class="tag">品牌与快消</span><span class="tag">消费者服务与质量协同</span><span class="tag">S标准</span><span class="tag">差评监测</span><span class="tag">信号分级</span><span class="tag">早期预警</span></div>
+<div class="kv"><span>级别 <b>标准</b></span><span>自述评分 <b>9.6</b></span><span>角色 <b>消费者服务与质量协同</b></span><span>工具形态 <b>monitor</b></span></div>
+</div>
+
+<div class="panel" style="border:2px solid #0052D9;padding:18px 22px">
+<h2 style="margin-bottom:8px">▶ 现在就演示：差评信号预警器</h2>
+<div style="font-size:12px;color:#4E5969;margin-bottom:10px">差评聚集三周才被看见？把信号按天分级，当天处置。</div>
+<div style="background:#FFF7E6;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400E;margin-bottom:12px">
+演示数据已预填，点「开始计算 / 判定」即可看结果 · 交互工具为我方设计 · 非腾讯原文 · 全部为虚构演示设定</div>
+<iframe class="tool-embed" src="../tools/SCN-BRAND-DD-02.html" loading="eager" scrolling="yes" style="height:720px;margin-top:6px"></iframe>
+<div style="margin-top:10px"><a class="btn" href="../tools/SCN-BRAND-DD-02.html" target="_blank">在新窗口打开完整工具 →</a></div>
+</div>
+
+<div class="panel"><h2>一、这件事现在什么样（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 场景引入页</div>
+<div style="font-size:13px;line-height:1.8;margin-bottom:14px">每天上午各平台评分与差评增量要看；「味道变了」「用了刺痛」这类词一旦形成趋势就是批次或配方的早期信号——等客服工单汇总上来至少晚一周。</div>
+<div class="sec-title" style="font-size:14px;margin:18px 0 8px">痛点 · 每条都有出处</div><div class="pain">差评聚集的信号第一周就在评论区里，人工汇总到决策层至少晚两周——错过最佳处理窗口<div class="ev">依据：品牌方 AI 应用调研：人工调研样本不超过两千条而平台评论是十万级；国内快消新品平均上市成功率仅 17%、约 62% 研发预算浪费在错误方向</div></div><div class="pain">头部舆情服务按年收费，中小品牌买不起，负面声音靠人工刷：晚上刷、白天忙、节假日真空——一人五职没有专人盯<div class="ev">依据：凯欣粮油市场产品经理 JD：产品策划 + 推广执行 + 公众号/视频号运营 + 软文撰写 + 图文编辑，一人五职</div></div><div class="pain">竞品与口碑的人工盯守「白天采集、晚上整理」，口径不统一、节假日一漏看信号就断档<div class="ev">依据：竞品与口碑的人工盯守「白天采集、晚上整理」，口径不统一、节假日一漏看信号就断档</div></div><div class="pain">口碑危机的爆发路径往往从评论区到社媒发酵再到监管介入——日常转发的话术也是宣传，最早的违法内容就藏在那里<div class="ev">依据：京山案：微信群与朋友圈转发的祛斑美白抗衰话术被认定虚假功效宣传，罚 198 万元——日常转发的话术也是宣传</div></div></div>
+
+<div class="panel"><h2>二、执行闭环 5 步（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 每一步产出都是下一步输入</div>
+<div class="steps"><div class="step"><b>增量监测 · 每日差评与评分变化</b><div class="d">各 SKU 差评量、评分、关键词增量日对日比较；环比与 7 日基线双口径</div></div><div class="step"><b>信号识别 · 增速异常的词与 SKU</b><div class="d">差评关键词周增速超过阈值的触发信号；过滤职业差评与竞品攻击的可疑模式（同格式、新账号聚集）</div></div><div class="step"><b>归因关联 · 信号对上批次与配方版本</b><div class="d">异常词与批次、配方版本、渠道关联——判断是产品问题、物流问题还是预期管理问题</div></div><div class="step"><b>分级与派发 · 按烈度定级并派到人</b><div class="d">三级：今日处理（评分保卫）、本周排查（关联 DD-01 批次信号）、仅记录；每级写明给谁</div></div><div class="step"><b>处置留痕 · 回复与处理结果回写</b><div class="d">已处理信号闭环留档，成为明日基线的一部分</div></div></div></div>
+
+<div class="panel"><h2>三、要准备什么（页面原文）</h2><div class="pain">· 四平台评论与评分增量（每日导出 CSV）（运营每日例行导出——数据的获取动作已经存在，只是没人天天分析）</div><div class="pain">· 产品与批次对照表（Excel）（SKU 与批次、配方版本的对应关系——归因要用）</div><div class="pain">· 历史危机记录（docx）（过往差评危机与处理复盘，含当时的信号时间线）</div></div>
+
+<div class="panel"><h2>四、会产出什么（页面原文）</h2><div class="deliver"><div class="d"><div class="kind">可派发清单</div><b>差评预警日报.xlsx</b><div style="font-size:12px;color:#4E5969">每日 · 信号分级 · 派发到人</div></div><div class="d"><div class="kind">可派发清单</div><b>信号归因底稿.xlsx</b><div style="font-size:12px;color:#4E5969">信号×批次×渠道关联证据 · 供排查引用</div></div><div class="d"><div class="kind">可派发清单</div><b>处置留痕台账.xlsx</b><div style="font-size:12px;color:#4E5969">闭环记录 · 处理结果与基线更新</div></div></div>
+<div style="margin-top:16px;font-size:12px;color:#4E5969">不承诺：不做删评与控评——预警只到「信号、归因、建议动作」；删评申诉、公开回应的话术由品牌与法务决定，危机公关声明一律不代写。</div></div>
+
+<div class="panel"><h2>五、可以直接复制的提示词（页面原文）</h2>
+<div class="prompt-box">每天的评论增量你盯着，差评里什么词在变多、哪个商品评分在掉，当天就报。 慢的、不爆发但一直爬的信号也要抓，别只看暴涨。 怎么回复、要不要公开回应，我不让你定，把信号和归因给到人就行。 阈值与可疑模式规则在能力包里。现场只需要说「今天的差评监测跑了吗」。</div>
+<button class="btn" onclick="copyPrompt(this)">复制提示词</button></div>
+
+<div class="panel"><h2>六、人工审批边界</h2>
+<div class="approval"><b>AI 做：</b>跨源读取、逐项核对、生成结论与清单（页面原文闭环步骤）<br><b>人决定：</b>最终准入、改价、停播、赔付与对外承诺（页面原文不承诺清单）<br><b>审批点：</b>正式件签批栏留空，由责任人签署（页面原文）<br><b>工具边界（我方设计）：</b>处置动作由消费者服务负责人决定（我方设计·非原文）。</div></div>
+
+<div class="panel"><h2>七、现场可能被问到的问题（页面原文）</h2><div class="pain"><b>能防住职业差评和恶意攻击吗？</b><div class="ev">能识别可疑模式（同格式、新账号聚集）并单独分组，但判定与申诉要人来——机器只给证据。</div></div><div class="pain"><b>警报会不会太频繁？</b><div class="ev">阈值按自家基线自适应；「仅记录」级的信号不推送，只进台账——宁可安静，不能狼来了。</div></div><div class="pain"><b>社媒上的呢？</b><div class="ev">本场景盯的是自家阵地（店铺评论与评分）。全网社情是舆情服务的领域，边界写在限制里。</div></div><div class="pain"><b>想回顾完整案例？</b><div class="ev">返回场景引入页，可查看完整案例背景、演示步骤与提示词</div></div></div>
+
+<div class="panel"><h2>来源核对</h2>
+<div style="font-size:12px;line-height:2">
+<div>· 场景引入原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/review-alert.html" target="_blank">点开核对</a></div>
+<div>· Live Demo 原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/live-demos/review-alert.html" target="_blank">点开核对</a></div>
+<div>· 最大差异点（页面原文）：</div>
+</div></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

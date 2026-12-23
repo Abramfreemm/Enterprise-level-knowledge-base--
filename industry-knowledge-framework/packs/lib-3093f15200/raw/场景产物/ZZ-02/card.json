@@ -1,0 +1,23 @@
+{
+  "id": "ZZ-02",
+  "title": "竣工验收备案与产权登记资料清单",
+  "role": "zz",
+  "role_name": "证照/合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "竣工验收备案",
+    "产权登记",
+    "首次登记",
+    "转移登记"
+  ],
+  "hook": "竣工验收备案表堆了一抽屉 · 产权登记却卡在首次登记这一步",
+  "slug": "completion-record-filing",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

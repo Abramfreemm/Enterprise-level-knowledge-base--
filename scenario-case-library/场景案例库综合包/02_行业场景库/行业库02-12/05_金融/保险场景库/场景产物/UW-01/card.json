@@ -1,0 +1,23 @@
+{
+  "id": "UW-01",
+  "title": "多源核保资料汇编 —— 体检报告病历问卷进、一页可签核摘要出",
+  "role": "uw",
+  "role_name": "核保",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "非结构化阅读",
+    "跨源整合",
+    "医学要点提取",
+    "汇编摘要"
+  ],
+  "hook": "自核率 99% 之后，剩下的人工件全是硬骨头 · 材料在五个地方，核保员只有一双眼睛",
+  "slug": "med-record-digest",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

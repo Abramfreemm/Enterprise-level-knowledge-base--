@@ -1,0 +1,22 @@
+{
+  "id": "JX-02",
+  "title": "教学检查材料清单核对 —— 期初检查的五类材料、96 位老师，缺谁的、缺哪份，名单先出来",
+  "role": "jx",
+  "role_name": "教学运行与考务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "13.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "清单核对",
+    "催收台账",
+    "材料归档"
+  ],
+  "hook": "期初教学检查年年查五类材料 · 查完的整改名单从来赶不上补交的截止日",
+  "slug": "teaching-inspection-checklist",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

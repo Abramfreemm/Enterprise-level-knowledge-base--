@@ -1,0 +1,23 @@
+{
+  "id": "KC-02",
+  "title": "基于历届教案与本班学情的教案初稿 —— 通用工具写的是哪所学校都能用的教案，这份用的是本课程三年讲义和上学期失分点",
+  "role": "kc",
+  "role_name": "课堂质量与建设",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "数据驱动生成",
+    "私有语料",
+    "学情对齐",
+    "差异化版本"
+  ],
+  "hook": "「AI 备课」是国家平台都上了的免费功能 · 但通用教案和你的课、你的班没有关系",
+  "slug": "data-driven-lesson-plan",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-CE-01",
+  "title": "规格书需求比对器",
+  "industry": "消费电子 / 家电 / 通信",
+  "customer": "TCL",
+  "customer_industry": "电子制造",
+  "scene_original": "规格书×需求比对",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "diagnostic",
+  "tool_logic": "版本不一致或冲突>0 需澄清；未覆盖需求>0 列缺项；输出比对清单",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "比对清单",
+    "澄清项",
+    "确认栏"
+  ]
+}

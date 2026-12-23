@@ -1,0 +1,21 @@
+{
+  "id": "AM-02",
+  "title": "盘点差异归因与盘点报告生成",
+  "role": "am",
+  "role_name": "资产与空间管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "差异归因",
+    "佐证线索",
+    "责任部门",
+    "可上会"
+  ],
+  "hook": "盘完了，差了 27 台 · 报告里那一栏「差异原因」，最后往往是随便解释",
+  "slug": "stocktake-variance",
+  "has_case": true
+}

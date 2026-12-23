@@ -1,0 +1,23 @@
+{
+  "id": "DW-01",
+  "title": "代维服务月报 —— 被甲方点名「月报质量不高」之后",
+  "role": "dw",
+  "role_name": "代维与考核结算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "模板生成",
+    "跨源取数",
+    "口径核对",
+    "留证归档"
+  ],
+  "hook": "工单都在系统里躺着 · 月报却是月底熬夜手写的",
+  "slug": "maintainer-monthly-report",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

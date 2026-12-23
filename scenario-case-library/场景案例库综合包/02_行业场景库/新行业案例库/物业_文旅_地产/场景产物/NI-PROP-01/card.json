@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-PROP-01",
+  "title": "极速工单分派器",
+  "industry": "物业 / 文旅 / 地产",
+  "customer": "金碧物业",
+  "customer_industry": "物业管理 · 综合物业服务集团",
+  "scene_original": "极速工单、智慧收费、行业 Skills 沉淀（物业领域首套）",
+  "value_original": "一线高频动作→自然语言作业；经营统计 20-30min→5min 内",
+  "scale_original": "工单 120 秒→3 秒 · 效率提升 80%+",
+  "quote_original": "「从填很多表到聊几句天，从人找功能到功能找人」",
+  "tool_type": "diagnostic",
+  "tool_logic": "紧急度≥4 优先派单；积压>15 触发增援；按区域+类型给出派单建议",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "派单优先级",
+    "增援提示",
+    "统计口径"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "HP-02",
+  "title": "达人合作履约证据包",
+  "role": "hp",
+  "role_name": "货品与商务履约负责人",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "达人履约",
+    "合同抽取",
+    "样品追踪",
+    "佣金对账"
+  ],
+  "hook": "平台显示样品已签收 · 合同要求的口播、挂车、授权和回传仍有 4 项没证据",
+  "slug": "creator-fulfillment-evidence",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

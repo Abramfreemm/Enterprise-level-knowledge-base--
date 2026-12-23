@@ -1,0 +1,23 @@
+{
+  "id": "AM-03",
+  "title": "入驻驳回意见书 —— 驳回不知原因，商家改三遍就走了",
+  "role": "am",
+  "role_name": "商家准入与资质合规",
+  "tier": "S标准",
+  "truth": "T2+T4",
+  "score": "9.0",
+  "pain_v": 3,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "驳回说明",
+    "商家体验",
+    "转化留存",
+    "规则透明"
+  ],
+  "hook": "「驳回后不知原因、反复修改资料耗时」是商家入驻流失主因 · 审核员没人写细说明",
+  "slug": "admission-rejection-letter",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

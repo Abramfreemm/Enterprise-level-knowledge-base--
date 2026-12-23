@@ -1,0 +1,21 @@
+{
+  "id": "DL-03",
+  "title": "催收证据链完整性体检",
+  "role": "dl",
+  "role_name": "应收账款与时效抢救",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "五环证据链",
+    "签收缺口",
+    "对账签章",
+    "白皮书败因"
+  ],
+  "hook": "官司还没打 · 输赢已经定了 —— 输在两年前送货时没让对方签的那张签收单",
+  "slug": "evidence-chain-audit",
+  "has_case": true
+}

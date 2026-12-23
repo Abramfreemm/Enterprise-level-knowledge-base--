@@ -1,0 +1,23 @@
+{
+  "id": "FS-01",
+  "title": "多语言客诉差评与 Chargeback 抗辩",
+  "role": "fs",
+  "role_name": "履约与售后",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "多语言客服",
+    "差评应对",
+    "Chargeback 抗辩",
+    "账户健康"
+  ],
+  "hook": "一条差评十分钟就能回 · 但回错措辞可能被判操纵评论，回慢了 A-to-Z 直接扣钱",
+  "slug": "review-chargeback-response",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

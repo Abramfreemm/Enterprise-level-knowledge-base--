@@ -1,0 +1,24 @@
+{
+  "id": "VD-02",
+  "title": "电商主图与详情页生成（数据驱动版）",
+  "role": "vd",
+  "role_name": "视觉制作",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "电商主图",
+    "详情页",
+    "数据驱动",
+    "历史爆款",
+    "白底图"
+  ],
+  "hook": "客户第一问「AI 能做电商主图吗」· 答案取决于出图吃不吃得进你店铺的历史数据",
+  "slug": "ecom-image",
+  "has_case": true,
+  "library": "广告图片生成场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6UwmVsY30xrXGRzCw8CCFI"
+}

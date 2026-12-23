@@ -1,0 +1,23 @@
+{
+  "id": "DL-02",
+  "title": "实施日志归档与延期归因 —— 37 天延期，21 天是客户的、11 天是变更的、5 天认回来",
+  "role": "dl",
+  "role_name": "交付实施",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "实施日志",
+    "延期归因",
+    "证据链",
+    "周报"
+  ],
+  "hook": "延期罚金每周 0.5%-1%、上限合同额 10% · 归因错一天，都是真金白银",
+  "slug": "implementation-log-and-delay-attribution",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

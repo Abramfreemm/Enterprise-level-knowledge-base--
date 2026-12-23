@@ -1,0 +1,23 @@
+{
+  "id": "CT-02",
+  "title": "竣工结算争议预判与造价复核",
+  "role": "ct",
+  "role_name": "造价/成本",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "竣工结算",
+    "造价复核",
+    "争议预判",
+    "高估冒算"
+  ],
+  "hook": "结算书送审像开盲盒 · 争议点其实早就在合同和清单里写好了",
+  "slug": "settlement-dispute-check",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

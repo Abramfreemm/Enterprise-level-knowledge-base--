@@ -1,0 +1,23 @@
+{
+  "id": "RD-01",
+  "title": "舆情与持仓关联预警早报 —— 只看与我有关的那几条",
+  "role": "rd",
+  "role_name": "研究与信息岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "舆情映射",
+    "持仓关联",
+    "可溯源",
+    "高频入口"
+  ],
+  "hook": "通用舆情工具每天推几百条「行业动态」· 没一条告诉你哪条伤到你的重仓股",
+  "slug": "sentiment-holding-alert",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

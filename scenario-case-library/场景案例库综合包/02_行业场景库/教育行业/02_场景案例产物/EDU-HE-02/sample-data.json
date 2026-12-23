@@ -1,0 +1,31 @@
+{
+  "card_id": "EDU-HE-02",
+  "inputs": {
+    "teachers": {
+      "label": "教师人数",
+      "type": "number",
+      "demo_value": 96
+    },
+    "syllabus": {
+      "label": "大纲实交数",
+      "type": "number",
+      "demo_value": 90
+    },
+    "calendar": {
+      "label": "日历实交数",
+      "type": "number",
+      "demo_value": 84
+    },
+    "plan": {
+      "label": "教案实交数",
+      "type": "number",
+      "demo_value": 88
+    },
+    "analysis": {
+      "label": "成绩分析实交数",
+      "type": "number",
+      "demo_value": 76
+    }
+  },
+  "note": "演示数据均为虚构设定；数字以本单位试点实测为准。"
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多语言客诉与 Chargeback 抗辩器 · 多语言客诉差评与 Chargeback 抗辩 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../../01_演示主站/scenario/SCN-CROSS-FS-01.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_BX-500差评与站内信导出.xlsx</td><td>近期多语言差评与站内信，漏水与刀片松动为主</td><td>客服导出 · 每日</td></tr><tr><td>02_拒付订单支付与物流凭证.xlsx</td><td>发生拒付的订单支付、物流与沟通记录，抗辩成败全看这份齐不齐</td><td>散在支付后台/物流商/站内信 · 平时不成包</td></tr><tr><td>03_多语言话术模板库与合规红线.docx</td><td>道歉/补发/优惠券话术与不能诱导改评的红线</td><td>客服维护 · 相对稳定</td></tr><tr><td>04_账户健康指标.xlsx</td><td>当前账户健康关键指标，逼近红线</td><td></td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>BX-500 近期差评与站内信导出（多语言，漏水与刀片松动为主，含评分与买家）</li><li>发生拒付的订单支付与物流凭证（订单详情、物流签收证明、买家沟通记录（星标：抗辩成败全看这份齐不齐））</li><li>本店多语言话术模板库与合规红线（道歉/补发/优惠券话术，及不能诱导改评的红线）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">多语言客诉与 Chargeback 抗辩器</h1>
+  <div class="meta">FS-01 · 旗舰 · 自述评分 15.0 · 履约与售后</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">平台</label><input type="text" data-k="platform" value="DEMO-Amazon"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">语言</label><input type="text" data-k="lang" value="英文"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">客诉问题</label><textarea data-k="issue" rows="4" placeholder="演示设定">收到商品有划痕，要求退款</textarea><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">类型</label><input type="text" data-k="type" value="差评/Chargeback/A-to-Z"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：按平台规则生成合规回应；扫描操纵评论/承诺赔付等风险措辞并提示。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 要素校验 · 先判断这单拒付材料够不够抗辩</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">检查订单/物流签收/沟通记录是否齐；缺物流签收证明则抗辩胜率低，标出</span></div><div class="item"><span class="k">第2步 客诉归类 · 按语言与问题类型聚类</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">漏水/刀片/物流延误分类，统计各类占比，识别是否集中批次问题</span></div><div class="item"><span class="k">第3步 话术生成 · 多语言差评回复与退款话术</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">漏水类调用密封结构说明，给安抚 + 解决方案话术，逐条过合规红线</span></div><div class="item"><span class="k">第4步 抗辩拼装 · Chargeback 抗辩稿初稿</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">按平台要求结构拼装：交易凭证、物流签收、买家沟通，逐项对应拒付理由</span></div><div class="item"><span class="k">第5步 留证与签批 · 生成客诉处置台账</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">差评回复、退款话术、抗辩稿 + 账户健康影响测算一次生成，含审核栏</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">BX-500 因一批漏水集中来了差评和退款，其中一单买家发起了信用卡拒付（Chargeback），客服要在今天内出多语言的差评回复、退款话术，以及那单拒付的抗辩稿；回复既要安抚又不能踩「诱导改评」红线，抗辩稿要赶在平台时限前提交。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>多语言 7×24 客服人力扛不住，响应慢直接掉转化掉评分，接入 AI 客服后售前转化率可提升约 29%<div class="hint">依据：阿里国际 Aidge 官方：AliExpress Choice 接入 AI 客服后售前询盘转化率提升 29%，Chargeback 抗辩 Agent 平均把拒付抗辩成功率提升 15%</div></li><li>差评、A-to-Z、Chargeback 既扣钱又扣账户健康分，ODR 需<div class="hint">依据：亚马逊账户健康红线（卖家中心口径）：订单缺陷率 ODR 需 &lt;0.5%、迟发率 &lt;2.5%、取消率 &lt;1.5%，A-to-Z 与差评既扣钱又扣账户健康分</div></li><li>Chargeback 抗辩要基于订单支付、物流签收凭证快速拼一封抗辩信，赶平台时限，专业抗辩能把成功率提升约 15%<div class="hint">依据：阿里国际 Aidge 官方：AliExpress Choice 接入 AI 客服后售前询盘转化率提升 29%，Chargeback 抗辩 Agent 平均把拒付抗辩成功率提升 15%</div></li><li>差评回复措辞稍有不慎（提优惠券换好评）就命中操纵评论红线，反而更危险<div class="hint">依据：亚马逊卖家行为准则 G1801：Section 3 停用属合同层动作，涉及假冒/安全/欺诈/关联账号/KYC，冻结整个账户及资金；违规文案与操纵评论均在管辖范围</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>最终对外回应由客服负责人审核签发（页面原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/deep-dives/review-chargeback-response.html" target="_blank">腾讯场景库 · FS-01 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var reply='尊敬的客户，感谢您反馈【'+val('issue')+'】。我们已收到您的'+val('type')+'请求，将按'+val('platform')+'平台规则核实处理，并尽快给您答复。';
+  var risk=['操纵评论','承诺赔付','诱导好评'].filter(function(x){return reply.indexOf(x)>=0});
+  $('#result').innerHTML='<div style="font-size:13px;line-height:1.8;padding:10px;background:#fff;border-radius:6px">'+esc(reply)+'</div>'+row('措辞风险',risk.length?risk.join('、'):'未命中高风险词',risk.length?'v-red':'v-green');
+  LAST=reply;
+}
+
+
+function doExport(){
+  var name='SCN-CROSS-FS-01_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

@@ -1,0 +1,23 @@
+{
+  "id": "BJ-01",
+  "title": "即时询价报价",
+  "role": "bj",
+  "role_name": "接单报价",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "询价报价",
+    "运价台账",
+    "历史成交",
+    "底线价"
+  ],
+  "hook": "客户问价，业务员翻半天运价表再拍一个数 · 报价慢几分钟，单就进了别人口袋",
+  "slug": "instant-quote",
+  "has_case": true,
+  "library": "港航机场与轨道交通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Dv4aSqGXW0M41nCXo0qcFp"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "FS-02",
+  "title": "每日效期扫描与报废",
+  "role": "fs",
+  "role_name": "食安品控",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "效期预警",
+    "临期拦截",
+    "报废处置",
+    "每日台账"
+  ],
+  "hook": "后厨原料效期全在标签上 · 过期原料被做成餐品，一单罚5万起步，还可能是10倍货值",
+  "slug": "expiry-management",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

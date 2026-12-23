@@ -1,0 +1,24 @@
+{
+  "id": "4.1",
+  "title": "SOP 生成与校验",
+  "role": "discrete",
+  "role_name": "工艺工程（工艺）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "跨文件一致性校验",
+    "模糊表述扫描",
+    "依据版本追溯",
+    "历史异常闭环",
+    "升版包生成"
+  ],
+  "hook": "图纸和工艺卡都升版了 · 作业指导书还是四个月前那版",
+  "slug": "4.1-sop-gen",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "lib-212f3a41d1",
+  "name": "通信运营商场景库",
+  "group": "信息技术与互联网",
+  "version": "1.0.0",
+  "sceneCount": 12,
+  "roles": [
+    "代维与考核结算",
+    "客服与申诉处理",
+    "市场渠道与资费",
+    "政企客户与集采投标",
+    "网络质量优化",
+    "网络运维与割接"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/行业库02-12/02_信息技术与互联网/通信运营商场景库",
+  "digest": "85f616058325eda1158c645ad9ea4bd503e93402170aaf1d9c21573ce3e387b5",
+  "workbench": "工作台.html",
+  "sig": "QPpdBAa8iGDUQbgnSTy7SBw4iV7GEAyogohDYtS6gIA5WTwDRPLwhB2L7_Aaf1FEKkmdGk_B4kHfuOcA8VTJCA"
+}

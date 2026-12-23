@@ -1,0 +1,18 @@
+{
+  "id": "lib-7ecaec3c49",
+  "name": "教育企业场景库",
+  "group": "教育与科研",
+  "version": "1.0.0",
+  "sceneCount": 11,
+  "roles": [
+    "授课教师",
+    "教研与课程",
+    "班主任 / 学管",
+    "课程顾问"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/08_教育与科研/教育企业场景库",
+  "digest": "6f5aeaaa7e068ad4735d2807905da5df660814cb06f5477d62d1fd789b062ad1",
+  "workbench": "工作台.html",
+  "sig": "EGUUjI6eoBP62vI6GQXZ2YM3jVNhq8FXaDwvZBjhB1v9vc2LTvP_ncEbI-Hx93ErZ03RI6xz85cg1pijdFqmDQ"
+}

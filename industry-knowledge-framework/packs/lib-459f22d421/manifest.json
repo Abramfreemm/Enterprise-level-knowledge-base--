@@ -1,0 +1,18 @@
+{
+  "id": "lib-459f22d421",
+  "name": "半导体与电子信息",
+  "group": "制造业与工业",
+  "version": "1.0.0",
+  "sceneCount": 12,
+  "roles": [
+    "CAM 工程",
+    "品质与客诉工程",
+    "硬件研发与物料工程",
+    "良率与测试工程"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/制造业与工业/半导体与电子信息",
+  "digest": "fc0c8d180e2a03bca14891a73a2fb673fe7139351de76b0df3510b0e95a38b8e",
+  "workbench": "工作台.html",
+  "sig": "_Gza4cXsOidWsqyKuds6wV8Y8n7iugwcLuLVDdGipOLin30HkZpTBxRDCjMkba-7VcaXiyzZZAwzRl59BbBlDw"
+}

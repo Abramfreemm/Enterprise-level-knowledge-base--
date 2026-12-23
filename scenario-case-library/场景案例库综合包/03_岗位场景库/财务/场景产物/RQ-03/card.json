@@ -1,0 +1,21 @@
+{
+  "id": "RQ-03",
+  "title": "资金日报自动拼表",
+  "role": "rq",
+  "role_name": "资金与收付",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "6.0",
+  "pain_v": 4,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "多账户汇总",
+    "收款Top",
+    "现金流",
+    "日报"
+  ],
+  "hook": "老板每天早上问「账上还有多少钱」 · 出纳要从三家网银+微信截图里现凑",
+  "slug": "cash-daily-report",
+  "has_case": true
+}

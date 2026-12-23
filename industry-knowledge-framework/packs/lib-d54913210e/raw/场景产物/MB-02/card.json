@@ -1,0 +1,23 @@
+{
+  "id": "MB-02",
+  "title": "会员运营周报",
+  "role": "mb",
+  "role_name": "会员与社群运营（企划/会员运营）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "分层迁移",
+    "核销追踪",
+    "运营叙述",
+    "下周动作"
+  ],
+  "hook": "会员系统里 RFM 标签齐全 · 但没有一个人每周把它读成「这周该干什么」",
+  "slug": "member-weekly-report",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

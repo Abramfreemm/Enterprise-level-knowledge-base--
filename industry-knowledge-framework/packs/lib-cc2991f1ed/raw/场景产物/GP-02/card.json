@@ -1,0 +1,23 @@
+{
+  "id": "GP-02",
+  "title": "故障 RCA 复盘报告初稿 —— 合同给你的 24 小时，不该用来翻聊天记录",
+  "role": "gp",
+  "role_name": "智算集群运维（GPU 与高速网络）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "时间线重建",
+    "根因分析",
+    "SLA 举证",
+    "整改跟踪"
+  ],
+  "hook": "规范要求 24 小时内出 RCA · 现实是故障一处理完就冲进下一个火场",
+  "slug": "incident-rca-draft",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

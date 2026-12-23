@@ -1,0 +1,18 @@
+{
+  "id": "lib-41358ac957",
+  "name": "政法与公共安全场景库",
+  "group": "政务与公共事业",
+  "version": "1.0.0",
+  "sceneCount": 12,
+  "roles": [
+    "接警接访与受理分流",
+    "案卷质检与执法监督",
+    "社区矫正与人民调解",
+    "调查取证与文书制作"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/11_政务与公共事业/政法与公共安全场景库",
+  "digest": "b7a8e929bf8e57875f413cd03e996a340543771a66b9c54000b20b49e07602ae",
+  "workbench": "工作台.html",
+  "sig": "HipeJyLr7fRCWFomhHGZRLGDc0a6twNVVuRjsipTAkFSeYv5-nkOI6FWRB2don4ATaDkbx2oTBMpWGSFbPisCQ"
+}

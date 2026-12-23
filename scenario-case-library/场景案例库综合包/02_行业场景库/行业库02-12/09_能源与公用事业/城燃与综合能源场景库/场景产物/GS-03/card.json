@@ -1,0 +1,23 @@
+{
+  "id": "GS-03",
+  "title": "采暖季保供日报 —— 缺口测算、预警分级与压非保民执行留痕",
+  "role": "gs",
+  "role_name": "气源购销与保供调度",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "每日文书",
+    "缺口测算",
+    "预警分级",
+    "政府报备"
+  ],
+  "hook": "日报是政府文件形态每天都要报 · 全靠调度员手工从五个地方凑数凑了四个月",
+  "slug": "winter-supply-daily-report",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

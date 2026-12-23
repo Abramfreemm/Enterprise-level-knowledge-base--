@@ -1,0 +1,21 @@
+{
+  "id": "ER-05",
+  "title": "劳动仲裁举证资料包",
+  "role": "er",
+  "role_name": "员工关系与合同合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "举证责任倒置",
+    "证据链归集",
+    "缺口预警",
+    "应诉准备"
+  ],
+  "hook": "收到仲裁通知才发现 · 举证责任在公司这边，而记录一半在别人的电脑里",
+  "slug": "arbitration-evidence-pack",
+  "has_case": true
+}

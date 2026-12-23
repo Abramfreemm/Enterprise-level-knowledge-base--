@@ -1,0 +1,24 @@
+{
+  "id": "CC-02",
+  "title": "字幕与剧本定稿对照校对",
+  "role": "cc",
+  "role_name": "后期制作（剪辑与后期）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "字幕校对",
+    "剧本对照",
+    "专有名词",
+    "术语表雏形",
+    "出海地基"
+  ],
+  "hook": "剪映自动字幕的准确率日常够用 · 它不知道女主家的公司在剧本里叫顾氏集团",
+  "slug": "subtitle-script-reconcile",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

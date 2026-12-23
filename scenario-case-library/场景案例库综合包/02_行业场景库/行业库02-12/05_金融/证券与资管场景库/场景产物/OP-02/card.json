@@ -1,0 +1,23 @@
+{
+  "id": "OP-02",
+  "title": "监管现场检查材料凑集 —— 通知到进场只有半个月",
+  "role": "op",
+  "role_name": "运营与信披岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "3.5",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 4,
+  "tags": [
+    "检查应对",
+    "跨部门凑集",
+    "目录索引",
+    "查漏"
+  ],
+  "hook": "检查通知到进场只有半个月 · 材料散在四个部门十几台个人电脑里",
+  "slug": "regulatory-inspection-pack",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

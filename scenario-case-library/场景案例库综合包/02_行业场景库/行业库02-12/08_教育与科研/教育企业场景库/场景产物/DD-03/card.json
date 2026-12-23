@@ -1,0 +1,23 @@
+{
+  "id": "DD-03",
+  "title": "月度学情报告 —— 名义上是教学文档，实质上是续费前置",
+  "role": "dd",
+  "role_name": "班主任 / 学管",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "学情报告",
+    "对比构造",
+    "解读话术",
+    "发送留档"
+  ],
+  "hook": "月报被行业方法论定义为「续费的核心武器」 · 大多数机构只在家长会前临时拼一份",
+  "slug": "monthly-learning-report",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

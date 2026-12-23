@@ -1,0 +1,21 @@
+{
+  "id": "IC-01",
+  "title": "BOM 脏数据清洗与一物多码归并",
+  "role": "ic",
+  "role_name": "库存与对账",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "20.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 1,
+  "tags": [
+    "一物多码",
+    "单位换算",
+    "重复采购",
+    "数据地基"
+  ],
+  "hook": "同一颗气缸在系统里有两个名字 · 下单下了两次、库房放了两处、盘点对不上",
+  "slug": "bom-data-cleanup",
+  "has_case": true
+}

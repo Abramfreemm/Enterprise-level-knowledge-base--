@@ -1,0 +1,23 @@
+{
+  "id": "SO-01",
+  "title": "加盟商照着手册就能开店",
+  "role": "so",
+  "role_name": "门店运营与督导",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "选址测算",
+    "开店倒排",
+    "保本营业额",
+    "手册生成"
+  ],
+  "hook": "总部以为加盟商照着手册就能开店 · 实际加盟商连「保本营业额」都没算过，签约25万、开业前被迫追加到45万",
+  "slug": "store-opening-handbook",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

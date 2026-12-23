@@ -1,0 +1,23 @@
+{
+  "id": "PH-03",
+  "title": "医保进销存疑点自查 —— POS、医保平台、追溯码三方对不上就是雷",
+  "role": "ph",
+  "role_name": "药学服务与质量合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.0",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "医保对账",
+    "进销存",
+    "追溯码",
+    "疑点清单"
+  ],
+  "hook": "违规基金 96 元照样解除医保协议 · 这条线没有「金额小就安全」",
+  "slug": "yibao-inventory-audit",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

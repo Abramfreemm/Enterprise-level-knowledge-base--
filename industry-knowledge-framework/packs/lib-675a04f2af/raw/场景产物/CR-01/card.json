@@ -1,0 +1,22 @@
+{
+  "id": "CR-01",
+  "title": "授权合同到期预警与续约材料准备 —— 填补「到期后靠记忆」的制度性断点",
+  "role": "cr",
+  "role_name": "版权授权与合同管理岗",
+  "tier": "F旗舰",
+  "truth": "T1+T2",
+  "score": "6.0",
+  "pain_v": 4,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "到期预警",
+    "续约谈判材料",
+    "制度性断点补位"
+  ],
+  "hook": "表面看是合同管理该更细心一点 · 实际上这个环节在中小机构从来就没有系统化机制存在过，靠的是法务或责编个人记忆，这不是疏忽是制度真空",
+  "slug": "license-expiry-alert",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

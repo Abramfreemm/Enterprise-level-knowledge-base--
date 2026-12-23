@@ -1,0 +1,24 @@
+{
+  "id": "DD-02",
+  "title": "出海术语锁定与文化红线审校",
+  "role": "dd",
+  "role_name": "投流发行与出海（投手与译制）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "术语锁定",
+    "文化红线",
+    "平台规范",
+    "SRT 行限",
+    "分批上线"
+  ],
+  "hook": "一句「婆婆」的直译能让整季下架 · 而术语表存在译制一个人电脑里，文件名叫「总表-最终版-0815(2).xlsx」",
+  "slug": "overseas-glossary-redline",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

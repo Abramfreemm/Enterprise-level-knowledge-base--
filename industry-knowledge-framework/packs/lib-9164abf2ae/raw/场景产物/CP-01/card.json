@@ -1,0 +1,22 @@
+{
+  "id": "CP-01",
+  "title": "投诉工单分类分办与超期预警 —— 15 日时限倒计时，一屏盯到底",
+  "role": "cp",
+  "role_name": "消费者权益保护专员",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "工单分类",
+    "时限管理",
+    "流程分办"
+  ],
+  "hook": "消保岗只有一两个人 · 但每一单工单的时钟都在走",
+  "slug": "complaint-triage",
+  "has_case": true,
+  "library": "银行场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZmFMYgh6tOecWzRaXE48qZ"
+}

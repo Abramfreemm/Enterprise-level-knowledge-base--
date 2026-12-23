@@ -1,0 +1,23 @@
+{
+  "id": "RD-01",
+  "title": "注册申报资料增量式初稿 —— 基于上一代产品档案，不凭空生成",
+  "role": "rd",
+  "role_name": "研发与技术资料",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "增量生成",
+    "一致性核对",
+    "引用式输出",
+    "注册档案复用"
+  ],
+  "hook": "通用大模型写的注册资料看着头头是道 · 交上去每一条都查无出处",
+  "slug": "reg-dossier-incremental-draft",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

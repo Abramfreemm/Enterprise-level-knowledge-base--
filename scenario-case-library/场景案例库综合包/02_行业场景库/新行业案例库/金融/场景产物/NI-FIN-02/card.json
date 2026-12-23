@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-FIN-02",
+  "title": "投研简报生成器",
+  "industry": "金融",
+  "customer": "招商证券",
+  "customer_industry": "证券",
+  "scene_original": "投研简报自动生成",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "generator",
+  "tool_logic": "按行业+事项数生成简报结构与要点分配；估值与结论留空由分析师填写",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "简报结构",
+    "要点分配",
+    "结论留空栏"
+  ]
+}

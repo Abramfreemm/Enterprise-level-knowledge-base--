@@ -1,0 +1,23 @@
+{
+  "id": "JS-02",
+  "title": "航次盈亏归因",
+  "role": "js",
+  "role_name": "对账结算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.9",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 4,
+  "tags": [
+    "航次盈亏",
+    "成本归集",
+    "差异归因",
+    "老板层"
+  ],
+  "hook": "整个船队看着赚钱，其实藏着亏本的航次 · 不逐航次拆，钱漏在哪永远不知道",
+  "slug": "voyage-pl",
+  "has_case": true,
+  "library": "港航机场与轨道交通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Dv4aSqGXW0M41nCXo0qcFp"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "CE-02",
+  "title": "多平台内容一致性检查",
+  "role": "ce",
+  "role_name": "内容改编编辑",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "一致性核查",
+    "版本比对",
+    "质量把控",
+    "错误预防"
+  ],
+  "hook": "五个平台发了五个说法，读者在评论区问「你们到底怎么说」· 而这种事每个月都会发生两三次",
+  "slug": "content-consistency-check",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}

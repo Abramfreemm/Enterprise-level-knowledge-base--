@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MFG-03",
+  "title": "采购比价决策器",
+  "industry": "制造业 / 工业",
+  "customer": "珠海天威飞马",
+  "customer_industry": "打印耗材制造 · 港资制造 40+ 年",
+  "scene_original": "采购开发比价自动化、标签数据提取校验、招投标文件生成",
+  "value_original": "标签校验月工时 244h→5h（48 倍）、单标投标 36h→14h、单次采购比价 30min→两句话",
+  "scale_original": "50+ 沉淀场景 · 6 覆盖职能",
+  "quote_original": "「我这么复杂的采购流程，它原来也能完成。」—— 严诚",
+  "tool_type": "calculator",
+  "tool_logic": "先剔除交期>需求日到货日的报价，再在可行项中取最低价；列出被剔除项与原因",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "可行报价",
+    "最优供应商",
+    "剔除原因清单"
+  ]
+}

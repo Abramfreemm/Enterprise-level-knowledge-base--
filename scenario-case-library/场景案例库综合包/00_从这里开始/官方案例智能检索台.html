@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WorkBuddy 官方案例智能检索台 · 49 案例 / 13 行业</title>
+<style>
+  :root{
+    --bg:#ffffff; --bg-soft:#f5f7fb; --card:#ffffff; --line:#e6e9f0;
+    --text:#1a1d24; --muted:#6b7280; --blue:#0052d9; --blue-2:#2b7fff;
+    --blue-soft:#eaf1ff; --accent:#00b4d8; --good:#0a9d6b; --warn:#e8590c;
+    --shadow:0 2px 12px rgba(16,42,92,.07); --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg-soft);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 20px 60px}
+  header{background:linear-gradient(135deg,#003b9e 0%,#0052d9 45%,#2b7fff 100%);color:#fff;padding:38px 0 30px;box-shadow:0 6px 24px rgba(0,82,217,.2)}
+  header .wrap{padding-bottom:0}
+  .badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:4px 12px;border-radius:20px;font-size:12px;letter-spacing:.5px;margin-bottom:12px}
+  h1{font-size:30px;font-weight:700;letter-spacing:-.5px}
+  .sub{margin-top:8px;font-size:14px;opacity:.9;max-width:820px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 16px;backdrop-filter:blur(4px)}
+  .stat b{display:block;font-size:26px;font-weight:700;line-height:1.2}
+  .stat span{font-size:12px;opacity:.85}
+
+  .tabs{display:flex;gap:8px;margin:26px 0 18px;flex-wrap:wrap}
+  .tab{padding:10px 20px;border:1px solid var(--line);background:var(--card);border-radius:10px;cursor:pointer;font-size:14px;font-weight:600;color:var(--muted);transition:.18s}
+  .tab:hover{border-color:var(--blue-2);color:var(--blue)}
+  .tab.on{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 4px 12px rgba(0,82,217,.25)}
+  .panel{display:none}
+  .panel.on{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-bottom:16px}
+  .card h2{font-size:17px;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+  .card h2::before{content:"";width:4px;height:18px;background:var(--blue);border-radius:3px}
+  .hint{font-size:12px;color:var(--muted);margin-bottom:16px}
+
+  .chart{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 24px}
+  .bar-row{display:flex;align-items:center;gap:10px;font-size:12px}
+  .bar-row .lbl{width:118px;text-align:right;color:var(--muted);flex-shrink:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar-track{flex:1;height:9px;background:var(--bg-soft);border-radius:6px;overflow:hidden}
+  .bar-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--blue-2));border-radius:6px;transition:width .5s}
+  .bar-row .num{width:22px;color:var(--text);font-weight:700;text-align:right}
+
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .toolbar input,.toolbar select,.matcher input,.matcher select{flex:1;min-width:180px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:var(--bg);color:var(--text);outline:none;transition:.18s}
+  .toolbar input:focus,.toolbar select:focus,.matcher input:focus,.matcher select:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+  .btn{padding:10px 18px;border:1px solid var(--blue);background:var(--blue);color:#fff;border-radius:10px;cursor:pointer;font-size:14px;font-weight:600;transition:.18s;white-space:nowrap}
+  .btn:hover{background:#0046bf}
+  .btn.ghost{background:var(--card);color:var(--blue)}
+  .btn.ghost:hover{background:var(--blue-soft)}
+  .chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+  .chip{padding:6px 13px;border:1px solid var(--line);background:var(--bg);border-radius:18px;font-size:12px;cursor:pointer;color:var(--muted);transition:.16s}
+  .chip:hover{border-color:var(--blue-2);color:var(--blue)}
+  .chip.on{background:var(--blue-soft);border-color:var(--blue);color:var(--blue);font-weight:600}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+  .case{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;transition:.2s;position:relative;overflow:hidden}
+  .case:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(16,42,92,.12);border-color:var(--blue-2)}
+  .case .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .case .nm{font-size:16px;font-weight:700;color:var(--text)}
+  .case .no{font-size:11px;color:#fff;background:var(--blue);border-radius:6px;padding:2px 7px;flex-shrink:0}
+  .case .ind{font-size:11px;color:var(--blue);background:var(--blue-soft);padding:3px 9px;border-radius:12px;display:inline-block;margin:8px 0 6px}
+  .case .sub{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .case .sc{font-size:12px;color:var(--text);margin-bottom:8px}
+  .case .sc b{color:var(--blue)}
+  .case .tags{display:flex;gap:5px;flex-wrap:wrap}
+  .t{padding:3px 8px;border-radius:6px;font-size:11px;background:#eef2f8;color:#41506b}
+  .t.hot{background:#fff0e8;color:var(--warn)}
+  .case .quote{font-size:11px;color:var(--good);border-left:2px solid var(--good);padding-left:8px;margin-top:10px;font-style:italic}
+  .empty{text-align:center;color:var(--muted);padding:50px;font-size:14px}
+
+  .matcher{display:grid;grid-template-columns:1fr;gap:14px}
+  .mform{display:flex;gap:10px;flex-wrap:wrap}
+  .res{border-left:4px solid var(--blue);background:var(--bg-soft);border-radius:8px;padding:14px 16px;margin-bottom:10px}
+  .res .rh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .res .rn{font-weight:700;font-size:15px}
+  .res .score{font-size:12px;color:var(--blue);font-weight:700}
+  .res .meta{font-size:12px;color:var(--muted);margin:4px 0 8px}
+  .res .why{font-size:12px;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 10px}
+  .meter{height:6px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}
+  .meter i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--blue));border-radius:4px}
+
+  .play{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .p-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .p-item .pn{width:32px;height:32px;background:var(--blue);color:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+  .p-item h3{font-size:15px;margin-bottom:6px}
+  .p-item p{font-size:13px;color:var(--muted)}
+  .p-item .eg{font-size:11px;color:var(--blue);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+
+  .modal{display:none;position:fixed;inset:0;background:rgba(10,20,40,.5);z-index:50;align-items:center;justify-content:center;padding:20px}
+  .modal.on{display:flex}
+  .mbox{background:var(--card);border-radius:16px;max-width:640px;width:100%;max-height:86vh;overflow:auto;padding:26px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+  .mbox h3{font-size:21px;margin-bottom:4px}
+  .mbox .mclose{float:right;cursor:pointer;color:var(--muted);font-size:22px;line-height:1}
+  .mbox .section{margin-top:16px}
+  .mbox .section h4{font-size:13px;color:var(--blue);margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px}
+  .mbox .section p{font-size:14px}
+  .mbox .kv{display:grid;grid-template-columns:80px 1fr;gap:6px 12px;font-size:13px;margin-top:6px}
+  .mbox .kv span:first-child{color:var(--muted)}
+  .mbox .quote big{display:block;color:var(--good);font-size:14px;font-style:italic;border-left:3px solid var(--good);padding-left:12px}
+
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
+  .top-btn{position:fixed;right:20px;bottom:20px;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;border:none;cursor:pointer;font-size:18px;box-shadow:0 4px 14px rgba(0,82,217,.35);display:none;z-index:40}
+  @media(max-width:640px){h1{font-size:23px}.stat b{font-size:22px}.grid{grid-template-columns:1fr}.bar-row .lbl{width:90px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge">OFFICIAL CASE LIBRARY · 官方授权案例</span>
+    <h1>WorkBuddy 官方案例智能检索台</h1>
+    <p class="sub">汇总 WorkBuddy 官方案例集：<b>49 个真实客户案例 · 13 个行业大类</b>。支持按行业/关键词检索、痛点智能匹配打法、一键复制案例卡。数据经全网权威来源交叉验证。</p>
+    <div class="stats">
+      <div class="stat"><b id="s1">49</b><span>真实客户案例</span></div>
+      <div class="stat"><b id="s2">13</b><span>行业大类</span></div>
+      <div class="stat"><b>20</b><span>知名品牌客户</span></div>
+      <div class="stat"><b>11</b><span>深度案例</span></div>
+      <div class="stat"><b>24</b><span>场景案例</span></div>
+      <div class="stat"><b id="s3">96×</b><span>最高提效倍数</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="tabs">
+    <button class="tab on" data-t="lib">📚 案例库</button>
+    <button class="tab" data-t="match">🎯 痛点匹配器</button>
+    <button class="tab" data-t="play">🧭 落地打法提炼</button>
+  </div>
+
+  <!-- 案例库 -->
+  <div class="panel on" id="lib">
+    <div class="card">
+      <h2>行业分布</h2>
+      <p class="hint">按官方案例集行业分类统计，制造业与工业场景占比最高</p>
+      <div class="chart" id="chart"></div>
+    </div>
+
+    <div class="card">
+      <h2>检索与筛选</h2>
+      <div class="toolbar">
+        <input type="text" id="q" placeholder="搜索公司 / 场景 / 价值，如：报关、对账、招生、巡检…">
+        <select id="industry"><option value="">全部行业</option></select>
+        <button class="btn" id="copyAll">📋 复制当前结果</button>
+        <button class="btn ghost" id="exportCsv">⬇ 导出 CSV</button>
+      </div>
+      <div class="chips" id="chips"></div>
+      <p class="hint" id="count">显示全部 49 个案例</p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+
+  <!-- 匹配器 -->
+  <div class="panel" id="match">
+    <div class="card">
+      <h2>痛点智能匹配器</h2>
+      <p class="hint">选择你的行业并描述痛点，系统会从 49 个官方案例中推荐最可借鉴的打法（本地关键词匹配，无需联网）</p>
+      <div class="mform">
+        <select id="mIndustry"><option value="">不限行业</option></select>
+        <input type="text" id="mPain" placeholder="例如：合同审核慢、报关单手工填、门店知识问答不统一…">
+        <button class="btn" id="doMatch">开始匹配</button>
+      </div>
+      <div id="matchResult" style="margin-top:18px"></div>
+    </div>
+  </div>
+
+  <!-- 打法 -->
+  <div class="panel" id="play">
+    <div class="card">
+      <h2>从 49 个案例中提炼的 6 条通用打法</h2>
+      <p class="hint">跨行业共性规律，可直接复用到你的组织落地</p>
+      <div class="play" id="playList"></div>
+    </div>
+  </div>
+
+  <footer>
+    数据来源：WorkBuddy 官方客户案例集（带 logo 行业案例集 24 个场景案例 + 企业级智能体解决方案 V2.5，含 20 家品牌 / 11 家深案例）。<br>
+    关键量化数据已通过腾讯云开发者社区、深圳港集团官网、深圳热线等公开渠道交叉验证。部分客户按保密约定半具名呈现。
+  </footer>
+</div>
+
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+
+<script>
+/* ============ 49 个官方案例结构化数据 ============ */
+const CASES = [
+ {id:1,name:"深圳雨禾",ind:"制造业 / 工业",sub:"外企在华制造 · 零售/商贸供应链",scale:"3600 License · 4+ 核心岗位",scenes:["采购报价与邮件整理","财务与市场数据分析","发货单跨格式核对"],value:"把采购从搬运信息转到判断决策；跨岗位围绕同一份待确认清单推进",quote:"",tags:["采购","邮件整理","财务分析","发货单","跨岗位协同"],base:"统一身份(AD/LDAP)+MCP连接+岗位级 Skill"},
+ {id:2,name:"广州视声智能",ind:"制造业 / 工业",sub:"建筑智能化 / PCB 制造 · 北交所 920976",scale:"营收 3.02 亿 · 上千种 PCB 物料 · 上万种材料",scenes:["PCB 物料多维度评价","动态库存与采购联合决策"],value:"PCB 单轮评价 2 天→半小时（≈96 倍）；库存决策 3 天→2 小时（≈36 倍）；覆盖上万种材料",quote:"拿到任何事情，任何工作要先让 AI 做，要相信它。—— 李利苹",tags:["PCB","物料评价","库存","采购决策","96倍"],base:""},
+ {id:3,name:"烟台富美特",ind:"制造业 / 工业",sub:"食品行业专业服务平台 · 新三板 871425",scale:"165 万+ 会员 · 300 人 · 营收 6990 万",scenes:["标签/配料审核","IT 团队辅助开发","数据收集与整理"],value:"数据处理时效 1 周→1 天、报告交付周期↓50%、每日数万条结构化数据",quote:"",tags:["标签审核","配料","IT开发","数据整理"],base:""},
+ {id:4,name:"珠海天威飞马",ind:"制造业 / 工业",sub:"打印耗材制造 · 港资制造 40+ 年",scale:"50+ 沉淀场景 · 6 覆盖职能",scenes:["采购开发比价自动化","标签数据提取校验","招投标文件生成"],value:"标签校验月工时 244h→5h（48 倍）、单标投标 36h→14h、单次采购比价 30min→两句话",quote:"我这么复杂的采购流程，它原来也能完成。—— 严诚",tags:["采购比价","标签校验","招投标","48倍"],base:""},
+ {id:5,name:"青岛积成电子",ind:"制造业 / 工业",sub:"智能计量仪表 · 积成电子 002339 控股",scale:"每周缺料测算 1000+ 种物料 · 8 个覆盖部门",scenes:["标书制作全流程","采购比价发票匹配","PMC 缺料测算"],value:"标书审核 4h→10min、关键物料比价月级→小时级、问卷系统 1 周→1.5 天",quote:"",tags:["标书","比价","发票匹配","PMC","缺料测算"],base:""},
+ {id:6,name:"深圳华云中盛",ind:"制造业 / 工业",sub:"数据库交付运维与软件研发 · CMMI5",scale:"9→1 人巡检 · 17 项监控指标 · 7×24 全覆盖",scenes:["AI 智能运维巡检","大促夜间无人值守","研发全流程提效"],value:"巡检人力−89%、约 50% 代码由 AI 生成、老系统分析 1 周→半天",quote:"",tags:["运维","巡检","无人值守","研发提效","89%"],base:""},
+ {id:7,name:"福建博思软件",ind:"制造业 / 工业",sub:"政企财协同数智化 · 300525.SZ",scale:"20+ 公司级 Skill · 端到端覆盖≥50%",scenes:["需求分析知识沉淀","设计稿转代码","编码规范自动落地","研发治理"],value:"代码采纳率 40%~50%、端到端自动化回归 13 节点/半小时",quote:"",tags:["研发","设计稿转代码","编码规范","Skill","知识沉淀"],base:""},
+ {id:8,name:"广东创能科技",ind:"制造业 / 工业",sub:"政务信息化系统集成 · 26 年深耕",scale:"640 项知识产权 · 甲级资质 · CMMI3",scenes:["售前方案与招投标","Project 项目协作","OPC 单人业务线闭环"],value:"售前响应≈5 倍、项目交付≈4 倍、事务性工作约 73% 可自动化",quote:"把分散在个人和项目中的业务资料与经验，组织为团队可复用的工作资产。—— 何总",tags:["售前","招投标","项目协作","OPC","单人业务线"],base:""},
+ {id:9,name:"某电器公司",ind:"制造业 / 工业",sub:"传统制造业",scale:"18 个场景 · 覆盖 9 个部门",scenes:["售后客诉","质检报告","实验室数据","排产库存","财务行政采购"],value:"售后响应效率提升 40%；全员覆盖售后/品质/实验室/生产/仓库/财务/销售/行政/采购",quote:"",tags:["售后","客诉","质检","排产","库存","九部门"],base:""},
+ {id:10,name:"深圳某化学材料公司",ind:"制造业 / 工业",sub:"专精特新化工 · 128 人 · 年产能 30 万吨",scale:"25+ 部门覆盖",scenes:["简历筛选 Agent","董事长驾驶舱看板","实验数据分析与配方推导"],value:"办公效率+40%、配方推导难度−50%、25+ 部门覆盖",quote:"",tags:["化工","配方","实验数据","驾驶舱","招聘"],base:""},
+ {id:11,name:"游族网络",ind:"互联网 / 游戏 / 软件",sub:"游戏研发与运营 · 002174.SZ",scale:"40+ 大模型接入 · 全员开放",scenes:["全员 Agent 工作流","YOOZOO.AI 平台","YOOLab 创业机制"],value:"统一 AI 底座、岗位工作流化、机制放大活力",quote:"AI 正用近乎降维打击的方式掀起组织革命和效率革命。—— 陈芳 CEO",tags:["游戏","Agent","大模型","工作流","组织变革"],base:""},
+ {id:12,name:"某互联网大厂业务部门",ind:"互联网 / 游戏 / 软件",sub:"互联网",scale:"1400 元/人/月积分 · 全员覆盖",scenes:["积分制驱动","大比武机制","排名公示","末尾沟通"],value:"首月全员使用率超 80%、3 个月沉淀 60+ Skills、效率提升 3-5 倍",quote:"",tags:["积分制","大比武","Skills","推广","全员"],base:""},
+ {id:13,name:"圣禾堂",ind:"互联网 / 游戏 / 软件",sub:"电子元器件分销",scale:"研发全员 5 月起切换",scenes:["研发全岗位 AI 编程","表格清洗自动化","活动运营复盘"],value:"需求完成量+30%、脚本可复用、ROI 与转化漏斗自动计算",quote:"",tags:["研发","AI编程","表格清洗","ROI","复盘"],base:""},
+ {id:14,name:"北京容联七陌",ind:"互联网 / 游戏 / 软件",sub:"智能通讯云与客服 SaaS · 容联云旗下",scale:"↑96% 复盘提效 · ↓90% VOC 周期",scenes:["会话洞察 Skill（对外产品化）","VOC 自动聚类","市场全链路推广"],value:"客服复盘 6-10h→10-15min、会话覆盖从抽样走向全量、0→1 推广两周→2-3 天",quote:"",tags:["客服","会话洞察","VOC","聚类","复盘"],base:""},
+ {id:15,name:"新东方教育",ind:"教育",sub:"教育集团 · K12/教育培训",scale:"年新增课件/试卷数万计 · 教研产能约 5 倍",scenes:["智能出题与课件","经营分析自助化","排课优化协同"],value:"试卷 1-2 天→2-3 小时、经营分析 3-5 天→30 分钟、排课调整↓50%",quote:"",tags:["出题","课件","经营分析","排课","教育"],base:""},
+ {id:16,name:"广东轩辕网络",ind:"教育",sub:"AI+产教融合服务商 · 830891",scale:"120+ 教育 Skill · 1→6 所一下午覆盖",scenes:["战略制定与产品创新","招投标分析验标","教育实训（机械臂）"],value:"战略设计月→周、招投标 2-3 天→半天（提效约 8 倍）",quote:"",tags:["教育","招投标","验标","实训","产教融合"],base:""},
+ {id:17,name:"深圳某留学服务公司",ind:"教育",sub:"教育留学服务",scale:"1 名总经理 · 1 台 WorkBuddy",scenes:["AI 选校匹配","文书一键生成","备考智能规划","签证政策跟踪"],value:"整体效率+50%、资料查阅时间−50%",quote:"",tags:["留学","选校","文书","签证","备考"],base:""},
+ {id:18,name:"金碧物业",ind:"物业 / 文旅 / 地产",sub:"物业管理 · 综合物业服务集团",scale:"工单 120 秒→3 秒 · 效率提升 80%+",scenes:["极速工单","智慧收费","行业 Skills 沉淀（物业领域首套）"],value:"一线高频动作→自然语言作业；经营统计 20-30min→5min 内",quote:"从填很多表到聊几句天，从人找功能到功能找人",tags:["物业","工单","收费","经营统计","自然语言"],base:""},
+ {id:19,name:"浙江某文旅",ind:"物业 / 文旅 / 地产",sub:"高端设计师度假酒店 · 多业态",scale:"报修闭环+70% · 报表自动化+85%",scenes:["跨部门任务闭环","运营日报自动化","宴会接待智能编排","会议纪要转待办"],value:"报修闭环 2h→30min、会议代办执行率 50%→90%",quote:"",tags:["文旅","酒店","报修","日报","宴会","纪要"],base:""},
+ {id:20,name:"龙湖集团",ind:"物业 / 文旅 / 地产",sub:"地产",scale:"",scenes:["招投标材料核对"],value:"材料核对自动化",quote:"",tags:["地产","招投标","材料核对"],base:""},
+ {id:21,name:"湾擎（广东省级政务智能中枢）",ind:"政务 / 公共 / 港航",sub:"政务 / 数字政府 · 全国首个省级政务智能中枢",scale:"100+ 场景 · 首批 8 地市授牌",scenes:["公文辅助+材料校核","政策检索+业务咨询","流程协同+任务辅助"],value:"六类办公动作串成同一工作链；信创适配/数据不出域/Token 级安全沙箱",quote:"",tags:["政务","公文","政策检索","信创","数据不出域"],base:""},
+ {id:22,name:"深圳港集团",ind:"政务 / 公共 / 港航",sub:"港航物流 / 国资港口",scale:"资产 668.4 亿 · 集装箱吞吐量 1879 万标箱",scenes:["报关单填报","经营分析+亏损排查","合同/招聘/制度"],value:"报关 30→5min、月度经营分析数天→10min、合同审核 3 倍+；108 家下属企业秒级排查",quote:"数据在物理上出不了企业的门，这是敢让 AI 真正上手处理核心业务的根本原因。",tags:["报关","经营分析","亏损排查","合同","招聘","私有化"],base:"四层企业级架构"},
+ {id:23,name:"中国联通",ind:"政务 / 公共 / 港航",sub:"通信",scale:"",scenes:["政策文件解读简报"],value:"政策解读自动化",quote:"",tags:["通信","政策解读","简报"],base:""},
+ {id:24,name:"昆仑数智（中石油）",ind:"政务 / 公共 / 港航",sub:"能源 / 油气数智化",scale:"文档编制效率 3 倍以上 · 会后处理 40→5 分钟",scenes:["项目文档智能生成","会议纪要自动化","知识 Skill 库+CodeBuddy"],value:"待办按期完成率↑25%、新人上手周期↓40%",quote:"",tags:["油气","文档","会议纪要","Skill库","CodeBuddy"],base:""},
+ {id:25,name:"平安银行",ind:"金融",sub:"银行",scale:"",scenes:["信贷尽调材料预审"],value:"尽调材料预审自动化",quote:"",tags:["银行","信贷","尽调","预审"],base:""},
+ {id:26,name:"招商证券",ind:"金融",sub:"证券",scale:"",scenes:["投研简报自动生成"],value:"投研简报自动化",quote:"",tags:["证券","投研","简报"],base:""},
+ {id:27,name:"中国太平",ind:"金融",sub:"保险",scale:"",scenes:["保单条款智能问答"],value:"条款问答自动化",quote:"",tags:["保险","保单","条款","问答"],base:""},
+ {id:28,name:"华大 Genpilot",ind:"医药健康",sub:"生命科学 / 医疗健康 · 联合共创方案型",scale:"当前 2000 用户 → 目标 50000+（25 倍）",scenes:["生态增长主线","科研全周期提效","职能提效+治理"],value:"30+ 生信 Skill、4 大生信专家、VPC 专有版全审计",quote:"",tags:["生信","科研","Skill","VPC","医疗"],base:""},
+ {id:29,name:"金域医学",ind:"医药健康",sub:"医药检验",scale:"",scenes:["检验报告结构化"],value:"报告结构化自动化",quote:"",tags:["检验","报告","结构化","医疗"],base:""},
+ {id:30,name:"科伦药业",ind:"医药健康",sub:"制药",scale:"",scenes:["注册申报资料辅助"],value:"申报资料辅助生成",quote:"",tags:["制药","注册申报","资料"],base:""},
+ {id:31,name:"大参林",ind:"医药健康",sub:"连锁药店",scale:"",scenes:["门店药品知识问答"],value:"药品知识问答统一",quote:"",tags:["药店","药品","知识问答","门店"],base:""},
+ {id:32,name:"某零售业集团",ind:"零售 / 电商 / 快消",sub:"零售业 / 组织 AI 落地",scale:"200 名 AI 先行官 · 28 个事业部 · 200+ AI 资产",scenes:["选人→赛训→沉淀三步闭环","牛图工厂","社媒搭子","奶牛诊疗"],value:"单图 3-5min→几秒（75 倍）、立项上线 2-3 周大幅缩短",quote:"",tags:["零售","AI先行官","社媒","图片生成","75倍"],base:""},
+ {id:33,name:"某跨境电商",ind:"零售 / 电商 / 快消",sub:"跨境电商 / 亚马逊",scale:"",scenes:["大盘监控","品类分析","广告优化","自动化任务"],value:"数据处理↓80%、多维度分析↓80%",quote:"",tags:["跨境电商","亚马逊","广告","品类","监控"],base:""},
+ {id:34,name:"唯品会",ind:"零售 / 电商 / 快消",sub:"互联网零售",scale:"",scenes:["商品详情素材生成"],value:"素材生成自动化",quote:"",tags:["零售","商品详情","素材","电商"],base:""},
+ {id:35,name:"李宁",ind:"零售 / 电商 / 快消",sub:"运动消费",scale:"",scenes:["用户反馈聚类分析"],value:"反馈聚类自动化",quote:"",tags:["运动","用户反馈","聚类","VOC"],base:""},
+ {id:36,name:"五粮液",ind:"零售 / 电商 / 快消",sub:"白酒快消",scale:"",scenes:["经销商经营分析"],value:"经营分析自动化",quote:"",tags:["白酒","经销商","经营分析"],base:""},
+ {id:37,name:"伊利",ind:"零售 / 电商 / 快消",sub:"乳业快消",scale:"",scenes:["营销素材批量生成"],value:"素材批量生成",quote:"",tags:["乳业","营销","素材","批量"],base:""},
+ {id:38,name:"中兴通讯",ind:"消费电子 / 家电 / 通信",sub:"通信设备 / 云终端 · 联合产品发布",scale:"云终端市占率近 50% · 200 万+ 销量 · 1000+ 政企客户",scenes:["AI 云电脑原生搭载","全场景智能体","多端远程操控"],value:"WorkBuddy 嵌入终端产品成默认入口；100+ 领域智能专家可调用",quote:"",tags:["通信","云电脑","智能体","终端","多端"],base:""},
+ {id:39,name:"TCL",ind:"消费电子 / 家电 / 通信",sub:"电子制造",scale:"",scenes:["规格书×需求比对"],value:"规格需求比对自动化",quote:"",tags:["电子","规格书","需求比对"],base:""},
+ {id:40,name:"美的",ind:"消费电子 / 家电 / 通信",sub:"家电制造",scale:"",scenes:["售后工单归因分析"],value:"工单归因自动化",quote:"",tags:["家电","售后","工单","归因"],base:""},
+ {id:41,name:"小米",ind:"消费电子 / 家电 / 通信",sub:"消费电子",scale:"",scenes:["供应链风险预警"],value:"风险预警自动化",quote:"",tags:["消费电子","供应链","风险预警"],base:""},
+ {id:42,name:"深圳某物联网科技",ind:"消费电子 / 家电 / 通信",sub:"智能硬件 / 物联网 · 60 余人",scale:"",scenes:["产品 PRD","前后端开发","测试用例","项目协同","运营分析"],value:"整体研发效率+40%、新人上手周期−50%、跨岗位返工率−30%",quote:"",tags:["物联网","PRD","开发","测试","研发效率"],base:""},
+ {id:43,name:"旷真律所",ind:"传媒 / 法律",sub:"法律",scale:"",scenes:["案例检索与诉讼分析"],value:"检索分析自动化",quote:"",tags:["法律","案例检索","诉讼"],base:""},
+ {id:44,name:"某媒体机构",ind:"传媒 / 法律",sub:"媒体",scale:"",scenes:["舆情监测"],value:"舆情监测 3h→8min",quote:"",tags:["媒体","舆情","监测"],base:""},
+ {id:45,name:"徐州某文化传媒",ind:"传媒 / 法律",sub:"漫剧创制 · 文化传媒",scale:"单周产能+300% · 外包成本−60%",scenes:["AI 编导脚本生成","标准化分镜拆分","分镜提示词优化","自有 IP 知识库"],value:"剧本→分镜分钟级、Seedance 精准对接",quote:"",tags:["漫剧","分镜","脚本","Seedance","IP知识库"],base:""},
+ {id:46,name:"辽宁岳能科技",ind:"能源 / 新能源",sub:"新能源数字化 · 风电/光伏/储能",scale:"100 个账号 · 3 个月全量使用 · 节省 1600h",scenes:["视频号素材管理","全网信息自动检索","跨部门知识协同"],value:"用量增长+570%、年化节省约 11400 小时（6.5 人当量）、约 90 条有效场景",quote:"",tags:["新能源","信息检索","素材","知识协同","570%"],base:""},
+ {id:47,name:"深圳某数字科技",ind:"初创 / 综合",sub:"初创数字科技 · 2024 年成立",scale:"",scenes:["合同审查","报税筹划","品牌文案","技术方案撰写"],value:"零人力新增覆盖法务/财务/品牌/技术四领域",quote:"",tags:["初创","合同","报税","文案","技术方案"],base:""},
+ {id:48,name:"XXX 液压科技（济南）",ind:"初创 / 综合",sub:"制造业",scale:"",scenes:["财务对账（乐享+腾讯文档串联）"],value:"对账 1-2 小时→秒出、发货状态口述即查、销售数据自动汇总",quote:"",tags:["液压","财务对账","乐享","腾讯文档","秒出"],base:""},
+ {id:49,name:"某税务师事务所",ind:"税务服务",sub:"税务服务 · 10-20 人团队",scale:"",scenes:["单据拍照识别","数据自动汇总","报表分析","咨询文档生成"],value:"录单时间−85%、3 类场景税务全流程覆盖",quote:"",tags:["税务","单据识别","录单","报表","85%"],base:""}
+];
+
+const PLAYS = [
+ {n:"01",h:"先找高频重复规则清晰的任务",p:"49 个案例里，绝大多数切入点都是「高频、重复、规则清晰」的岗位动作——报关填报、工单派发、标签核对、日报汇总。不要一上来啃最难的核心系统，从边缘高频动作切入，见效快、阻力小。",eg:"金碧物业从「口述报修→自动派单」切入，工单 120 秒→3 秒。"},
+ {n:"02",h:"业务骨干亲手搭，IT 只做陪跑",p:"天威飞马沉淀 50+ 场景，全部由业务骨干亲手搭建，IT 团队只做技术陪跑。「业务主导、技术陪跑」跑通的方案进案例库，再跨部门复制，避免 IT 成为瓶颈。",eg:"某零售集团培养 200 名 AI 先行官，28 个事业部沉淀 200+ AI 资产。"},
+ {n:"03",h:"知识库 + Skill 是护城河",p:"把散落在老师傅脑中和本地文件里的经验，沉淀为可检索的知识库和可复用的 Skill。案例反复验证：知识库越厚，AI 越懂你的公司，回答越准，长期账单越薄。",eg:"某互联网大厂 3 个月沉淀 60+ Skills；华大 Genpilot 沉淀 30+ 生信 Skill。"},
+ {n:"04",h:"机制设计比工具更重要",p:"全员推广的难点不是工具，是习惯。用积分制、大比武、排名公示、先行官等机制驱动使用率，再配合末尾沟通。某大厂首月使用率超 80%，正是机制设计的成果。",eg:"1400 元/人/月积分 + 大比武，首月全员使用率超 80%。"},
+ {n:"05",h:"安全与合规前置为架构设计",p:"金融、政务、国企案例共同验证：把安全从「事后修补」升级为「架构设计」——私有化部署、数据不出域、Token 级沙箱、权限审计闭环，才敢让 AI 处理核心业务。",eg:"深圳港集团四层架构，108 家下属企业数据不出企业门。"},
+ {n:"06",h:"用量化指标锚定价值",p:"每个标杆案例都有一组可验证的前后对比数字：96 倍、48 倍、−89% 人力、30 分钟→5 分钟。落地前先定义基线指标，才能证明价值并争取资源。",eg:"视声智能 PCB 评价 2 天→半小时（≈96 倍）；华云中盛巡检人力 −89%。"}
+];
+
+/* ============ 初始化 ============ */
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const inds = [...new Set(CASES.map(c=>c.ind))];
+const industriesEl = $("#industry"), mIndustryEl = $("#mIndustry"), chipsEl = $("#chips");
+inds.forEach(ind=>{
+  industriesEl.add(new Option(ind,ind));
+  mIndustryEl.add(new Option(ind,ind));
+  const b=document.createElement("button"); b.className="chip"; b.textContent=ind; b.dataset.v=ind; chipsEl.appendChild(b);
+});
+$("#count").textContent = `显示全部 ${CASES.length} 个案例`;
+
+/* 行业分布图 */
+function drawChart(){
+  const counts = inds.map(ind=>({ind,n:CASES.filter(c=>c.ind===ind).length})).sort((a,b)=>b.n-a.n);
+  const max = Math.max(...counts.map(x=>x.n));
+  $("#chart").innerHTML = counts.map(x=>`<div class="bar-row"><span class="lbl" title="${x.ind}">${x.ind}</span><div class="bar-track"><div class="bar-fill" style="width:${x.n/max*100}%"></div></div><span class="num">${x.n}</span></div>`).join("");
+}
+drawChart();
+
+/* 卡片渲染 */
+let filtered = [...CASES];
+function esc(s){return (s||"").replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]))}
+function tagsHtml(c){
+  return c.tags.map((t,i)=>`<span class="t ${/\d+倍|倍|%|秒|分钟|h→/.test(t)?'hot':''}">${esc(t)}</span>`).join("");
+}
+function cardHtml(c){
+  return `<div class="case" data-id="${c.id}">
+    <div class="top"><span class="nm">${esc(c.name)}</span><span class="no">#${String(c.id).padStart(2,'0')}</span></div>
+    <span class="ind">${esc(c.ind)}</span>
+    ${c.sub?`<div class="sub">${esc(c.sub)}</div>`:""}
+    ${c.scale?`<div class="sub" style="color:var(--blue)">📊 ${esc(c.scale)}</div>`:""}
+    <div class="sc"><b>场景：</b>${esc(c.scenes.join(" / "))}</div>
+    <div class="sc">${esc(c.value)}</div>
+    <div class="tags">${tagsHtml(c)}</div>
+    ${c.quote?`<div class="quote">“${esc(c.quote)}”</div>`:""}
+  </div>`;
+}
+function render(){
+  const q=$("#q").value.trim().toLowerCase(), ind=$("#industry").value;
+  filtered = CASES.filter(c=>{
+    if(ind && c.ind!==ind) return false;
+    if(!q) return true;
+    const hay=[c.name,c.ind,c.sub,c.value,c.quote,...c.scenes,...c.tags].join(" ").toLowerCase();
+    return hay.includes(q);
+  });
+  $("#count").textContent = q||ind ? `筛选出 ${filtered.length} 个案例` : `显示全部 ${CASES.length} 个案例`;
+  $("#grid").innerHTML = filtered.length ? filtered.map(cardHtml).join("") : `<div class="empty">没有匹配的案例，换个关键词试试</div>`;
+  $$(".case").forEach(el=>el.onclick=()=>openModal(+el.dataset.id));
+}
+$("#q").oninput=render;
+$("#industry").onchange=()=>{
+  $$(".chip").forEach(b=>b.classList.toggle("on",b.dataset.v===$("#industry").value));
+  render();
+};
+$$(".chip").forEach(b=>b.onclick=()=>{
+  const on = b.classList.contains("on");
+  $$(".chip").forEach(x=>x.classList.remove("on"));
+  $("#industry").value = on ? "" : b.dataset.v;
+  if(!on) b.classList.add("on");
+  render();
+});
+render();
+
+/* 详情弹窗 */
+function openModal(id){
+  const c=CASES.find(x=>x.id===id);
+  $("#mbox").innerHTML=`<span class="mclose" id="mclose">×</span>
+    <h3>${esc(c.name)} <span style="font-size:12px;color:var(--muted);font-weight:400">#${String(c.id).padStart(2,'0')}</span></h3>
+    <div style="font-size:13px;color:var(--blue)">${esc(c.ind)} · ${esc(c.sub)}</div>
+    <div class="section"><h4>规模 / 底座</h4><div class="kv"><span>规模</span><span>${esc(c.scale||"—")}</span>${c.base?`<span>底座</span><span>${esc(c.base)}</span>`:""}</div></div>
+    <div class="section"><h4>核心场景</h4><p>${c.scenes.map(s=>"• "+esc(s)).join("<br>")}</p></div>
+    <div class="section"><h4>量化价值</h4><p>${esc(c.value)}</p></div>
+    ${c.quote?`<div class="section quote"><big>“${esc(c.quote)}”</big></div>`:""}
+    <div class="section tags">${tagsHtml(c)}</div>
+    <div class="section"><button class="btn" id="copyOne">📋 复制此案例卡</button></div>`;
+  $("#modal").classList.add("on");
+  $("#mclose").onclick=closeModal;
+  $("#copyOne").onclick=()=>{
+    const txt=`【${c.name}｜${c.ind}】\n场景：${c.scenes.join(" / ")}\n价值：${c.value}${c.quote?"\n金句："+c.quote:""}`;
+    copy(txt,"案例卡已复制");
+  };
+}
+function closeModal(){$("#modal").classList.remove("on")}
+$("#modal").onclick=e=>{if(e.target.id==="modal")closeModal()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
+
+/* 复制 / 导出 */
+function copy(text,msg){
+  const ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+  document.body.appendChild(ta); ta.select();
+  try{document.execCommand("copy"); alert(msg)}catch(e){alert("复制失败，请手动选择")}
+  document.body.removeChild(ta);
+}
+function digest(c){return `【${c.name}｜${c.ind}】场景：${c.scenes.join(" / ")}；价值：${c.value}`}
+$("#copyAll").onclick=()=>copy(filtered.map(digest).join("\n\n"),`已复制 ${filtered.length} 个案例摘要`);
+$("#exportCsv").onclick=()=>{
+  const head=["编号","公司","行业大类","细分行业","规模","核心场景","量化价值","金句","标签"];
+  const rows=filtered.map(c=>[c.id,c.name,c.ind,c.sub,c.scale,c.scenes.join(" / "),c.value,c.quote,c.tags.join("、")]);
+  const csv="\uFEFF"+[head,...rows].map(r=>r.map(x=>`"${String(x||"").replace(/"/g,'""')}"`).join(",")).join("\n");
+  const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="WorkBuddy官方案例.csv"; a.click();
+  URL.revokeObjectURL(a.href);
+};
+
+/* 痛点匹配器 */
+$("#doMatch").onclick=()=>{
+  const pain=$("#mPain").value.trim(), ind=$("#mIndustry").value;
+  if(!pain){$("#matchResult").innerHTML=`<div class="empty">请先输入你的痛点</div>`;return}
+  // 分词：标点切分 + 2/3 字滑动窗口，适配中文长句与关键词两种输入
+  const segs=pain.split(/[，,。、；;\s]+/).filter(k=>k.length>=2);
+  const cjk=(pain.match(/[\u4e00-\u9fa5]+/g)||[]).join("");
+  const grams=new Set(segs);
+  for(let n=2;n<=3;n++) for(let i=0;i+n<=cjk.length;i++) grams.add(cjk.slice(i,i+n));
+  // 加入案例词库中被痛点包含的词，提升"报关单填报慢→报关"这类命中
+  CASES.forEach(c=>c.tags.forEach(t=>{if(t.length>=2 && pain.includes(t)) grams.add(t)}));
+  const allKeys=[...grams].filter(k=>k.length>=2);
+  const pool=CASES.filter(c=>!ind||c.ind===ind);
+  const scored=pool.map(c=>{
+    let score=0, hits=[];
+    const tags=c.tags.join(" "), scenes=c.scenes.join(" "), body=[c.name,c.sub,c.value,...c.tags,...c.scenes].join(" ");
+    allKeys.forEach(k=>{
+      if(tags.includes(k)){score+=3;hits.push(k)}
+      else if(scenes.includes(k)){score+=2;hits.push(k)}
+      else if(body.includes(k)){score+=1;hits.push(k)}
+    });
+    if(ind && c.ind===ind) score+=2;
+    return {c,score,hits:[...new Set(hits)]};
+  }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,5);
+  if(!scored.length){
+    $("#matchResult").innerHTML=`<div class="empty">未找到直接匹配的案例。试试用更通用的词，如「对账、报关、工单、合同、日报、客服、招标」</div>`;return;
+  }
+  const max=scored[0].score;
+  $("#matchResult").innerHTML=`<p class="hint">为你找到 ${scored.length} 个最可借鉴的官方案例（匹配度基于痛点关键词与案例场景/标签）：</p>`+
+    scored.map((x,i)=>`<div class="res">
+      <div class="rh"><span class="rn">${i+1}. ${esc(x.c.name)} <span style="font-size:12px;color:var(--muted);font-weight:400">· ${esc(x.c.ind)}</span></span><span class="score">匹配度 ${Math.round(x.score/max*100)}%</span></div>
+      <div class="meta">${esc(x.c.scenes.join(" / "))}</div>
+      <div class="why">💡 ${esc(x.c.value)}${x.hits.length?`<br><span style="color:var(--blue)">命中关键词：${esc(x.hits.join("、"))}</span>`:""}</div>
+      <div class="meter"><i style="width:${Math.round(x.score/max*100)}%"></i></div>
+    </div>`).join("");
+};
+
+/* 打法 */
+$("#playList").innerHTML=PLAYS.map(p=>`<div class="p-item"><div class="pn">${p.n}</div><h3>${p.h}</h3><p>${p.p}</p><div class="eg">案例佐证：${p.eg}</div></div>`).join("");
+
+/* Tab 切换 */
+$$(".tab").forEach(t=>t.onclick=()=>{
+  $$(".tab").forEach(x=>x.classList.remove("on"));
+  $$(".panel").forEach(x=>x.classList.remove("on"));
+  t.classList.add("on"); $("#"+t.dataset.t).classList.add("on");
+});
+
+/* 回到顶部 */
+window.addEventListener("scroll",()=>{ $("#topBtn").style.display=window.scrollY>400?"block":"none" });
+$("#topBtn").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "MG-01",
+  "title": "经营周报自动拼表",
+  "role": "mg",
+  "role_name": "经营与预算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "5.0",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "跨模块取数",
+    "口径对齐",
+    "12指标",
+    "老板看板"
+  ],
+  "hook": "老板要的那张周报，散在三个模块里 · 财务每周手工导出粘 Excel，花两小时",
+  "slug": "weekly-report",
+  "has_case": true
+}

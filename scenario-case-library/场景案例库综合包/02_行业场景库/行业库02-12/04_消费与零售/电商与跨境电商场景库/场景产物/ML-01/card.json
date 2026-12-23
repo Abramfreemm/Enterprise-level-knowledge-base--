@@ -1,0 +1,23 @@
+{
+  "id": "ML-01",
+  "title": "多语言 Listing 与 A+ 批量改写",
+  "role": "ml",
+  "role_name": "选品与商品运营",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "多语言文案",
+    "A+ 详情页",
+    "合规词扫描",
+    "差评反哺卖点"
+  ],
+  "hook": "通用工具十分钟给你六国文案 · 但它不知道你家榨汁杯真正被退货的原因是漏水",
+  "slug": "multilang-listing-compliance",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

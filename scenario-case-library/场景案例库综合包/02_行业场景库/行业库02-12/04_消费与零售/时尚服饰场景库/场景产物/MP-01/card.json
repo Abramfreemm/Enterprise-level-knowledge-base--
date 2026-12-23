@@ -1,0 +1,23 @@
+{
+  "id": "MP-01",
+  "title": "订货会 OTB 采买测算",
+  "role": "mp",
+  "role_name": "商品企划与买手",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "4.2",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 4,
+  "tags": [
+    "跨源取数",
+    "Excel 归一",
+    "红线拦截",
+    "金额翻译"
+  ],
+  "hook": "订货会现场人人都在加单 · 财务事后才知道超了 18%",
+  "slug": "otb-buy-plan",
+  "has_case": true,
+  "library": "时尚服饰场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Kl9lrQajq92A5cy9pCtqwj"
+}

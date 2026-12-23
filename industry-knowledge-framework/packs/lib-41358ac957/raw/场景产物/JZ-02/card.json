@@ -1,0 +1,23 @@
+{
+  "id": "JZ-02",
+  "title": "社矫调查评估意见书 —— 十个工作日的刚性时限里，六项内容一项不空",
+  "role": "jz",
+  "role_name": "社区矫正与人民调解",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "调查评估",
+    "时限计算",
+    "六项内容",
+    "呈批流转"
+  ],
+  "hook": "法院的委托函压着十个工作日 · 一人所排不开两人上门，六项内容最容易空的是被害人意见",
+  "slug": "investigation-assessment-report",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

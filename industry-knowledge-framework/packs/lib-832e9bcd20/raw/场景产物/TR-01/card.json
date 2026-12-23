@@ -1,0 +1,23 @@
+{
+  "id": "TR-01",
+  "title": "本司条款驱动的课件与题库 —— 培训内容锚定条款原文，不再凭记忆转述",
+  "role": "tr",
+  "role_name": "代理人与销售支持",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "内容生成",
+    "私有数据",
+    "题库生成",
+    "锚点校验"
+  ],
+  "hook": "新人 13 个月就走了一多半 · 课件还停在「等总部排期」——但擅自做课件是要吃罚单的",
+  "slug": "courseware-bank",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

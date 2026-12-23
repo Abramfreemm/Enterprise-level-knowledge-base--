@@ -1,0 +1,21 @@
+{
+  "id": "HS-02",
+  "title": "往来对账差异清单",
+  "role": "hs",
+  "role_name": "往来与核算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.5",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "对账函",
+    "差异归因",
+    "红字冲减",
+    "留证"
+  ],
+  "hook": "和客户对账一对就扯皮、所以一直拖着 · 拖三年的账，最后是张 2 万的红字发票没冲减",
+  "slug": "reconciliation-diff",
+  "has_case": true
+}

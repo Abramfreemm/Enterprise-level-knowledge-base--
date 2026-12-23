@@ -1,0 +1,23 @@
+{
+  "id": "SE-02",
+  "title": "班前会风险交底内容生成 —— 念十年不变的通用稿，不如按当日作业地点的风险定制十分钟",
+  "role": "se",
+  "role_name": "安全与环保管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "数据驱动",
+    "风险匹配",
+    "结构化生成",
+    "留证"
+  ],
+  "hook": "班前会记录本上一页纸念了三年 · 铜陵的事故调查报告就爱挑「前后笔迹不符」这种字眼",
+  "slug": "pre-shift-briefing",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

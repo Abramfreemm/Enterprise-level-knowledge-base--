@@ -1,0 +1,87 @@
+[
+  {
+    "id": "REQ-0001",
+    "action": "ReallocateMaterial",
+    "params": {
+      "materialId": "M01",
+      "fromProductionOrderId": "PO03",
+      "toProductionOrderId": "PO05",
+      "quantity": 20,
+      "reason": "PO05（优先级 84，承诺 2026-01-22）高于 PO03（优先级 25，承诺 2026-02-10），且存在 20 的分配缺口"
+    },
+    "options": [
+      {
+        "materialId": "M01",
+        "fromProductionOrderId": "PO03",
+        "toProductionOrderId": "PO05",
+        "quantity": 20,
+        "reason": "PO05（优先级 84，承诺 2026-01-22）高于 PO03（优先级 25，承诺 2026-02-10），且存在 20 的分配缺口",
+        "impact": {
+          "fromRemaining": 10,
+          "toRemainingDeficit": 0
+        }
+      },
+      {
+        "materialId": "M01",
+        "fromProductionOrderId": "PO04",
+        "toProductionOrderId": "PO03",
+        "quantity": 10,
+        "reason": "PO03（优先级 25，承诺 2026-02-10）高于 PO04（优先级 25，承诺 2026-02-20），且存在 30 的分配缺口",
+        "impact": {
+          "fromRemaining": 0,
+          "toRemainingDeficit": 20
+        }
+      }
+    ],
+    "submittedBy": "E003",
+    "submittedByName": "王芳",
+    "submittedAt": "2026-12-22T18:28:03+08:00",
+    "status": "executed",
+    "idempotencyKey": "M01:PO03:PO05:20",
+    "approvedBy": "E004",
+    "approvedByName": "赵磊",
+    "approvedAt": "2026-12-22T18:28:03+08:00",
+    "executedAt": "2026-12-22T18:28:03+08:00",
+    "executedBy": "E004",
+    "executedByName": "赵磊",
+    "result": {
+      "materialId": "M01",
+      "quantity": 20,
+      "from": "PO03",
+      "to": "PO05",
+      "before": {
+        "fromAllocated": 30,
+        "toAllocated": 0
+      },
+      "after": {
+        "fromAllocated": 10,
+        "toAllocated": 20
+      },
+      "reason": "PO05（优先级 84，承诺 2026-01-22）高于 PO03（优先级 25，承诺 2026-02-10），且存在 20 的分配缺口"
+    }
+  },
+  {
+    "id": "REQ-0002",
+    "action": "EscalateOrderRisk",
+    "params": {
+      "orderId": "O1005",
+      "level": "高",
+      "reason": "供应商停供导致承诺日期存在风险"
+    },
+    "options": [],
+    "submittedBy": "E003",
+    "submittedByName": "王芳",
+    "submittedAt": "2026-12-22T18:28:03+08:00",
+    "status": "executed",
+    "idempotencyKey": "O1005:高",
+    "executedAt": "2026-12-22T18:28:03+08:00",
+    "executedBy": "E003",
+    "executedByName": "王芳",
+    "result": {
+      "issueId": "ISS-001",
+      "issueRef": "Issue:ISS-001",
+      "orderId": "O1005",
+      "level": "高"
+    }
+  }
+]

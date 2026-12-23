@@ -1,0 +1,24 @@
+{
+  "id": "BB-03",
+  "title": "一句话定制短片与中文配音",
+  "role": "bb",
+  "role_name": "筹备制片（统筹与执行制片）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.5",
+  "pain_v": 3,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "一句话定制",
+    "VideoGen 样片",
+    "中文配音",
+    "语义偏差",
+    "定制单测算"
+  ],
+  "hook": "客户的定制需求就是一句微信 · 此前要么推掉要么转包，两头都不挣钱",
+  "slug": "one-line-video-dub",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "PH-01",
+  "title": "店员用药咨询辅助 —— 推荐只限本店有货的 OTC，说不清的一律转药师",
+  "role": "ph",
+  "role_name": "药学服务与质量合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "用药咨询",
+    "关联推荐",
+    "转药师",
+    "咨询留痕"
+  ],
+  "hook": "顾客问店员「这个感冒药能和降压药一起吃吗」 · 店员的答案是猜的",
+  "slug": "counter-consult-assist",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lib-9dcdba3add",
+  "name": "电力与电网场景库",
+  "group": "能源与公用事业",
+  "version": "1.0.0",
+  "sceneCount": 10,
+  "roles": [
+    "发电与新能源运行",
+    "变电运维与线路护线",
+    "检修与继电保护",
+    "调度与运行方式"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/09_能源与公用事业/电力与电网场景库",
+  "digest": "3e1e92836d7d4218906da866e35f8e233e996551d3f47982efa45f8266ed19f0",
+  "workbench": "工作台.html",
+  "sig": "73J4kyXiVU_7Etv7_Os2risa8Rw950OaNPJnkVe1T2jEzu0_9S4BB4tYcFSWt9zDfy11RD9xDhrqP5gU-0b0Bw"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "FN-02",
+  "title": "行政预算编制依据包",
+  "role": "fn",
+  "role_name": "行政费用与预算",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "动因测算",
+    "替代基数加增长",
+    "可追溯",
+    "给CFO看"
+  ],
+  "hook": "预算不是「去年加 10%」 · 但要说出别的算法，得先有测算依据",
+  "slug": "budget-basis-pack",
+  "has_case": true
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SE-03",
+  "title": "存量作品题材趋势周期性简报 —— 标签变化比想象中快，没人系统追踪",
+  "role": "se",
+  "role_name": "来稿初审编辑",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "题材标签追踪",
+    "趋势周期扫描",
+    "选题参考"
+  ],
+  "hook": "表面看是编辑该多关注市场动态 · 实际上标签体系本身变化速度远超个人经验能跟上的速度，2016年的校花兵王到2018年就变成神豪奶爸，这不是编辑不努力的问题",
+  "slug": "genre-trend-scan",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

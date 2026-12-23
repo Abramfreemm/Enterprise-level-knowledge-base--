@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>规格书需求比对器 · TCL · WorkBuddy 新行业案例</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:9px 14px;font-size:12px;color:#92400E;margin-bottom:14px;line-height:1.7}
+.banner a{float:right;color:#0052D9;font-weight:600;margin-left:14px}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.header h1{font-size:20px;font-weight:600;margin-bottom:4px}
+.header .meta{font-size:12px;opacity:.9}
+.card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.card h2{font-size:15px;color:#0052D9;margin-bottom:12px;font-weight:600}
+.card h2 .n{display:inline-block;background:#0052D9;color:#fff;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;font-size:12px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.f label{font-size:12px;color:#4E5969;display:block;margin-bottom:4px}
+.f input,.f select{width:100%;padding:8px 10px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;color:#1D2129;background:#fff}
+.actions{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:#0052D9;color:#fff;border:none;border-radius:7px;padding:9px 18px;font-size:13px;cursor:pointer}
+.btn.g{background:#fff;color:#0052D9;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border:1px solid #D6E4FF;border-radius:8px;padding:16px;font-size:13px;min-height:60px;line-height:1.9}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}
+.result th,.result td{border:1px solid #D6E4FF;padding:6px 8px;text-align:left}
+.result th{background:#E8F0FE;color:#003CAB}
+.hint{font-size:12px;color:#4E5969;margin-top:10px;line-height:1.8}
+.item{padding:9px 0;border-bottom:1px solid #D6E4FF;font-size:13px}
+.item:last-child{border-bottom:none}
+.item .k{color:#0052D9;font-weight:600}
+.item .v{color:#4E5969;font-size:12px;margin-left:8px}
+.src{font-size:12px;color:#4E5969;line-height:1.9}
+.src a{color:#0052D9}
+.warn{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;font-size:12px;color:#92400E;line-height:1.8}
+.quote{background:#E8F0FE;border-left:3px solid #0052D9;padding:10px 14px;font-size:13px;color:#003CAB;margin-top:10px}
+@media(max-width:640px){.wrap{padding:12px}.banner a{float:none;display:block;margin:6px 0 0}}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯资源包原文：</b>客户名/行业/场景/价值来自腾讯资源包；<b>我方设计 · 非腾讯原文：</b>工具判定逻辑为我方设计。演示数据均为虚构设定。
+<a href="../index.html">← 返回案例库</a></div>
+<div class="header"><h1>规格书需求比对器</h1>
+<div class="meta">NI-CE-01 · 消费电子 / 家电 / 通信 · TCL（电子制造）· diagnostic</div></div>
+<div class="card" style="border:2px solid #0052D9">
+<h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+<div class="grid"><div class="f"><label>规格书条款数</label><input data-k="spec" data-t="number" data-d="86" value="86"></div><div class="f"><label>需求条款数</label><input data-k="req" data-t="number" data-d="74" value="74"></div><div class="f"><label>未覆盖需求数</label><input data-k="gap" data-t="number" data-d="6" value="6"></div><div class="f"><label>冲突条款数</label><input data-k="conflict" data-t="number" data-d="2" value="2"></div><div class="f"><label>版本一致</label><select data-k="version" data-t="select" data-d="1"><option value="是" >是</option><option value="否" >否</option></select></div></div>
+<div class="actions"><button class="btn" onclick="run()">开始计算 / 判定</button><button class="btn g" onclick="resetAll()">重置</button><button class="btn g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card"><h2><span class="n">2</span>输出结果</h2><div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+<div class="hint">判定逻辑（我方设计 · 非腾讯原文）：版本不一致或冲突&gt;0 需澄清；未覆盖需求&gt;0 列缺项；输出比对清单</div></div>
+<div class="card"><h2><span class="n">3</span>客户真实场景（腾讯资源包原文）</h2>
+<div class="src"><b>客户：</b>TCL ／ 电子制造<br>
+<b>场景：</b>规格书×需求比对<br><b>规模：</b><br><b>价值：</b></div>
+
+<div class="src" style="margin-top:10px">来源：<a href="https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X" target="_blank">https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X</a></div></div>
+<div class="card"><h2><span class="n">4</span>输入项说明（我方设计 · 非腾讯原文）</h2><div class="item"><span class="k">规格书条款数</span><span class="v">键：spec · 演示值 86</span></div><div class="item"><span class="k">需求条款数</span><span class="v">键：req · 演示值 74</span></div><div class="item"><span class="k">未覆盖需求数</span><span class="v">键：gap · 演示值 6</span></div><div class="item"><span class="k">冲突条款数</span><span class="v">键：conflict · 演示值 2</span></div><div class="item"><span class="k">版本一致</span><span class="v">键：version · 演示值 1</span></div></div>
+<div class="card"><h2><span class="n">5</span>正式件产出</h2><ul style="padding-left:20px;font-size:13px;line-height:2"><li>比对清单</li><li>澄清项</li><li>确认栏</li></ul>
+<div class="warn" style="margin-top:12px"><b>人机边界：</b>AI 只读导出的文件做核对与判定，不写回业务系统；最终准入、改价、停播、赔付、对外承诺由人签署。本页场景与价值为腾讯资源包原文，效率数字为原客户自述，以贵司试点实测为准。</div></div>
+</div><script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fmt(t,v){if(t==='number'){var n=Number(v);return isNaN(n)?'—':(Math.round(n*100)/100).toLocaleString('zh-CN')}return esc(v)}
+function table(headers,rows){var h='<table><thead><tr>';headers.forEach(function(x){h+='<th>'+esc(x)+'</th>'});h+='</tr></thead><tbody>';rows.forEach(function(r){h+='<tr>';r.forEach(function(c){h+='<td>'+esc(c)+'</td>'});h+='</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var s='\ufeff'+headers.join(',')+'\n';rows.forEach(function(r){s+=r.map(function(c){return '"'+String(c===undefined?'':c).replace(/"/g,'""')+'"'}).join(',')+'\n'});var b=new Blob([s],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click()}
+var LAST='';
+function doExport(){var lines=LAST.split('\n').filter(Boolean);exportCSV('NI-CE-01_结果.csv',['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}))}
+function resetAll(){$$('.f input,.f select').forEach(function(e){e.value=e.dataset.d});$('#result').innerHTML='填写输入项后点击「开始计算 / 判定」';LAST=''}
+function run(){var V={};$$('[data-k]').forEach(function(e){var v=e.value;V[e.dataset.k]=(e.dataset.t==='number')?parseFloat(v)||0:v});var o=calc(V);$('#result').innerHTML=o.html;LAST=o.text}
+function ret(label,val,rows){var html='<b>'+esc(label)+'：</b>'+esc(val)+'<br>'+table(['项目','数值'],rows);return {html:html,text:label+' '+val}}
+function calc(V){
+var l=((V.conflict||0)>0||V.version==='否'||(V.batch||0)>=3)?'需澄清/归因':'可继续';
+var h='<b>判定：</b>'+l+'<br>'+table(['项目','数值'],[['总条款/工单/案例',V.spec||V.tickets||V.cases],['冲突/同类/不利',V.conflict||V.same||V.adverse],['版本一致',V.version],['缺项/批次',V.gap||V.batch]]);
+return {html:h,text:'比对判定 '+l};
+}
+run();</script></body></html>

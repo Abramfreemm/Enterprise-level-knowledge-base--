@@ -1,0 +1,23 @@
+{
+  "id": "HW-01",
+  "title": "EOL/PCN 影响评估 —— 一封停产通知，当天落到 BOM 行和订单行上",
+  "role": "hw",
+  "role_name": "硬件研发与物料工程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源比对",
+    "BOM 命中扫描",
+    "变更分类",
+    "库存与在手订单核对"
+  ],
+  "hook": "停产通知人人都在收 · 但通知到「哪些订单要停、哪些料还能切」之间，隔着一张没人拼过的表",
+  "slug": "eol-pcn-impact",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

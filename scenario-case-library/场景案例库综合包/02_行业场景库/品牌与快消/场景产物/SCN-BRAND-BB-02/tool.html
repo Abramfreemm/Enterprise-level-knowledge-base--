@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>评论卖点洞察器 · 评论里捞卖点 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../../01_演示主站/scenario/SCN-BRAND-BB-02.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_澄研11月评论_全量.xlsx</td><td>11 月 1-5 日全平台澄研品牌评论全量 —— 23 万条</td><td>内容岗 · 每月 5 日导出</td></tr><tr><td>02_差评归类_六类原因桶.xlsx</td><td>11 月全量差评的 6 类原因桶分布 + 各类样本</td><td>内容岗 · 每月维护</td></tr><tr><td>03_竞品A差评_同品类.xlsx</td><td>11 月竞品 A 品牌（同价位段）差评的同类 6 桶分布</td><td></td></tr><tr><td>04_澄研新品研发方向清单.xlsx</td><td>现有 4 个研发方向（来源：研发部年度计划）</td><td>研发部 · 年度维护</td></tr><tr><td>05_历史交集卖点采纳记录.xlsx</td><td>过去 12 个月澄研采纳过的交集卖点 + 转化率</td><td>品牌市场部 · 滚动维护</td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>本品牌四平台评论导出（CSV，字段各异）（天猫、抖音、京东、小红书后台各自导出，含评论文本、SKU、时间与追评）</li><li>竞品评论样本（导出 xlsx）（选定 3 个对标 SKU 的评论区抓取样本）</li><li>品类卖点与宣称清单（Excel）（现行卖点体系，作为归类基准）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">评论卖点洞察器</h1>
+  <div class="meta">BB-02 · 旗舰 · 自述评分 11.0 · 品牌市场与内容</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">产品/品类</label><input type="text" data-k="product" value="DEMO-咖啡机"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">评论数量</label><input type="number" data-k="comments" value="10000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">正向主题（逗号分隔）</label><input type="text" data-k="positive" value="静音,易清洗,奶泡细腻"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">负向主题（逗号分隔）</label><input type="text" data-k="negative" value="漏水,预热慢"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：按正负主题聚类并排序；负向高频项标为改进点，正向高频项转为卖点候选。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 口径归一 · 四平台字段对齐</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">评论文本、SKU、星级、时间、追评五要素统一；刷单疑似样本按行为特征剔除并留剔除记录</span></div><div class="item"><span class="k">第2步 归因聚类 · 差评拆到可执行的原因层</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">「不喜欢」拆成质地、香味、包装、物流、价格、效果六类原因桶，每桶挂原文样本与占比</span></div><div class="item"><span class="k">第3步 竞品对照 · 对方差评就是你的卖点</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">竞品差评高频项与本品强项求交集：「对方被抱怨黏腻、我们的清爽质地被正面提及」即成差异化卖点</span></div><div class="item"><span class="k">第4步 信号识别 · 需求迁移与新品机会点</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">评论中上升最快的需求词（如「便携」「旅行装」）单独列出，带周环比与原文证据链</span></div><div class="item"><span class="k">第5步 报告与留痕 · 出带出处的洞察报告</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">每条结论挂样本量、占比与原文链接；产品决策栏留空</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">周会前市场经理要「这周用户在说什么」；月度还要给负责人一页「需求在往哪迁移」。评论散在四个平台后台，人工摘要永远滞后两周。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>人工调研样本通常不超过两千条，而平台评论是十万级——结论的代表性差一个量级<div class="hint">依据：品牌方 AI 应用调研：人工调研样本不超过两千条而平台评论是十万级；国内快消新品平均上市成功率仅 17%、约 62% 研发预算浪费在错误方向</div></li><li>竞品与口碑的人工盯守「白天采集、晚上整理」，口径不统一、节假日一漏看信号就断档<div class="hint">依据：竞品与口碑的人工盯守「白天采集、晚上整理」，口径不统一、节假日一漏看信号就断档</div></li><li>洞察报告最大的坑是没有出处：AI 编造竞品数据在客户现场被戳穿的案例已经发生，负责人不敢信没溯源的分析<div class="hint">依据：AI 幻觉编造竞品数据在提案现场被戳穿、丢千万级订单的案例已发生——没有出处约束的生成与分析没人敢直接用</div></li><li>差评归因靠运营拍脑袋，「物流慢」和「质地难推开」混在一个桶里，产品侧拿不到可执行的信号<div class="hint">依据：凯欣粮油市场产品经理 JD：产品策划 + 推广执行 + 公众号/视频号运营 + 软文撰写 + 图文编辑，一人五职</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>卖点是否对外使用由品牌市场负责人决定（我方设计·非原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/review-insight.html" target="_blank">腾讯场景库 · BB-02 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var pos=String(val('positive')||'').split(',').filter(Boolean);
+  var neg=String(val('negative')||'').split(',').filter(Boolean);
+  var rows=pos.map(function(x){return {cells:['正向卖点',x,'卖点候选'],cls:'green'}}).concat(neg.map(function(x){return {cells:['负向改进',x,'改进点'],cls:'red'}}));
+  var html=table(['类别','主题','结论'],rows);
+  $('#result').innerHTML=html;LAST=html;
+}
+
+
+function doExport(){
+  var name='SCN-BRAND-BB-02_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

@@ -1,0 +1,23 @@
+{
+  "id": "JY-01",
+  "title": "金融返利逐笔核对",
+  "role": "jy",
+  "role_name": "经营与库存",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "返利核对",
+    "模糊返利",
+    "账期",
+    "对账"
+  ],
+  "hook": "返利名目多到财务自己都算不清 · 模糊返利漏一笔就是真金白银",
+  "slug": "rebate-reconciliation",
+  "has_case": true,
+  "library": "汽车流通与出行服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Mf7UeWIN8dCa54nrYHGJ4P"
+}

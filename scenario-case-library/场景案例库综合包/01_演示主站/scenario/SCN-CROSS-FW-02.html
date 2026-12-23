@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开发信个性化与报价 PI 校验 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-CROSS.html">电商与跨境电商</a><span>›</span><a href="../role/CROSS-CROSS-b2b.html">外贸 B2B 业务</a>开发信个性化与报价 PI 校验</div><div class="wrap"><div class="detail-hd">
+<div class="id" style="font-family:monospace;color:#0052D9;font-size:12px">SCN-CROSS-FW-02 · FW-02</div>
+<h1>开发信个性化与报价 PI 校验</h1>
+<div class="hook">FW-01 分级出的一家 A 档德国采购商要 5,000 只 BX-500 的正式报价与 PI，业务员要出一封个性化开发信（还得踩对德国的上班时间）+ 一份不漏成本的到岸报价，PI 条款要全、别到时候</div>
+<div><span class="tag">电商与跨境电商</span><span class="tag">F旗舰</span><span class="tag">开发信</span><span class="tag">报价成本校验</span><span class="tag">FOB/CIF</span><span class="tag">这件事现在是什么样</span></div>
+<div class="kv"><span>级别 <b>旗舰</b></span><span>自述评分 <b>8.8</b></span><span>角色 <b>外贸 B2B 业务</b></span><span>工具形态 <b>calculator</b></span></div>
+</div>
+
+<div class="panel" style="border:2px solid #0052D9;padding:18px 22px">
+<h2 style="margin-bottom:8px">▶ 现在就演示：开发信与报价 PI 成本校验器</h2>
+<div style="font-size:12px;color:#4E5969;margin-bottom:10px">报价只算出厂价，订单做下来是亏的。FOB/CIF 全成本校验。</div>
+<div style="background:#FFF7E6;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400E;margin-bottom:12px">
+演示数据已预填，点「开始计算 / 判定」即可看结果 · 交互工具为我方设计 · 非腾讯原文 · 全部为虚构演示设定</div>
+<iframe class="tool-embed" src="../tools/SCN-CROSS-FW-02.html" loading="eager" scrolling="yes" style="height:720px;margin-top:6px"></iframe>
+<div style="margin-top:10px"><a class="btn" href="../tools/SCN-CROSS-FW-02.html" target="_blank">在新窗口打开完整工具 →</a></div>
+</div>
+
+<div class="panel"><h2>一、这件事现在什么样（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 场景引入页</div>
+<div style="font-size:13px;line-height:1.8;margin-bottom:14px">FW-01 分级出的一家 A 档德国采购商要 5,000 只 BX-500 的正式报价与 PI，业务员要出一封个性化开发信（还得踩对德国的上班时间）+ 一份不漏成本的到岸报价，PI 条款要全、别到时候清不了关或收不回款。</div>
+<div class="sec-title" style="font-size:14px;margin:18px 0 8px">痛点 · 每条都有出处</div><div class="pain">开发信不个性化、不踩时区窗口就石沉大海；研究显示客户更可能在上班后 3 小时内查邮件<div class="ev">依据：外贸开发信与背调（Tradeindata）：客户更可能在上班后 3 小时内查邮件，踩准时区窗口能显著提高回复率；开发信不个性化则石沉大海</div></div><div class="pain">报价只算出厂价，忘了退税、杂费、汇率浮动、运费波动，订单做下来可能亏本<div class="ev">依据：跨境卖家利润自述（今日头条一线复盘）：月 GMV 5 万美元，扣广告 1.2 万、退货 4000、物流异常赔付 2000 后净利仅约 1800 美元、利润率约 3.6%，只算出厂价即下单是最常见的利润坑</div></div><div class="pain">PI/报价单一个字母错或条款不全（漏付款条件、交易术语）就可能无法清关、产生罚金或引发合同纠纷<div class="ev">依据：外贸询盘应答 15 步（Shipping Solutions）：回询盘前须先做受限方（restricted parties）合规筛查；PI 须含双方联系方式/价格条款/付款条件/交易术语/产品明细/交期/银行信息，过于简单会引发合同纠纷</div></div><div class="pain">混淆 FOB/CIF 责任划分、为成交接受高风险付款方式，收汇风险大<div class="ev">依据：外贸询盘应答 15 步（Shipping Solutions）：回询盘前须先做受限方（restricted parties）合规筛查；PI 须含双方联系方式/价格条款/付款条件/交易术语/产品明细/交期/银行信息，过于简单会引发合同纠纷</div></div></div>
+
+<div class="panel"><h2>二、执行闭环 5 步（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 每一步产出都是下一步输入</div>
+<div class="steps"><div class="step"><b>要素校验 · 先判断报价成本项齐不齐</b><div class="d">检查出厂价/退税率/运费/汇率是否齐；缺项标为待补并说明对报价的影响</div></div><div class="step"><b>到岸报价 · FOB/CIF 双口径折算</b><div class="d">按 FOB 与 CIF 分别算到岸单价，退税与运费单列，标明汇率口径</div></div><div class="step"><b>PI 条款校验 · 必备栏与责任划分</b><div class="d">逐项核 PI 是否含双方信息/价格/付款条件/交易术语/交期/银行信息，标出缺项与高风险付款方式</div></div><div class="step"><b>开发信个性化 · 内容与发送窗口</b><div class="d">结合背调线索个性化开发信，给出对方时区的建议发送窗口</div></div><div class="step"><b>留证与签批 · 生成报价 PI 校验表与开发信初稿</b><div class="d">到岸报价 + PI 校验 + 开发信初稿，含编制审核栏，报价与签署留空由人定</div></div></div></div>
+
+<div class="panel"><h2>三、要准备什么（页面原文）</h2><div class="pain">· BX-500 出厂价与产品资料（B2B 批发价梯度、规格、认证）</div><div class="pain">· 出口退税率与实时汇率、海运费表（报价只算出厂价漏掉的就是这些，星标：报价盈亏的关键盲区）</div><div class="pain">· PI 模板与付款条件清单（含交易术语、付款方式、银行信息必备栏）</div></div>
+
+<div class="panel"><h2>四、会产出什么（页面原文）</h2><div class="deliver"><div class="d"><div class="kind">正式件本体</div><b>开发信个性化初稿.docx</b><div style="font-size:12px;color:#4E5969">结合背调的个性化开发信 + 建议发送窗口</div></div><div class="d"><div class="kind">正式件本体</div><b>报价单PI成本校验表.xlsx</b><div style="font-size:12px;color:#4E5969">FOB/CIF 到岸报价 + PI 条款校验 · 含编制审核栏</div></div><div class="d"><div class="kind">可派发清单</div><b>报价成本假设清单.xlsx</b><div style="font-size:12px;color:#4E5969">退税率/汇率/运费等成本假设 + 来源 + 待补项</div></div></div>
+<div style="margin-top:16px;font-size:12px;color:#4E5969">不承诺：不做什么：不替客户拍板报价与付款条件、不代发开发信与 PI；不承诺开发信一定有回复；报价成本以你提供的退税率/汇率/运费为准，缺项标为待补，签署由人。</div></div>
+
+<div class="panel"><h2>五、可以直接复制的提示词（页面原文）</h2>
+<div class="prompt-box">FW 那家德国采购商要 5,000 只 BX-500 的正式报价和 PI，帮我出一封开发信和一份报价。 三个点：报价别只算出厂价，把退税、海运费、汇率都算进去，FOB 和 CIF 两种都给我看；PI 的条款帮我核一遍别漏付款方式和交易术语；开发信帮我按德国的上班时间给个发送窗口。 报多少钱、用什么付款方式我自己定，你把成本算清、条款漏的标出来。 短是因为到岸报价口径、PI 必备栏、时区窗口规则都在能力包里了。你只要说清是哪款、卖给哪国、多少量。</div>
+<button class="btn" onclick="copyPrompt(this)">复制提示词</button></div>
+
+<div class="panel"><h2>六、人工审批边界</h2>
+<div class="approval"><b>AI 做：</b>跨源读取、逐项核对、生成结论与清单（页面原文闭环步骤）<br><b>人决定：</b>最终准入、改价、停播、赔付与对外承诺（页面原文不承诺清单）<br><b>审批点：</b>正式件签批栏留空，由责任人签署（页面原文）<br><b>工具边界（我方设计）：</b>最终报价与 PI 条款由业务负责人签发（页面原文）。</div></div>
+
+<div class="panel"><h2>七、现场可能被问到的问题（页面原文）</h2><div class="pain"><b>你能直接帮我报价、发 PI 吗？</b><div class="ev">不能。报价与付款条件涉及利润和收汇风险、PI 是合同性文件，我们只出初稿与校验，定价与签署由人。</div></div><div class="pain"><b>开发信能保证有回复吗？</b><div class="ev">不能保证。我们做的是个性化 + 踩时区窗口以提高打开与回复概率，回不回取决于客户。</div></div><div class="pain"><b>汇率用哪个？</b><div class="ev">用你提供的实时汇率并标明口径，报价里单列汇率敏感项，结汇日波动的影响会提示，不替你锁死一个数。</div></div><div class="pain"><b>想回顾完整案例？</b><div class="ev">返回场景引入页，可查看完整案例背景、演示步骤与提示词</div></div></div>
+
+<div class="panel"><h2>来源核对</h2>
+<div style="font-size:12px;line-height:2">
+<div>· 场景引入原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/deep-dives/dev-letter-pi-cost-check.html" target="_blank">点开核对</a></div>
+<div>· Live Demo 原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/live-demos/dev-letter-pi-cost-check.html" target="_blank">点开核对</a></div>
+<div>· 最大差异点（页面原文）：</div>
+</div></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

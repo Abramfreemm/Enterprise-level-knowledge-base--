@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选品利润测算与竞品价格体检 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-CROSS.html">电商与跨境电商</a><span>›</span><a href="../role/CROSS-CROSS-merch.html">选品与商品运营</a>选品利润测算与竞品价格体检</div><div class="wrap"><div class="detail-hd">
+<div class="id" style="font-family:monospace;color:#0052D9;font-size:12px">SCN-CROSS-ML-02 · ML-02</div>
+<h1>选品利润测算与竞品价格体检</h1>
+<div class="hook">老板看到 BX-500 月流水冲到五万美元很高兴，要求这周决定要不要追加备货 5000 只；但竞品这两天连续降价并挂了 Coupon，运营需要给出「现在这个价还赚不赚、要不要补货」的判断，还要经得起「</div>
+<div><span class="tag">电商与跨境电商</span><span class="tag">选品与商品运营</span><span class="tag">F旗舰</span><span class="tag">利润测算</span><span class="tag">竞品价格监控</span><span class="tag">安全库存</span></div>
+<div class="kv"><span>级别 <b>旗舰</b></span><span>自述评分 <b>11.0</b></span><span>角色 <b>选品与商品运营</b></span><span>工具形态 <b>calculator</b></span></div>
+</div>
+
+<div class="panel" style="border:2px solid #0052D9;padding:18px 22px">
+<h2 style="margin-bottom:8px">▶ 现在就演示：选品利润测算与价格体检器</h2>
+<div style="font-size:12px;color:#4E5969;margin-bottom:10px">月流水五万美元到手一千八？把广告、物流、退货全扣掉看真实利润。</div>
+<div style="background:#FFF7E6;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400E;margin-bottom:12px">
+演示数据已预填，点「开始计算 / 判定」即可看结果 · 交互工具为我方设计 · 非腾讯原文 · 全部为虚构演示设定</div>
+<iframe class="tool-embed" src="../tools/SCN-CROSS-ML-02.html" loading="eager" scrolling="yes" style="height:720px;margin-top:6px"></iframe>
+<div style="margin-top:10px"><a class="btn" href="../tools/SCN-CROSS-ML-02.html" target="_blank">在新窗口打开完整工具 →</a></div>
+</div>
+
+<div class="panel"><h2>一、这件事现在什么样（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 场景引入页</div>
+<div style="font-size:13px;line-height:1.8;margin-bottom:14px">老板看到 BX-500 月流水冲到五万美元很高兴，要求这周决定要不要追加备货 5000 只；但竞品这两天连续降价并挂了 Coupon，运营需要给出「现在这个价还赚不赚、要不要补货」的判断，还要经得起「你这利润率怎么算出来的」这一问。</div>
+<div class="sec-title" style="font-size:14px;margin:18px 0 8px">痛点 · 每条都有出处</div><div class="pain">很多人只算出厂价就下单，把 GMV 当利润；真实测算扣完广告、退货、物流异常赔付后，月流水五万美元可能只到手一千八<div class="ev">依据：跨境卖家利润自述（今日头条一线复盘）：月 GMV 5 万美元，扣广告 1.2 万、退货 4000、物流异常赔付 2000 后净利仅约 1800 美元、利润率约 3.6%，只算出厂价即下单是最常见的利润坑</div></div><div class="pain">测算表里的头程运价、退货率、广告费占比在下单时拍了个数，之后从不回填实际值去校准，同类新品反复踩同一个利润坑<div class="ev">依据：跨境卖家利润自述（今日头条一线复盘）：月 GMV 5 万美元，扣广告 1.2 万、退货 4000、物流异常赔付 2000 后净利仅约 1800 美元、利润率约 3.6%，只算出厂价即下单是最常见的利润坑</div></div><div class="pain">竞品每天甚至每小时改价，人工盯不过来，等发现自己比竞品贵一截时流量已经掉了<div class="ev">依据：亚马逊广告真实成本（Autron）：行业平均 CPC 约 $0.91，约 22% 的卖家在广告上看不到利润；理想 ACOS 应低于毛利率</div></div><div class="pain">盲目追热点又备货不可逆，货海运到仓热度已过，销毁费加出库费再赔一笔<div class="ev">依据：海外仓隐形亏损一线复盘：询价低价引流、月底冒出托盘占用费/散货分拣费/超期堆存费，多仓数据不通导致一边压仓租一边断货掉排名</div></div></div>
+
+<div class="panel"><h2>二、执行闭环 5 步（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 每一步产出都是下一步输入</div>
+<div class="steps"><div class="step"><b>要素校验 · 先判断测算表的假设值哪些是拍的</b><div class="d">逐项标注假设来源；退货率、广告费占比若为拍值，用订单导出实测值替换并算差额</div></div><div class="step"><b>口径归一 · 把成本项折算到同一张表</b><div class="d">货代报价、平台费率、汇率统一折算到单件成本，列出综合单件成本构成</div></div><div class="step"><b>利润测算 · 多定价与备货量情景</b><div class="d">现价、跟竞品降价后两档定价下的净利率；及格线 20% 逐档标红或标绿</div></div><div class="step"><b>竞品对齐 · 价格带与断货风险</b><div class="d">与 3 个竞对当前到手价并排；按日均销量算安全库存与补货 5000 只的滞销风险</div></div><div class="step"><b>留证与签批 · 生成可签字的选品决策底稿</b><div class="d">结论、假设值来源、情景对比一次生成，推荐意见栏留空</div></div></div></div>
+
+<div class="panel"><h2>三、要准备什么（页面原文）</h2><div class="pain">· BX-500 选品利润测算表（售价-成本-头程-尾程-佣金-退货-广告 逐项，多处假设值是下单时拍的）</div><div class="pain">· 竞品价格抓取表（3 个主要竞对 ASIN 近 14 天售价与 Coupon，更新不规律）</div><div class="pain">· 本店 BX-500 近 30 天订单与退货导出（算真实日均销量、退货率，校准测算表假设）</div></div>
+
+<div class="panel"><h2>四、会产出什么（页面原文）</h2><div class="deliver"><div class="d"><div class="kind">正式件本体</div><b>选品决策测算底稿.xlsx</b><div style="font-size:12px;color:#4E5969">单件成本构成 + 多情景净利率 + 补货断货风险 · 含编制审核栏</div></div><div class="d"><div class="kind">可派发清单</div><b>竞品价格对齐清单.xlsx</b><div style="font-size:12px;color:#4E5969">竞对到手价 + Coupon + BSR 趋势 + 是否需持续监控</div></div><div class="d"><div class="kind">可派发清单</div><b>假设值校准表.xlsx</b><div style="font-size:12px;color:#4E5969">退货率/广告费占比等拍值 vs 实测值 + 差额影响金额</div></div></div>
+<div style="margin-top:16px;font-size:12px;color:#4E5969">不承诺：不做什么：不替客户拍板补不补货、定什么价；不承诺某个选品一定能爆；给出的是不同定价与备货量下的利润与断货风险测算，决策与下单由人做。</div></div>
+
+<div class="panel"><h2>五、可以直接复制的提示词（页面原文）</h2>
+<div class="prompt-box">BX-500 这个月流水冲上来了，老板想追加备货 5000 只，帮我算一下现在这个价到底还赚不赚。 两个点：用我们近 30 天真实的退货率和日均销量去校准测算表，别用我当初拍的数；竞品这两天在降价，帮我并排看一下我们的到手价还有没有竞争力。 补不补货、定什么价我自己拍，你把不同情景的利润和断货风险算清楚给我看。 短是因为利润测算口径、安全库存算法、竞品到手价折算规则都在能力包里了。你只要说清是哪款、想追加多少。</div>
+<button class="btn" onclick="copyPrompt(this)">复制提示词</button></div>
+
+<div class="panel"><h2>六、人工审批边界</h2>
+<div class="approval"><b>AI 做：</b>跨源读取、逐项核对、生成结论与清单（页面原文闭环步骤）<br><b>人决定：</b>最终准入、改价、停播、赔付与对外承诺（页面原文不承诺清单）<br><b>审批点：</b>正式件签批栏留空，由责任人签署（页面原文）<br><b>工具边界（我方设计）：</b>是否选品/补货由商品运营负责人决定（页面原文）。</div></div>
+
+<div class="panel"><h2>七、现场可能被问到的问题（页面原文）</h2><div class="pain"><b>你能直接告诉我补不补货吗？</b><div class="ev">不能，推荐意见栏留空。补货要压资金、担滞销风险，这个责任 AI 不能替你背，我只把利润和风险算清楚。</div></div><div class="pain"><b>竞品价格抓得准吗？</b><div class="ev">抓的是你提供的竞品抓取表里的价，能折算到手价并对齐；实时改价仍建议核对一次当前页面。</div></div><div class="pain"><b>测算表用的汇率是哪个？</b><div class="ev">默认用你表里填的记账汇率并标出，结汇日实际汇率与它的偏差会单列一行，不会悄悄折算。</div></div><div class="pain"><b>想回顾完整案例？</b><div class="ev">返回场景引入页，可查看完整案例背景、演示步骤与提示词</div></div></div>
+
+<div class="panel"><h2>来源核对</h2>
+<div style="font-size:12px;line-height:2">
+<div>· 场景引入原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/deep-dives/selection-profit-price-check.html" target="_blank">点开核对</a></div>
+<div>· Live Demo 原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/live-demos/selection-profit-price-check.html" target="_blank">点开核对</a></div>
+<div>· 最大差异点（页面原文）：</div>
+</div></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

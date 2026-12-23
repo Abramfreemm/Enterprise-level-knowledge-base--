@@ -1,0 +1,18 @@
+{
+  "id": "lib-c691c1a7eb",
+  "name": "品牌与快消",
+  "group": "消费与零售",
+  "version": "1.0.0",
+  "sceneCount": 12,
+  "roles": [
+    "产品法规与标签合规",
+    "品牌市场与内容",
+    "消费者服务与质量协同",
+    "渠道费用与销售运营"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/品牌与快消",
+  "digest": "df14d623183d6b92693daebf4f7bf3cd46baaf9e49ec140d8a14fd5edd42efc8",
+  "workbench": null,
+  "sig": "4o9K-eHogtgkYuqZ19fvKMDgtwp8zt7Ab5ZG__Fg9-1j1t6MxBeUcHeiI2uBrZHKQ_nUZT3NK8GpUcR7qX_PAA"
+}

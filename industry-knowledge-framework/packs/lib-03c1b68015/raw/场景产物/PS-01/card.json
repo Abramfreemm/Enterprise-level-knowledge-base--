@@ -1,0 +1,23 @@
+{
+  "id": "PS-01",
+  "title": "供应商资质到期台账与催办 —— 过期了还在下单的供货方，要有人追",
+  "role": "ps",
+  "role_name": "商品准入与采购",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "资质台账",
+    "到期预警",
+    "催办函",
+    "锁单请示"
+  ],
+  "hook": "台账上写的是「已审核」 · 网盘里的证照上个月就过期了",
+  "slug": "supplier-credential-expiry",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

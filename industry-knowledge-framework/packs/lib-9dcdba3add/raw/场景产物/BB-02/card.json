@@ -1,0 +1,23 @@
+{
+  "id": "BB-02",
+  "title": "安全工器具试验台账与到期预警",
+  "role": "bb",
+  "role_name": "变电运维与线路护线",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "工器具台账",
+    "试验周期",
+    "超期禁用",
+    "低频高危"
+  ],
+  "hook": "台账上验电器「下次试验」停在了去年 · 超期未试的一律禁止使用——墙上的合格证替人担着心",
+  "slug": "safety-tools-ledger",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

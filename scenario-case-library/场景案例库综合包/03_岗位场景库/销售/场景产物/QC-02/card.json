@@ -1,0 +1,21 @@
+{
+  "id": "QC-02",
+  "title": "合同条款与标准模板偏离比对",
+  "role": "qc",
+  "role_name": "报价、折扣与合同评审",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "条款偏离",
+    "偏离方向",
+    "历史同类合同",
+    "法务前置"
+  ],
+  "hook": "客户法务改了七处 · 销售看了一遍说没什么问题",
+  "slug": "contract-clause-deviation",
+  "has_case": true
+}

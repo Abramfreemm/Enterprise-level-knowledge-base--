@@ -1,0 +1,23 @@
+{
+  "id": "BA-03",
+  "title": "笔录要素核对与点评 —— 讯问询问笔录送审前，把时间、签名、逻辑三关先过一遍",
+  "role": "ba",
+  "role_name": "调查取证与文书制作",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "笔录核对",
+    "时间冲突",
+    "要素完整",
+    "历史联动"
+  ],
+  "hook": "笔录是法定证据 · 但最容易错的恰恰是时间对不上、签名页漏了这类「小事」",
+  "slug": "transcript-review",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

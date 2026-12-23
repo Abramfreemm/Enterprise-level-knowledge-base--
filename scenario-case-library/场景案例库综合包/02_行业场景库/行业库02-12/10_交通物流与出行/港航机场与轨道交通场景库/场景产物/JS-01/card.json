@@ -1,0 +1,23 @@
+{
+  "id": "JS-01",
+  "title": "货代多币种自动对账",
+  "role": "js",
+  "role_name": "对账结算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "多币种对账",
+    "应收应付",
+    "跨部门凑资料",
+    "差异归因"
+  ],
+  "hook": "上过系统的财务还在熬夜手工对账 · 报价模板和实际费用模板对不上，系统只是昂贵的硬盘盒",
+  "slug": "multi-currency-recon",
+  "has_case": true,
+  "library": "港航机场与轨道交通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Dv4aSqGXW0M41nCXo0qcFp"
+}

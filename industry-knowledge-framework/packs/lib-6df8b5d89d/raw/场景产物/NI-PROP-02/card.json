@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-PROP-02",
+  "title": "运营日报汇总器",
+  "industry": "物业 / 文旅 / 地产",
+  "customer": "浙江某文旅",
+  "customer_industry": "高端设计师度假酒店 · 多业态",
+  "scene_original": "跨部门任务闭环、运营日报自动化、宴会接待智能编排、会议纪要转待办",
+  "value_original": "报修闭环 2h→30min、会议代办执行率 50%→90%",
+  "scale_original": "报修闭环+70% · 报表自动化+85%",
+  "quote_original": "",
+  "tool_type": "generator",
+  "tool_logic": "客房收入=客房数×出租率×平均房价；总营收=客房收入+餐饮收入；输出日报结构与待办清单",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "客房收入",
+    "总营收",
+    "日报结构"
+  ]
+}

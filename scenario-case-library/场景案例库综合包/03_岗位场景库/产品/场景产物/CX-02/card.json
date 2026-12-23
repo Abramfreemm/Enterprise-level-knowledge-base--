@@ -1,0 +1,21 @@
+{
+  "id": "CX-02",
+  "title": "客户承诺台账",
+  "role": "cx",
+  "role_name": "客户之声",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "售前承诺",
+    "续约风险",
+    "集中登记",
+    "产品侧可查"
+  ],
+  "hook": "销售答应客户的「Q3 一定上」，产品侧从没看见过 · 承诺散落销售微信是续约纠纷之源",
+  "slug": "promise-ledger",
+  "has_case": true
+}

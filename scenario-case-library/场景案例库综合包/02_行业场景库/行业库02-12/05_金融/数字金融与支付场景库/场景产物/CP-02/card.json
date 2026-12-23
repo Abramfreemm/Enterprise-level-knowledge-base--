@@ -1,0 +1,23 @@
+{
+  "id": "CP-02",
+  "title": "营销宣传与协议文本合规审查 —— 205 万罚单里写着「夸大误导」四个字",
+  "role": "cp",
+  "role_name": "客诉与监管合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "禁用语比对",
+    "夸大误导识别",
+    "息费披露",
+    "留证审查"
+  ],
+  "hook": "业务说文案越响越好 · 罚单说「营销宣传夸大误导」值两百万",
+  "slug": "marketing-compliance-review",
+  "has_case": true,
+  "library": "数字金融与支付场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/uqFh3tA2k7P4493D19I1FK"
+}

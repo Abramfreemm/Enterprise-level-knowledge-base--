@@ -1,0 +1,24 @@
+{
+  "id": "EQ-01",
+  "title": "同一位号重复报修归集",
+  "role": "eq",
+  "role_name": "设备仪表",
+  "tier": "F旗舰",
+  "truth": "T2",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "重复报修",
+    "位号聚合",
+    "慢性病设备",
+    "根治立项",
+    "跨年跨班组"
+  ],
+  "hook": "同一台设备十四个月修了七次 · 每次都是几百块的小修，从没人把七次加起来看",
+  "slug": "repeat-repair",
+  "has_case": true,
+  "library": "流程制造",
+  "source_url": "https://www.workbuddy.cn/space/d/frmHk2EutuzPEJEw8Xk2OC"
+}

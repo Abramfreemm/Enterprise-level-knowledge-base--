@@ -1,0 +1,23 @@
+{
+  "id": "PT-01",
+  "title": "条款通俗化解读卡 —— 全渠道一个口径的大白话底座",
+  "role": "pt",
+  "role_name": "产品与条款",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "条款解读",
+    "口径统一",
+    "非结构化阅读",
+    "跨源比对"
+  ],
+  "hook": "条款写得越严谨，一线转述得越离谱 · 罚单罚的从来不是条款，是转述",
+  "slug": "clause-plain-card",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "SO-03",
+  "title": "合同到期与续签盘点",
+  "role": "so",
+  "role_name": "销售运营与复盘",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 4,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "到期盘点",
+    "通知期",
+    "涨价条款",
+    "续签依据"
+  ],
+  "hook": "制度写着提前三十天提醒续签 · 实际靠销售的记性",
+  "slug": "contract-renewal-sweep",
+  "has_case": true
+}

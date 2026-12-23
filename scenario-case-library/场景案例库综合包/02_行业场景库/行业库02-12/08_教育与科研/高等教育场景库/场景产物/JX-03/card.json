@@ -1,0 +1,23 @@
+{
+  "id": "JX-03",
+  "title": "院系会议纪要与待办督办 —— 党政联席会散会即出纪要，上次会议定的六件事这次谁还没交卷",
+  "role": "jx",
+  "role_name": "教学运行与考务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "13.2",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "语音转写",
+    "纪要生成",
+    "待办督办",
+    "跨场核验"
+  ],
+  "hook": "每周一场党政联席会 · 纪要一周后才发出去，待办下一次开会前没人再提",
+  "slug": "meeting-minutes-followup",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

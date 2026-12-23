@@ -1,0 +1,24 @@
+{
+  "id": "DC-02",
+  "title": "被消音报警未闭环清单",
+  "role": "dc",
+  "role_name": "中控内操",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "报警管理",
+    "闭环核查",
+    "跨班组聚合",
+    "重大隐患第十二条",
+    "驻留报警"
+  ],
+  "hook": "每一条报警都被规范地确认了 · 二十一天里没有任何一条留下过原因分析",
+  "slug": "alarm-not-closed",
+  "has_case": true,
+  "library": "流程制造",
+  "source_url": "https://www.workbuddy.cn/space/d/frmHk2EutuzPEJEw8Xk2OC"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RD-01",
+  "title": "靶点竞争格局四源盘点",
+  "role": "rd",
+  "role_name": "研发立项情报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.1",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "竞争格局",
+    "跨源归并",
+    "去重判定",
+    "立项支持"
+  ],
+  "hook": "商业库说 60 项 · 自己数出 87 条 · 真正在研的可能只有 41",
+  "slug": "target-landscape",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

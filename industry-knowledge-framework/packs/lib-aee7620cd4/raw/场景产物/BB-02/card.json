@@ -1,0 +1,24 @@
+{
+  "id": "BB-02",
+  "title": "备案报审材料整理",
+  "role": "bb",
+  "role_name": "筹备制片（统筹与执行制片）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.5",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "备案申报",
+    "材料凑齐",
+    "成本配置",
+    "特定画面说明",
+    "提交前检查"
+  ],
+  "hook": "备案材料要跨四个部门讨一个礼拜 · 而其中大半内容在剧本和财务表里早就写好了",
+  "slug": "filing-dossier",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

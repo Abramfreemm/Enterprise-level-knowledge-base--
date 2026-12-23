@@ -1,0 +1,23 @@
+{
+  "id": "AA-01",
+  "title": "教研知识库沉淀 —— 老师可以走，课和经验要留下",
+  "role": "aa",
+  "role_name": "教研与课程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "多源整合",
+    "知识管理",
+    "经验沉淀",
+    "离职交接"
+  ],
+  "hook": "机构最值钱的教研资产在老师脑子里和手机里 · 老师一离职，课程体系回到起点",
+  "slug": "teaching-knowledge-base",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

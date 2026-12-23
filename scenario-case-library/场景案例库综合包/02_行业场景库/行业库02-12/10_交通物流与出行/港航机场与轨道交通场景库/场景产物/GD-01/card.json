@@ -1,0 +1,23 @@
+{
+  "id": "GD-01",
+  "title": "到港超期免费期预警",
+  "role": "gd",
+  "role_name": "跟踪调度",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "到港预警",
+    "免堆免箱",
+    "双轨计费",
+    "滞箱费"
+  ],
+  "hook": "免堆期和免箱期是两个日期，超了就是阶梯涨的滞箱费 · 没人盯，钱就一天天漏出去",
+  "slug": "arrival-alert",
+  "has_case": true,
+  "library": "港航机场与轨道交通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Dv4aSqGXW0M41nCXo0qcFp"
+}

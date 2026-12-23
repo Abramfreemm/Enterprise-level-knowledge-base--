@@ -1,0 +1,23 @@
+{
+  "id": "GA-02",
+  "title": "防沉迷与概率公示逐条核对 —— 限充档位、公示精度，抽查来了先问的就是这两页",
+  "role": "ga",
+  "role_name": "版号与合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "法规逐条比对",
+    "风险拦截",
+    "留证归档",
+    "未成年人保护"
+  ],
+  "hook": "防沉迷系统「接入了」和「配置对了」是两回事 · 监管查的从来是后者，而后者没有任何系统会替你查",
+  "slug": "fangchen-gacha-compliance",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

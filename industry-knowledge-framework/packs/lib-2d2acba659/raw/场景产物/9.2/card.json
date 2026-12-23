@@ -1,0 +1,24 @@
+{
+  "id": "9.2",
+  "title": "交付风险评估",
+  "role": "discrete",
+  "role_name": "品质工程（品质）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "五档处置结论",
+    "三条硬拦截红线",
+    "客户协议条款核对",
+    "待确认事项清单",
+    "先例台账沉淀"
+  ],
+  "hook": "货明天要发·这批到底能不能放",
+  "slug": "9.2-delivery-risk",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

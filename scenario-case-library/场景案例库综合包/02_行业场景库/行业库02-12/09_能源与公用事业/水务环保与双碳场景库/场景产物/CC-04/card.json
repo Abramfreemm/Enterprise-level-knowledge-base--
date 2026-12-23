@@ -1,0 +1,23 @@
+{
+  "id": "CC-04",
+  "title": "环保法规与标准更新影响简报 —— 新规落到「我们集团要改什么」",
+  "role": "cc",
+  "role_name": "环保合规与督察应对",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "法规跟踪",
+    "影响分析",
+    "行动清单",
+    "无人跟踪"
+  ],
+  "hook": "法规标准月月在更新 · 但没有人的岗位职责里写着「盯法规」——都是检查时才知道改了",
+  "slug": "regulation-radar",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

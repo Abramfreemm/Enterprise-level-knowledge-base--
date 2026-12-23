@@ -1,0 +1,21 @@
+{
+  "id": "VA-03",
+  "title": "事故复盘初稿",
+  "role": "va",
+  "role_name": "验收与发布",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "时间线自动梳理",
+    "5Why 辅助",
+    "改进项跟踪",
+    "30 分钟初稿"
+  ],
+  "hook": "事故复盘停在「下次注意」—— 三个月后同类事故再来一次 · 复盘的价值在改进项闭环，初稿是闭环的起点",
+  "slug": "incident-postmortem",
+  "has_case": true
+}

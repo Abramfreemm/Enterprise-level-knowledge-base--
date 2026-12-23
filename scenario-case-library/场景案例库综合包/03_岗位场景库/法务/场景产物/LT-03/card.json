@@ -1,0 +1,21 @@
+{
+  "id": "LT-03",
+  "title": "收到律师函应急包",
+  "role": "lt",
+  "role_name": "诉讼支持与对外文书",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "索赔函拆解",
+    "三选项测算",
+    "权利稳定性初检",
+    "15 日倒计时"
+  ],
+  "hook": "收到一封索赔 12 万的律师函 · 老板的第一反应是「息事宁人」，第二反应是「我们侵权了吗」",
+  "slug": "incoming-letter-response",
+  "has_case": true
+}

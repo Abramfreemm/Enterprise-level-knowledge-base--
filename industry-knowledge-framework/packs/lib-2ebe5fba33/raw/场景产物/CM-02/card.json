@@ -1,0 +1,23 @@
+{
+  "id": "CM-02",
+  "title": "认证证书与检测报告台账有效性核查",
+  "role": "cm",
+  "role_name": "认证与合规工程师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "证书四维台账",
+    "覆盖范围校验",
+    "CDF 与实物一致性",
+    "到期分级预警"
+  ],
+  "hook": "证书没过期、报告在柜子里、CDF 填得很全 · 但采购换的那个接触器，从来没人通知认证",
+  "slug": "cert-validity-ledger",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

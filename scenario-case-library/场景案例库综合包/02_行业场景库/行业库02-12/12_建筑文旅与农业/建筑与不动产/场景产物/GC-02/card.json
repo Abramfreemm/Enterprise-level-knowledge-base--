@@ -1,0 +1,23 @@
+{
+  "id": "GC-02",
+  "title": "隐蔽工程验收记录与材料进场验收",
+  "role": "gc",
+  "role_name": "工程/现场",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "隐蔽验收",
+    "材料进场",
+    "见证取样",
+    "图像资料"
+  ],
+  "hook": "隐蔽验收表每一栏都填了 · 图像资料编号那一栏却常常空着",
+  "slug": "hidden-work-acceptance",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

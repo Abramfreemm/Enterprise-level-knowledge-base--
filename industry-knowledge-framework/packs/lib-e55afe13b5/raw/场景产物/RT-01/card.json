@@ -1,0 +1,23 @@
+{
+  "id": "RT-01",
+  "title": "门店周报异常标红版",
+  "role": "rt",
+  "role_name": "零售督导",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.6",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "每周高频",
+    "多店归一",
+    "异常标红",
+    "行动闭环"
+  ],
+  "hook": "18 家店每周填 18 份周报 · 口径不齐，总部拼一晚，会上没人看",
+  "slug": "store-weekly-review",
+  "has_case": true,
+  "library": "时尚服饰场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Kl9lrQajq92A5cy9pCtqwj"
+}

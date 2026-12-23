@@ -1,0 +1,21 @@
+{
+  "id": "DL-05",
+  "title": "微信催款留证指引",
+  "role": "dl",
+  "role_name": "应收账款与时效抢救",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "20.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "判例口径",
+    "有效中断三要素",
+    "录屏存证",
+    "话术模板"
+  ],
+  "hook": "天天在微信上催款 · 到了法庭才发现：没让对方确认过金额，连对方是谁都证明不了",
+  "slug": "wechat-evidence-guide",
+  "has_case": true
+}

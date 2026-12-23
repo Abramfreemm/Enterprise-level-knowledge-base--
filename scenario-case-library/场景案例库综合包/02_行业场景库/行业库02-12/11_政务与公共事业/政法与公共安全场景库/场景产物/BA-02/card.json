@@ -1,0 +1,23 @@
+{
+  "id": "BA-02",
+  "title": "安全生产检查文书链 —— 一次检查四份文书一次成链，法条到条款、签批到层级",
+  "role": "ba",
+  "role_name": "调查取证与文书制作",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "检查文书链",
+    "法条引用",
+    "隐患对照",
+    "闭环文书"
+  ],
+  "hook": "现场查出的问题都记得 · 回来四份文书法条串不起来，复查时说不出「改成什么样了」",
+  "slug": "safety-inspection-docs",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

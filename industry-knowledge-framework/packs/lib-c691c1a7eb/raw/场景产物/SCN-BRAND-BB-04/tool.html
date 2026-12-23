@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新品上市过会清单器 · 新品上市从方案到过会 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../../01_演示主站/scenario/SCN-BRAND-BB-04.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_上市会检查清单_初版.xlsx</td><td>上市会筹备组维护的检查清单 —— 共 32 项</td><td>上市会筹备组 · 每周更新</td></tr><tr><td>02_返利政策_V2.1与V2.2对照.xlsx</td><td>返利政策 V2.1（11-08 发布）与 V2.2（11-22 发布）的对照</td><td></td></tr><tr><td>03_46家经销商分级表.xlsx</td><td>46 家经销商按年采规模分级的清单</td><td>渠道销售 · 月度维护</td></tr><tr><td>04_上市会附件清单_目标版.xlsx</td><td>上市会需给到每个渠道的 6 份附件清单（目标态）</td><td></td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>上市项目档案（立项书+时间表 xlsx）（研发立项时定的窗口、目标与里程碑）</li><li>跨部门留档文件包（备案回执、检测报告、包材审核、渠道政策）（散在法规邮箱、云盘与销售合同附件里的「已存在证据」）</li><li>历史上市复盘（docx/xlsx）（上两代产品的上市会材料与事后复盘，含当时踩的坑）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">新品上市过会清单器</h1>
+  <div class="meta">BB-04 · 标准 · 自述评分 8.5 · 品牌市场与内容</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">新品名称</label><input type="text" data-k="product" value="DEMO-新品D"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="pricing" checked><span>价格与毛利已确认</span></label></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="compliance" checked><span>合规材料齐全</span></label></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="channel"><span>渠道一页纸已完成</span></label></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="stock" checked><span>首批备货已锁定</span></label></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：任一项未勾 = 不建议过会；列出未完成项与责任人。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 清单构建 · 按历史复盘与上市模板生成检查项</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">从历史复盘里提取当时漏过的项，生成「本产品检查清单」——历史踩过的坑单列</span></div><div class="item"><span class="k">第2步 自动取数验证 · 每项从留档文件里找证据</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">备案号、检测报告编号、标签审核结论、渠道政策版本逐项取数；取到的填「已验证+出处」，取不到的标「缺口+影响」</span></div><div class="item"><span class="k">第3步 缺口分级 · 没验证的项按影响排序</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">缺口按「影响上市窗口」「影响渠道铺货」「仅留档要求」三级排序，每条写明卡在谁那里</span></div><div class="item"><span class="k">第4步 材料起草 · 上市方案与渠道一页纸初稿</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">方案含目标、人群、卖点（引用 BB-02 评论洞察的带出处卖点）、渠道组合与时间表；渠道一页纸含政策、返利与话术要点</span></div><div class="item"><span class="k">第5步 上市会包 · 打包三份材料与验证底稿</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">签批栏留空；验证底稿附在检查清单后，每项证据可点开溯源</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">新品立项通过到上市窗口只有 12 周，上市方案、检查清单、渠道一页纸三份材料要在上市会前一周备齐，凑资料的邮件和群里催了一个月。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>上市检查要凑齐法规、供应链、市场三方信息，任何一方单独都凑不齐——大厂有门径管理 7 阶段 5 闸门与法务一票否决，中小品牌没有这套建制<div class="hint">依据：快消新品门径管理：7 大阶段 5 道评审闸门、法务一票否决——大厂有这套建制，中小品牌没有</div></li><li>新品失败率 70-80%，失败根因是定位与内部对不齐而不是创意数量不足——上市前的交叉验证环节最值钱也最容易被砍<div class="hint">依据：SEI：CPG 新品失败率 70-80%，失败根因是定位与内部对不齐而非创意数量不足</div></li><li>国内快消平均上市成功率仅 17%、约六成研发预算浪费在错误方向——上市会前每个未验证假设都是钱<div class="hint">依据：品牌方 AI 应用调研：人工调研样本不超过两千条而平台评论是十万级；国内快消新品平均上市成功率仅 17%、约 62% 研发预算浪费在错误方向</div></li><li>中小企业上不了重系统：钱不够、数不通、人不行三道坎，上市材料准备必须轻量<div class="hint">依据：盐津铺子：快消中小企业上 AI 的三道坎——钱不够、数不通、人不行；场景必须轻、按月订阅、不碰产线</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>是否过会与上市时间由上市决策会拍板（我方设计·非原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/launch-pack.html" target="_blank">腾讯场景库 · BB-04 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+var CHECKS=[{"key": "pricing", "label": "价格与毛利已确认"}, {"key": "compliance", "label": "合规材料齐全"}, {"key": "channel", "label": "渠道一页纸已完成"}, {"key": "stock", "label": "首批备货已锁定"}];
+function run(){
+  var rows=[], go=0, nogo=0;
+  var items = CHECKS;
+  items.forEach(function(f){
+    var ok = val(f.key)===true || val(f.key)==='true';
+    var v = val(f.key);
+    rows.push({cells:[f.label, (typeof v==='boolean'?(v?'已确认':'未确认'):v), ok?'Go':'No-Go'], cls:ok?'green':'red'});
+    if(ok) go++; else nogo++;
+  });
+  var rate = items.length? go/items.length*100:0;
+  LAST = table(['检查项','当前值','判定'],rows)
+    + row('可播项',go,'v-green') + row('不可播项',nogo,'v-red') + row('可播率',pct(rate));
+  $('#result').innerHTML=LAST;
+}
+
+
+function doExport(){
+  var name='SCN-BRAND-BB-04_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

@@ -1,0 +1,21 @@
+{
+  "id": "CM-02",
+  "title": "签约对方资信核查摘要",
+  "role": "cm",
+  "role_name": "合规与风险防守",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "工商+涉诉+失信",
+    "红绿灯",
+    "认缴≠有钱",
+    "付款结构建议"
+  ],
+  "hook": "新客户要 60 天账期 · 注册资本 500 万是认缴的，实缴期限 2045 年",
+  "slug": "counterparty-credit-check",
+  "has_case": true
+}

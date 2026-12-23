@@ -1,0 +1,21 @@
+{
+  "id": "RC-03",
+  "title": "招聘漏斗月报与渠道 ROI",
+  "role": "rc",
+  "role_name": "招聘与人才获取（合规切分）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "漏斗转化",
+    "单人成本",
+    "渠道 ROI",
+    "内推诊断"
+  ],
+  "hook": "老板问「招聘预算花哪了」· HR 答不上来，因为数据散在五个平台后台里",
+  "slug": "recruitment-funnel-report",
+  "has_case": true
+}

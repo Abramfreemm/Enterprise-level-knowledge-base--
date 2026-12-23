@@ -1,0 +1,23 @@
+{
+  "id": "BY-01",
+  "title": "毕业论文材料链自查 —— 开题、中期、答辩、归档四段材料逐人核对，抽检通报来之前先自己过一遍",
+  "role": "by",
+  "role_name": "毕业与就业出口",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.2",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "材料链核对",
+    "抽检防御",
+    "合规自查",
+    "逐人台账"
+  ],
+  "hook": "抽检 2% 听起来是小事 · 抽中一篇「存在问题论文」的后果链是撤销学位→追责导师→核减招生→撤销学位点",
+  "slug": "thesis-material-check",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

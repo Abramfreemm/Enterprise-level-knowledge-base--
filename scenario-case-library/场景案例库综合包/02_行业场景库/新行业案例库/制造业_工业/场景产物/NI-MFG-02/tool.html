@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCB 物料多维评价器 · 广州视声智能 · WorkBuddy 新行业案例</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:9px 14px;font-size:12px;color:#92400E;margin-bottom:14px;line-height:1.7}
+.banner a{float:right;color:#0052D9;font-weight:600;margin-left:14px}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.header h1{font-size:20px;font-weight:600;margin-bottom:4px}
+.header .meta{font-size:12px;opacity:.9}
+.card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.card h2{font-size:15px;color:#0052D9;margin-bottom:12px;font-weight:600}
+.card h2 .n{display:inline-block;background:#0052D9;color:#fff;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;font-size:12px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.f label{font-size:12px;color:#4E5969;display:block;margin-bottom:4px}
+.f input,.f select{width:100%;padding:8px 10px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;color:#1D2129;background:#fff}
+.actions{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:#0052D9;color:#fff;border:none;border-radius:7px;padding:9px 18px;font-size:13px;cursor:pointer}
+.btn.g{background:#fff;color:#0052D9;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border:1px solid #D6E4FF;border-radius:8px;padding:16px;font-size:13px;min-height:60px;line-height:1.9}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}
+.result th,.result td{border:1px solid #D6E4FF;padding:6px 8px;text-align:left}
+.result th{background:#E8F0FE;color:#003CAB}
+.hint{font-size:12px;color:#4E5969;margin-top:10px;line-height:1.8}
+.item{padding:9px 0;border-bottom:1px solid #D6E4FF;font-size:13px}
+.item:last-child{border-bottom:none}
+.item .k{color:#0052D9;font-weight:600}
+.item .v{color:#4E5969;font-size:12px;margin-left:8px}
+.src{font-size:12px;color:#4E5969;line-height:1.9}
+.src a{color:#0052D9}
+.warn{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;font-size:12px;color:#92400E;line-height:1.8}
+.quote{background:#E8F0FE;border-left:3px solid #0052D9;padding:10px 14px;font-size:13px;color:#003CAB;margin-top:10px}
+@media(max-width:640px){.wrap{padding:12px}.banner a{float:none;display:block;margin:6px 0 0}}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯资源包原文：</b>客户名/行业/场景/价值来自腾讯资源包；<b>我方设计 · 非腾讯原文：</b>工具判定逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../index.html">← 返回案例库</a></div>
+<div class="header"><h1>PCB 物料多维评价器</h1>
+<div class="meta">NI-MFG-02 · 制造业 / 工业 · 广州视声智能（建筑智能化 / PCB 制造 · 北交所 920976）· calculator</div></div>
+<div class="card" style="border:2px solid #0052D9">
+<h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+<div class="grid"><div class="f"><label>价格得分(0-100)</label><input data-k="price" data-t="number" data-d="72" value="72"></div><div class="f"><label>交期得分(0-100)</label><input data-k="lead" data-t="number" data-d="88" value="88"></div><div class="f"><label>质量得分(0-100)</label><input data-k="quality" data-t="number" data-d="91" value="91"></div><div class="f"><label>供应稳定得分(0-100)</label><input data-k="supply" data-t="number" data-d="65" value="65"></div><div class="f"><label>价格权重</label><input data-k="wp" data-t="number" data-d="0.3" value="0.3"></div><div class="f"><label>交期权重</label><input data-k="wl" data-t="number" data-d="0.2" value="0.2"></div><div class="f"><label>质量权重</label><input data-k="wq" data-t="number" data-d="0.3" value="0.3"></div><div class="f"><label>供应权重</label><input data-k="ws" data-t="number" data-d="0.2" value="0.2"></div></div>
+<div class="actions"><button class="btn" onclick="run()">开始计算 / 判定</button><button class="btn g" onclick="resetAll()">重置</button><button class="btn g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card"><h2><span class="n">2</span>输出结果</h2><div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+<div class="hint">判定逻辑（我方设计 · 非腾讯原文）：加权总分=价格×0.3+交期×0.2+质量×0.3+供应×0.2；≥80 推荐，60-79 备选，&lt;60 淘汰</div></div>
+<div class="card"><h2><span class="n">3</span>客户真实场景（腾讯资源包原文）</h2>
+<div class="src"><b>客户：</b>广州视声智能 ／ 建筑智能化 / PCB 制造 · 北交所 920976<br>
+<b>场景：</b>PCB 物料多维度评价、动态库存与采购联合决策<br><b>规模：</b>营收 3.02 亿 · 上千种 PCB 物料 · 上万种材料<br><b>价值：</b>PCB 单轮评价 2 天→半小时（≈96 倍）；库存决策 3 天→2 小时（≈36 倍）；覆盖上万种材料</div>
+<div class="quote">「拿到任何事情，任何工作要先让 AI 做，要相信它。」—— 李利苹</div>
+<div class="src" style="margin-top:10px">来源：<a href="https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X" target="_blank">https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X</a></div></div>
+<div class="card"><h2><span class="n">4</span>输入项说明（我方设计 · 非腾讯原文）</h2><div class="item"><span class="k">价格得分(0-100)</span><span class="v">键：price · 演示值 72</span></div><div class="item"><span class="k">交期得分(0-100)</span><span class="v">键：lead · 演示值 88</span></div><div class="item"><span class="k">质量得分(0-100)</span><span class="v">键：quality · 演示值 91</span></div><div class="item"><span class="k">供应稳定得分(0-100)</span><span class="v">键：supply · 演示值 65</span></div><div class="item"><span class="k">价格权重</span><span class="v">键：wp · 演示值 0.3</span></div><div class="item"><span class="k">交期权重</span><span class="v">键：wl · 演示值 0.2</span></div><div class="item"><span class="k">质量权重</span><span class="v">键：wq · 演示值 0.3</span></div><div class="item"><span class="k">供应权重</span><span class="v">键：ws · 演示值 0.2</span></div></div>
+<div class="card"><h2><span class="n">5</span>正式件产出</h2><ul style="padding-left:20px;font-size:13px;line-height:2"><li>加权总分</li><li>推荐等级</li><li>分项贡献表</li></ul>
+<div class="warn" style="margin-top:12px"><b>人机边界：</b>AI 只读导出的文件做核对与判定，不写回业务系统；最终准入、改价、停播、赔付、对外承诺由人签署。本页场景与价值为腾讯资源包原文，效率数字为原客户自述，以贵司试点实测为准。</div></div>
+</div><script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fmt(t,v){if(t==='number'){var n=Number(v);return isNaN(n)?'—':(Math.round(n*100)/100).toLocaleString('zh-CN')}return esc(v)}
+function table(headers,rows){var h='<table><thead><tr>';headers.forEach(function(x){h+='<th>'+esc(x)+'</th>'});h+='</tr></thead><tbody>';rows.forEach(function(r){h+='<tr>';r.forEach(function(c){h+='<td>'+esc(c)+'</td>'});h+='</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var s='\ufeff'+headers.join(',')+'\n';rows.forEach(function(r){s+=r.map(function(c){return '"'+String(c===undefined?'':c).replace(/"/g,'""')+'"'}).join(',')+'\n'});var b=new Blob([s],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click()}
+var LAST='';
+function doExport(){var lines=LAST.split('\n').filter(Boolean);exportCSV('NI-MFG-02_结果.csv',['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}))}
+function resetAll(){$$('.f input,.f select').forEach(function(e){e.value=e.dataset.d});$('#result').innerHTML='填写输入项后点击「开始计算 / 判定」';LAST=''}
+function run(){var V={};$$('[data-k]').forEach(function(e){var v=e.value;V[e.dataset.k]=(e.dataset.t==='number')?parseFloat(v)||0:v});var o=calc(V);$('#result').innerHTML=o.html;LAST=o.text}
+function ret(label,val,rows){var html='<b>'+esc(label)+'：</b>'+esc(val)+'<br>'+table(['项目','数值'],rows);return {html:html,text:label+' '+val}}
+function calc(V){
+var tot=(V.price||0)*(V.wp||0)+(V.lead||0)*(V.wl||0)+(V.quality||0)*(V.wq||0)+(V.supply||0)*(V.ws||0);
+var lvl=tot>=80?'推荐':(tot>=60?'备选':'淘汰');
+var h='<b>加权总分：</b>'+fmt('number',tot)+' ／ <b>等级：</b>'+lvl+'<br>'+table(['分项','得分','权重'],[['价格',V.price,V.wp],['交期',V.lead,V.wl],['质量',V.quality,V.wq],['供应稳定',V.supply,V.ws]]);
+return {html:h,text:'加权总分 '+fmt('number',tot)+'，'+lvl};
+}
+run();</script></body></html>

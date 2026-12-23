@@ -1,0 +1,12 @@
+{
+  "_note": "虚构案例 · 演示设定。真实试点以客户导出的文件为准。",
+  "tool": "招投标验标器",
+  "customer": "广东轩辕网络",
+  "fields": {
+    "qual": 1,
+    "sign": 1,
+    "deadline": 1,
+    "format": 1,
+    "price": 1
+  }
+}

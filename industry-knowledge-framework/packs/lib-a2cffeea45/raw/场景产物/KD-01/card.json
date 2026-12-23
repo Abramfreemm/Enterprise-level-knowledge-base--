@@ -1,0 +1,23 @@
+{
+  "id": "KD-01",
+  "title": "网点-总部罚款对账与举证",
+  "role": "kd",
+  "role_name": "快递网点",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "罚款申诉",
+    "总部对账",
+    "举证材料",
+    "签收率"
+  ],
+  "hook": "总部罚了多少，网点月底才知道 · 该不该认，全凭一张看不清明细的罚款单",
+  "slug": "outlet-fine-appeal",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

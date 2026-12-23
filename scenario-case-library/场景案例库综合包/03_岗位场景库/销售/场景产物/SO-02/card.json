@@ -1,0 +1,21 @@
+{
+  "id": "SO-02",
+  "title": "丢单复盘事实时间线重建",
+  "role": "so",
+  "role_name": "销售运营与复盘",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "事实时间线",
+    "决策链缺口",
+    "报价版本",
+    "异议未回应"
+  ],
+  "hook": "复盘结论三句话 · 报价太高、联系人离职、对手价格低",
+  "slug": "lost-deal-timeline",
+  "has_case": true
+}

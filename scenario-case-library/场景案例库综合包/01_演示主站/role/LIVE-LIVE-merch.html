@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>货品与商务履约负责人 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-LIVE.html">直播电商与内容带货</a>货品与商务履约负责人</div><div class="wrap"><div class="sec-title">货品与商务履约负责人 · 2 个场景</div>
+<div class="truth-strip"><b>真实性说明：</b>痛点、闭环步骤、产出物、评分、提示词均来自<b>腾讯场景库页面原文</b>；交互工具与计算逻辑为<b>我方设计 · 非腾讯原文</b>；演示公司与数字均为虚构设定。不承诺效率百分比，高风险动作一律人工审批。</div><div class="scene-grid"><a class="scene-card" href="../tools/SCN-LIVE-HP-01.html">
+<div class="id">HP-01<span class="badge flag">旗舰</span></div>
+<h4>货盘可播状态联检</h4><div class="hook">澄光生活科技（虚构）准备 2026-09-05 的秋季家清专场，运营已经排好 18 个 SKU；开播前业务负责人追问：哪</div>
+<div><span class="tag">直播电商与内容带货</span><span class="tag">货品与商务履约负责人</span><span class="tag">F旗舰</span><span class="tag">货盘联检</span></div>
+<div class="foot"><span style="color:#0052D9">▶ 货盘可播状态联检器</span><span class="score">评分 15.0</span></div></a><a class="scene-card" href="../tools/SCN-LIVE-HP-02.html">
+<div class="id">HP-02<span class="badge std">标准</span></div>
+<h4>达人合作履约证据包</h4><div class="hook">品牌准备结算达人 DL-428 的 36,000 元坑位费和佣金，商务说已开播，财务追问合同约定的时长、SKU、素材授权</div>
+<div><span class="tag">直播电商与内容带货</span><span class="tag">货品与商务履约负责人</span><span class="tag">S标准</span><span class="tag">达人履约</span></div>
+<div class="foot"><span style="color:#0052D9">▶ 达人履约证据包核对器</span><span class="score">评分 13.8</span></div></a></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

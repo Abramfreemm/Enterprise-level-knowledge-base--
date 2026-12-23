@@ -1,0 +1,18 @@
+{
+  "id": "lib-e3762be1cf",
+  "name": "广告图片生成场景库",
+  "group": "数字内容与创意",
+  "version": "1.0.0",
+  "sceneCount": 9,
+  "roles": [
+    "创意指导",
+    "客户统筹",
+    "投放复盘",
+    "视觉制作"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/行业库02-12/03_数字内容与创意/广告图片生成场景库",
+  "digest": "dfc8a8c35e9959c25e114bd0655c944e9aee11989ce4fbd7d33d70422c965afe",
+  "workbench": "工作台.html",
+  "sig": "txNwyCSgAevb0TCovHK7fYXi8pYA9tggU-ej1WMNCtpEHlIkhd19pMkwEibQIXL3Ojdt25FzbiwLZLYQKtRyDg"
+}

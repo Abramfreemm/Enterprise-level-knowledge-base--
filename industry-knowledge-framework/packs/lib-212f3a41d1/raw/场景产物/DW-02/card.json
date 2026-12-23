@@ -1,0 +1,23 @@
+{
+  "id": "DW-02",
+  "title": "考核扣分对账 —— 被扣的每一分都要能对上工单号",
+  "role": "dw",
+  "role_name": "代维与考核结算",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "证据链校验",
+    "口径核对",
+    "留证归档"
+  ],
+  "hook": "扣分单上只有条款和分数 · 申诉证据要翻五套系统",
+  "slug": "assessment-deduction-audit",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

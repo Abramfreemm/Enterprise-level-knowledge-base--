@@ -1,0 +1,21 @@
+{
+  "id": "CH-02",
+  "title": "渠道价格体系一致性与窜货证据链",
+  "role": "ch",
+  "role_name": "渠道政策与返利核算",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "价格倒挂",
+    "批号流向",
+    "证据链",
+    "认定流程"
+  ],
+  "hook": "窜货定义写在合同里只有一句话 · 取证标准和认定流程一个字都没写",
+  "slug": "channel-price-fleeing",
+  "has_case": true
+}

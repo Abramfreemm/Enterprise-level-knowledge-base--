@@ -1,0 +1,23 @@
+{
+  "id": "BB-02",
+  "title": "在线监测与化验数据交叉核验 —— 两套数对不上的日子，提前说清楚",
+  "role": "bb",
+  "role_name": "污水运营与达标排放",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "两套数据",
+    "交叉核验",
+    "留痕",
+    "自保证据"
+  ],
+  "hook": "企业花钱维护的在线系统 · 定责时刻却救不了自己——因为规则写着现场手工数据优先",
+  "slug": "online-vs-lab-reconcile",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

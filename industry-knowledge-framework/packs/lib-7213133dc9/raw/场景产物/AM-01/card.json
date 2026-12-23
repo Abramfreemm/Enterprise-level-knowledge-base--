@@ -1,0 +1,23 @@
+{
+  "id": "AM-01",
+  "title": "入驻资质核验预审 —— 罚单砸的不是审错，是拿不出审过的证据",
+  "role": "am",
+  "role_name": "商家准入与资质合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "资质核验",
+    "风险拦截",
+    "合规留痕",
+    "监管应对"
+  ],
+  "hook": "洪江市运营商「无法提供审查记录」被推定未履行义务罚 3 万 · 「忙、烦、忘了」占监管查处六成",
+  "slug": "merchant-credential-verify-precheck",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AA-03",
+  "title": "基于本厂事件库的安规考试题库",
+  "role": "aa",
+  "role_name": "发电与新能源运行",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "安规考试",
+    "事件库驱动",
+    "差异化生成",
+    "初稿有消费者"
+  ],
+  "hook": "安规考试年年考、题库网上到处是 · 唯独「我们厂自己踩过的坑」从来没进过考题",
+  "slug": "safety-quiz-from-events",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

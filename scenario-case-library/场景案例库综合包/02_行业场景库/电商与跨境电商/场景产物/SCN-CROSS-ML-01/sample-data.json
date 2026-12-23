@@ -1,0 +1,15 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-CROSS-ML-01",
+  "tool": "多语言 Listing 合规改写器",
+  "inputs": {
+    "product": "DEMO-榨汁杯",
+    "negative": "漏水",
+    "langs": "英/德/法/日/西/意",
+    "banned": "治疗,治愈,100%安全"
+  },
+  "expected_outputs": [
+    "多语言文案",
+    "合规词命中"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "CP-01",
+  "title": "12363/12378 转办工单答复初稿 —— 15 天时限内把四个部门的材料凑齐",
+  "role": "cp",
+  "role_name": "客诉与监管合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "时限管理",
+    "跨部门取证",
+    "答复初稿",
+    "口径引用"
+  ],
+  "hook": "答复时限从受理那天就开始倒计时 · 材料却散在四个部门的四个人手里",
+  "slug": "complaint-response-12363",
+  "has_case": true,
+  "library": "数字金融与支付场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/uqFh3tA2k7P4493D19I1FK"
+}

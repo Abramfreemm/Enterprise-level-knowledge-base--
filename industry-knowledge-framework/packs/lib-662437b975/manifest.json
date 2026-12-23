@@ -1,0 +1,18 @@
+{
+  "id": "lib-662437b975",
+  "name": "流程制造",
+  "group": "制造业与工业",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "中控内操",
+    "工艺技术员",
+    "设备仪表",
+    "质量化验"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/制造业与工业/流程制造",
+  "digest": "9f275832c2e27a714db23a1e2cd92bb53adebd1263a86bc1086b96be860fe645",
+  "workbench": "工作台.html",
+  "sig": "hncUMDVA_eKzpy_huSJ5cvOFclabxMoGuN1qgfA--0n6p2o0gzFZR7Xs5C6gWEo6BEZS1IjE0c4vKu8PJfiRDA"
+}

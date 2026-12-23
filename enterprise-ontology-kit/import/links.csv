@@ -1,0 +1,4 @@
+type,from_type,from_id,to_type,to_id
+worksIn,Employee,E99,Department,D99
+supplies,Supplier,S99,Material,M99
+materialOwner,Material,M99,Employee,E99

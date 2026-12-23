@@ -1,0 +1,23 @@
+{
+  "id": "FA-01",
+  "title": "机房巡检记录结构化与巡检日报 —— 三个月的纸质表翻出同一台空调报了三次",
+  "role": "fa",
+  "role_name": "机房值守运维（动环与基础设施）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "非结构化转台账",
+    "隐患聚类",
+    "跨源核对",
+    "留证归档"
+  ],
+  "hook": "巡检表抄完就锁进铁皮柜 · 真正值钱的隐患记录从此没人再见第二次",
+  "slug": "inspection-daily-report",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

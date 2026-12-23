@@ -1,0 +1,23 @@
+{
+  "id": "AA-01",
+  "title": "全流程水质合规扫描与月报编制 —— 四个断面逐项对照 GB 5749-2022",
+  "role": "aa",
+  "role_name": "水厂化验与水质管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "水质合规",
+    "跨断面比对",
+    "历史同期",
+    "公示底稿"
+  ],
+  "hook": "九项日检天天做、月检四十三项月月做 · 但「哪项接近限值、哪个断面在恶化」从来没人横着看一眼",
+  "slug": "water-quality-compliance-scan",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

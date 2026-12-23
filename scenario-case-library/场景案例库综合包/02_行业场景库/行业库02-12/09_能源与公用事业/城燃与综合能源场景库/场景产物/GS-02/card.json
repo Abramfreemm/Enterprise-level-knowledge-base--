@@ -1,0 +1,23 @@
+{
+  "id": "GS-02",
+  "title": "盗气嫌疑筛选与证据材料包 —— 用气曲线异常户的推算与移送底稿",
+  "role": "gs",
+  "role_name": "气源购销与保供调度",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "曲线比对",
+    "证据链",
+    "推算核算",
+    "司法移送"
+  ],
+  "hook": "稽查队盯一户要蹲一个月 · 用气曲线和同类户一比，绕表的痕迹在数据里躺了半年",
+  "slug": "gas-theft-evidence-pack",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

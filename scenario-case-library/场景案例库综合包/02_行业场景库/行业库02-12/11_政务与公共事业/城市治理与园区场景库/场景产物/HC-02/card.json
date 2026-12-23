@@ -1,0 +1,24 @@
+{
+  "id": "HC-02",
+  "title": "12345 工单智能分拨 —— 退单记录训练的分派器",
+  "role": "hc",
+  "role_name": "12345 话务员 · 受理与分派",
+  "tier": "F旗舰",
+  "truth": "T2",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "智能分拨",
+    "退单纠错",
+    "责任单位推荐",
+    "事项清单",
+    "街镇映射"
+  ],
+  "hook": "工单分拨错了就要退回 · 退回 3 次就启动区级兜底",
+  "slug": "hotline-intelligent-dispatch",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

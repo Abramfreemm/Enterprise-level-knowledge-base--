@@ -1,0 +1,23 @@
+{
+  "id": "GO-01",
+  "title": "商家拜访资料包 —— 城市经理裸拜了三年，数据其实都在",
+  "role": "go",
+  "role_name": "商家运营与增长",
+  "tier": "F旗舰",
+  "truth": "T1+T4",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "拜访准备",
+    "跨源整合",
+    "一页纸",
+    "BD 提效"
+  ],
+  "hook": "城市经理 JD：招商、装修指导、活动落地、工单处理、竞品调研、数据复盘，六件事一个人",
+  "slug": "merchant-visit-brief",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

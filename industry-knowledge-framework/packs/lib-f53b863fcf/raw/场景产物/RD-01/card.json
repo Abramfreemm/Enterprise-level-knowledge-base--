@@ -1,0 +1,23 @@
+{
+  "id": "RD-01",
+  "title": "新菜上市前算毛利",
+  "role": "rd",
+  "role_name": "产品研发与供应链",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "成本卡",
+    "毛利测算",
+    "定价建议",
+    "出成率"
+  ],
+  "hook": "新菜拍脑袋定价 32 块 · 卖一份亏一份，月底才发现原料涨了价没算进成本卡",
+  "slug": "recipe-cost-card",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MEDIA-03",
+  "title": "分镜拆分生成器",
+  "industry": "传媒 / 法律",
+  "customer": "徐州某文化传媒",
+  "customer_industry": "漫剧创制 · 文化传媒",
+  "scene_original": "AI 编导脚本生成、标准化分镜拆分、分镜提示词优化、自有 IP 知识库",
+  "value_original": "剧本→分镜分钟级、Seedance 精准对接",
+  "scale_original": "单周产能+300% · 外包成本−60%",
+  "quote_original": "",
+  "tool_type": "generator",
+  "tool_logic": "按字数与目标镜头数估算分镜密度，输出分镜表结构与提示词框架；画面结论留空",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "分镜表结构",
+    "提示词框架",
+    "待确认项"
+  ]
+}

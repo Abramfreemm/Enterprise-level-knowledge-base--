@@ -1,0 +1,23 @@
+{
+  "id": "LL-02",
+  "title": "代收货款台账核对与预警",
+  "role": "ll",
+  "role_name": "零担干线",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "代收货款",
+    "台账核对",
+    "挪用预警",
+    "返款周期"
+  ],
+  "hook": "代收货款收了却迟迟不返 · 资金截留挪用的风险，等爆雷了才看见",
+  "slug": "cod-ledger-alert",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "WH-01",
+  "title": "近效期分级处置方案 —— ERP 只会报警，报警之后怎么办没人管",
+  "role": "wh",
+  "role_name": "仓储养护与效期",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "近效期",
+    "分级处置",
+    "店间调拨",
+    "厂家退换"
+  ],
+  "hook": "ERP 弹了一屏红色预警 · 店长的处理办法是等月底盘点时一起认账",
+  "slug": "near-expiry-disposal-plan",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

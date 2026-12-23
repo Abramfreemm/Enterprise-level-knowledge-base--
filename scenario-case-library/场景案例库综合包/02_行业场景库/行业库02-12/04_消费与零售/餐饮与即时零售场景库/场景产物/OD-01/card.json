@@ -1,0 +1,23 @@
+{
+  "id": "OD-01",
+  "title": "差评归因当天回",
+  "role": "od",
+  "role_name": "外卖运营与客服",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "差评归因",
+    "回复话术",
+    "责任环节",
+    "每日盯评"
+  ],
+  "hook": "平台规定差评务必当天回复 · 店长忙到深夜才看，十条差评九条归成「顾客挑剔」",
+  "slug": "review-analysis-response",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

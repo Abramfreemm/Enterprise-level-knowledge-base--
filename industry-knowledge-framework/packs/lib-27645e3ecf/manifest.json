@@ -1,0 +1,18 @@
+{
+  "id": "lib-27645e3ecf",
+  "name": "港航机场与轨道交通场景库",
+  "group": "交通物流与出行",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "单证关务",
+    "对账结算",
+    "接单报价",
+    "跟踪调度"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/10_交通物流与出行/港航机场与轨道交通场景库",
+  "digest": "6d3714f33ffa1c613717206c8686d595f302309c1a8f9ad1ab899934cf2472ad",
+  "workbench": "工作台.html",
+  "sig": "YOrJfX0Jv1MUXNsKoYtYEBls_hH-2rven_kbOTyL1pRL6MXtF-YbFILppVW9S9WxEPfqL6ttrork5p3QH2f8Bg"
+}

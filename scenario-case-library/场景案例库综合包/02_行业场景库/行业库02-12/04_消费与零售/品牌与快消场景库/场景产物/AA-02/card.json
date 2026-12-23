@@ -1,0 +1,23 @@
+{
+  "id": "AA-02",
+  "title": "包材开印前逐项比对 —— 孕妇禁用一条也不能漏",
+  "role": "aa",
+  "role_name": "产品法规与标签合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "标签审核",
+    "条款比对",
+    "批注留痕",
+    "红线辅助"
+  ],
+  "hook": "标签出问题罚的常常只是几百块 · 真正贵的是召回、跨省协查和五个月被案件拖住",
+  "slug": "label-review",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

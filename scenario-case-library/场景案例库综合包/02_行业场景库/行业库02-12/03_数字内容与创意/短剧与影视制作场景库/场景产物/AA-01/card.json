@@ -1,0 +1,24 @@
+{
+  "id": "AA-01",
+  "title": "网文拆集与钩子卡点体检",
+  "role": "aa",
+  "role_name": "剧本开发（编剧与剧本总监）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.5",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "网文拆集",
+    "一卡剧本",
+    "钩子密度",
+    "付费卡点",
+    "爆款对照"
+  ],
+  "hook": "通用 AI 十分钟就能把网文拆成 80 集 · 拆出来的本子和你们账号三个月没一个过一卡",
+  "slug": "novel-split-hook-audit",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

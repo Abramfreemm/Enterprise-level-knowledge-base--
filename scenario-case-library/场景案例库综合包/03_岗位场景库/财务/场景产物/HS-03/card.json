@@ -1,0 +1,21 @@
+{
+  "id": "HS-03",
+  "title": "凭证全量稽核扫描",
+  "role": "hs",
+  "role_name": "往来与核算",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "6.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "全量扫描",
+    "借贷不平",
+    "附件缺失",
+    "断号"
+  ],
+  "hook": "制度要求凭证要有稽核人签章、实际从没抽过 · 不是抽5%，是全部扫一遍",
+  "slug": "voucher-audit",
+  "has_case": true
+}

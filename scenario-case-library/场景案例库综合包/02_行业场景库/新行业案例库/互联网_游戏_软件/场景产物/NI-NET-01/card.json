@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-NET-01",
+  "title": "AI 推广积分看板",
+  "industry": "互联网 / 游戏 / 软件",
+  "customer": "某互联网大厂业务部门",
+  "customer_industry": "互联网",
+  "scene_original": "积分制驱动、大比武机制、排名公示、末尾沟通",
+  "value_original": "首月全员使用率超 80%、3 个月沉淀 60+ Skills、效率提升 3-5 倍",
+  "scale_original": "1400 元/人/月积分 · 全员覆盖",
+  "quote_original": "",
+  "tool_type": "monitor",
+  "tool_logic": "使用率=月活/覆盖人数；≥80% 为达标；人均积分按标准核对，低于标准列预警",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "使用率",
+    "达标判定",
+    "预警名单口径"
+  ]
+}

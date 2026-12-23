@@ -1,0 +1,23 @@
+{
+  "id": "GD-02",
+  "title": "版本文案五处一致性核对 —— 公告 3,847 字不短，漏的那两条最要命",
+  "role": "gd",
+  "role_name": "数值与关卡策划",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "跨文档核对",
+    "风险拦截",
+    "多源整合",
+    "版本发布"
+  ],
+  "hook": "公告写了 3,847 字没人说它短 · 洛克王国写了 3 万字照样评分崩盘——问题从来不是字数，是漏了必须写的那几条",
+  "slug": "version-copy-consistency-check",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

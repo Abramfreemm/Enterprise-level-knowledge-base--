@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-GOV-03",
+  "title": "经营亏损排查器",
+  "industry": "政务 / 公共 / 港航",
+  "customer": "深圳港集团",
+  "customer_industry": "港航物流 / 国资港口",
+  "scene_original": "报关单填报、经营分析+亏损排查、合同/招聘/制度",
+  "value_original": "报关 30→5min、月度经营分析数天→10min、合同审核 3 倍+",
+  "scale_original": "资产 668.4 亿 · 集装箱吞吐量 1879 万标箱",
+  "quote_original": "「数据在物理上出不了企业的门，这是敢让 AI 真正上手处理核心业务的根本原因。」",
+  "tool_type": "diagnostic",
+  "tool_logic": "净利润=收入−成本−费用+其他收益；为负或低于上期触发排查；列出主要拖累项",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "净利润",
+    "同比变化",
+    "排查方向"
+  ]
+}

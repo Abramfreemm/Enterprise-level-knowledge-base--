@@ -1,0 +1,23 @@
+{
+  "id": "UW-02",
+  "title": "疑难高额件风险评估参考 —— 相似案例与加费先例齐了，结论核保员签",
+  "role": "uw",
+  "role_name": "核保",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.5",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 4,
+  "tags": [
+    "案例检索",
+    "风险评估",
+    "知识沉淀",
+    "人工终审"
+  ],
+  "hook": "最难的那 12% 的件，决定公司未来两年的赔付率 · 但没有人有空去翻三年前的旧案",
+  "slug": "hard-case-brief",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

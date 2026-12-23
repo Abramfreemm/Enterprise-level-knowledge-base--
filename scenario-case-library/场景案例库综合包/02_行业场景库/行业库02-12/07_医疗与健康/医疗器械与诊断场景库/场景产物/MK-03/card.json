@@ -1,0 +1,23 @@
+{
+  "id": "MK-03",
+  "title": "经销商资质组包应答 —— 对方要什么就当天组什么，顺手校验有效期",
+  "role": "mk",
+  "role_name": "市场与投标",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "16.5",
+  "pain_v": 3,
+  "fit": 5,
+  "diff": 1,
+  "tags": [
+    "资质组包",
+    "有效期校验",
+    "高频应答",
+    "档案复用"
+  ],
+  "hook": "经销商每周都来要同一包文件 · 每次都靠人翻半天",
+  "slug": "distributor-qualification-pack",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

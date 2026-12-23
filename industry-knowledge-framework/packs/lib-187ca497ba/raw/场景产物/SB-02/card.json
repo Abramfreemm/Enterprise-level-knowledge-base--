@@ -1,0 +1,23 @@
+{
+  "id": "SB-02",
+  "title": "文旅申报评级与版权合规 · 申报索引与授权清单",
+  "role": "sb",
+  "role_name": "合规 / 申报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "评级申报",
+    "专项资金",
+    "版权授权",
+    "印证索引"
+  ],
+  "hook": "表面看是填申报表 · 实际是印证材料缺一份就少几百万补贴，曲目授权漏一首就被告侵权",
+  "slug": "project-rating-copyright",
+  "has_case": true,
+  "library": "文旅与体育",
+  "source_url": "https://www.workbuddy.cn/space/d/0uQYWRxqyJ4hiNfgesApuB"
+}

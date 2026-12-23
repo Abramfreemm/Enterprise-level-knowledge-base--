@@ -1,0 +1,23 @@
+{
+  "id": "MK-01",
+  "title": "投标技术应答初稿与参数核对 —— 应答有据，参数与注册证一字不差",
+  "role": "mk",
+  "role_name": "市场与投标",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "技术应答",
+    "一致性核对",
+    "佐证链",
+    "历史应答库复用"
+  ],
+  "hook": "标书写作 80% 的时间在当高级校对员 · 漏一个章就全废",
+  "slug": "bid-response-draft",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

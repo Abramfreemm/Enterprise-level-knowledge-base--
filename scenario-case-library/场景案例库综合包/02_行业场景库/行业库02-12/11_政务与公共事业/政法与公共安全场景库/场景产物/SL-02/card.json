@@ -1,0 +1,23 @@
+{
+  "id": "SL-02",
+  "title": "接处警记录要素提取与分类 —— 十起警情回所后，先补齐每一条的受案判断要件",
+  "role": "sl",
+  "role_name": "接警接访与受理分流",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "警情分类",
+    "要素提取",
+    "受案衔接",
+    "记录规范"
+  ],
+  "hook": "一天十起警情当场处置完就晚上了 · 回所还要逐条补记录，哪条该转受案全凭记忆",
+  "slug": "police-record-elements",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

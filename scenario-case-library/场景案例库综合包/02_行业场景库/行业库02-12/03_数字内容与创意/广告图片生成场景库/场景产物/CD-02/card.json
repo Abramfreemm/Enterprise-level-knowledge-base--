@@ -1,0 +1,24 @@
+{
+  "id": "CD-02",
+  "title": "品牌提示词工程库",
+  "role": "cd",
+  "role_name": "创意指导",
+  "tier": "S标准",
+  "truth": "T1+T2",
+  "score": "12.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "提示词模板",
+    "风格漂移",
+    "品牌规范",
+    "负面清单",
+    "生图约束"
+  ],
+  "hook": "「AI 出来的图放大了全是毛病」· 而品牌的风格约束散落在美术指导一个人的脑子里",
+  "slug": "prompt-library",
+  "has_case": true,
+  "library": "广告图片生成场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6UwmVsY30xrXGRzCw8CCFI"
+}

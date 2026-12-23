@@ -1,0 +1,24 @@
+{
+  "id": "5.5",
+  "title": "执行偏差追踪与补产",
+  "role": "discrete",
+  "role_name": "PMC / 生产计划（计划）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "按天循环",
+    "数据时点校验",
+    "四类根因候选",
+    "只出清单不改工单",
+    "早会可打印签字"
+  ],
+  "hook": "进度看着98% · 明天就要交货，其实卡着",
+  "slug": "5.5-progress-deviation",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

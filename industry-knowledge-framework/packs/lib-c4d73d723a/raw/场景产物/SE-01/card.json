@@ -1,0 +1,23 @@
+{
+  "id": "SE-01",
+  "title": "动火等作业票完整性核查与缺口清单 —— 票是班长填的，字是矿长签的，锅是签字的人背的",
+  "role": "se",
+  "role_name": "安全与环保管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "非结构化读取",
+    "规则核验",
+    "缺口清单",
+    "留证"
+  ],
+  "hook": "作业票四栏签字齐全看着挺合规 · 氧气乙炔间距那栏写的 5 米，作业照片里两瓶肩并肩站着",
+  "slug": "work-permit-gap-check",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

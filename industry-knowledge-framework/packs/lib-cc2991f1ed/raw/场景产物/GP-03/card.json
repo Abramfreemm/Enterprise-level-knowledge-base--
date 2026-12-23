@@ -1,0 +1,23 @@
+{
+  "id": "GP-03",
+  "title": "GPU 利用率日报 —— 利用率 93% 的集群正在变慢，这种病监控看不出来",
+  "role": "gp",
+  "role_name": "智算集群运维（GPU 与高速网络）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.4",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "利用率核算",
+    "隐性降频",
+    "异常任务识别",
+    "客户口径"
+  ],
+  "hook": "监控里利用率一片绿 · 客户的训练任务正在以 1.6 倍的时间烧钱",
+  "slug": "gpu-utilization-daily",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

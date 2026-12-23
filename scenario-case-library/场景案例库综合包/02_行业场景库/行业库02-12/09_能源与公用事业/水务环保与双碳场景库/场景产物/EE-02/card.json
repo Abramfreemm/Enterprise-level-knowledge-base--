@@ -1,0 +1,23 @@
+{
+  "id": "EE-02",
+  "title": "运营托管投标技术方案初稿 —— 从招标条款到运行方案人员配置一稿起",
+  "role": "ee",
+  "role_name": "环保工程与管家服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.5",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "投标方案",
+    "可研初稿",
+    "业绩复用",
+    "财务测算"
+  ],
+  "hook": "投标文件每次都从零写 · 但方案的骨架、业绩、参数，其实都躺在上一份标书里",
+  "slug": "om-bid-technical-proposal",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

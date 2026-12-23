@@ -1,0 +1,23 @@
+{
+  "id": "FC-01",
+  "title": "稿件事实核查辅助",
+  "role": "fc",
+  "role_name": "事实核查专员",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "事实核查",
+    "信源验证",
+    "数据交叉比对",
+    "合规风险"
+  ],
+  "hook": "一篇深度稿 15-20 个事实点逐个手工查，漏一个就是撤稿+内部通报 · 而核查员每天只有 4 小时能用来做这件事",
+  "slug": "fact-checking-assistant",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}

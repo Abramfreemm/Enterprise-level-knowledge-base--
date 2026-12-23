@@ -1,0 +1,24 @@
+{
+  "id": "YP-02",
+  "title": "招商推介材料一键生成 —— 载体政策一次配齐",
+  "role": "yp",
+  "role_name": "园区招商与企业服务员 · 经济侧",
+  "tier": "F旗舰",
+  "truth": "T2",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "招商推介",
+    "园区载体库",
+    "本地政策",
+    "历史招商话术",
+    "产业链数据"
+  ],
+  "hook": "落地建议报告要 5-7 个工作日 · 客户等不及就走",
+  "slug": "park-investment-deck",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ZK-01",
+  "title": "综窗「一口清」辅助问答 —— 上千个事项的收件要点，问一句给一条带出处的口径",
+  "role": "zk",
+  "role_name": "综合窗口受理岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "口径问答",
+    "事项检索",
+    "换版提示",
+    "好差评应对"
+  ],
+  "hook": "窗口改成无差别综窗，人却不可能变成全科医生 · 群众在窗口等着的十分钟，就是受理员翻文件找口径的十分钟",
+  "slug": "window-answering",
+  "has_case": true,
+  "library": "政府与政务服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/oMdo4EEPzzkHh38Gqu6hff"
+}

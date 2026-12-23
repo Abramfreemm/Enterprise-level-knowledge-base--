@@ -1,0 +1,15 @@
+{
+  "id": "lib-07c3f83268",
+  "name": "能源_新能源",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 1,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/能源_新能源",
+  "digest": "ebb77b7b4d825a36449f782ae13023f2f7afdacf93816c5f99f0bb68d15b9865",
+  "workbench": null,
+  "sig": "Ytk6rVy9xQqJhYpNs2P-ccJrnzVkwROrK89AllSgA_lNdKRsaHCcBefnOc_7eHqNSTZ4G-H5n80-8fyKeYR5DA"
+}

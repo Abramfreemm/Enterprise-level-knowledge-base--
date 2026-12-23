@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MFG-04",
+  "title": "PMC 缺料测算器",
+  "industry": "制造业 / 工业",
+  "customer": "青岛积成电子",
+  "customer_industry": "智能计量仪表 · 积成电子 002339 控股",
+  "scene_original": "标书制作全流程、采购比价发票匹配、PMC 缺料测算",
+  "value_original": "标书审核 4h→10min、关键物料比价月级→小时级、问卷系统 1 周→1.5 天",
+  "scale_original": "每周缺料测算 1000+ 种物料 · 8 个覆盖部门",
+  "quote_original": "",
+  "tool_type": "calculator",
+  "tool_logic": "需求量=计划产量×单机用量；缺口=需求量+安全库存−现有库存−在途；缺口>0 触发采购建议",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "需求量",
+    "缺口数量",
+    "采购建议"
+  ]
+}

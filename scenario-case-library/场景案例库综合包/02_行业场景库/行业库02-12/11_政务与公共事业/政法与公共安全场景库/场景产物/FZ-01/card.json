@@ -1,0 +1,23 @@
+{
+  "id": "FZ-01",
+  "title": "卷内材料与目录一致性核对 —— 移送、归档、评查之前，把整卷对一遍",
+  "role": "fz",
+  "role_name": "案卷质检与执法监督",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "卷宗质检",
+    "目录核对",
+    "缺件清单",
+    "评查对照"
+  ],
+  "hook": "卷里少一份送达回证，评查就扣分、复议就可能翻案 · 但没人有功夫逐卷翻",
+  "slug": "dossier-consistency-check",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

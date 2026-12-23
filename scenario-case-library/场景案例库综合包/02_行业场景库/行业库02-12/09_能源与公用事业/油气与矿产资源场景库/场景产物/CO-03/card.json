@@ -1,0 +1,23 @@
+{
+  "id": "CO-03",
+  "title": "迎检材料包按检查条目汇编 —— 检查组要什么就从台账库抽什么，不再检查前夜全矿加班补台账",
+  "role": "co",
+  "role_name": "证照与承包商管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨源取数",
+    "清单生成",
+    "佐证索引",
+    "缺口预警"
+  ],
+  "hook": "检查组明天上午到 · 今晚全矿补台账，打印店排队到凌晨——这套流程跑了二十年",
+  "slug": "inspection-material-pack",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lib-7213133dc9",
+  "name": "互联网平台场景库",
+  "group": "信息技术与互联网",
+  "version": "1.0.0",
+  "sceneCount": 10,
+  "roles": [
+    "商家准入与资质合规",
+    "商家运营与增长",
+    "客诉与判责",
+    "评价治理与申诉"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/行业库02-12/02_信息技术与互联网/互联网平台场景库",
+  "digest": "25084dfabf13a27b0ed05fa117fea7636629c7a099ccf74b387d9400bae9a6a8",
+  "workbench": "工作台.html",
+  "sig": "J2Kk3FzqmOahkBRuLh5d-Vf_CPsVgaMpqcMgHRk8hJWBA8IsrBgG4ecs_XQhyvo7UOw67exlJcTNRB0dj7X3DA"
+}

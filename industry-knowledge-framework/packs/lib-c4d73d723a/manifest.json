@@ -1,0 +1,18 @@
+{
+  "id": "lib-c4d73d723a",
+  "name": "油气与矿产资源场景库",
+  "group": "能源与公用事业",
+  "version": "1.0.0",
+  "sceneCount": 11,
+  "roles": [
+    "地质与钻探技术",
+    "安全与环保管理",
+    "矿山生产与选矿",
+    "证照与承包商管理"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/09_能源与公用事业/油气与矿产资源场景库",
+  "digest": "93c74f00b74c2d3652d1877999a22418f2548ddbf26820c6a5fb9744df2588c7",
+  "workbench": "工作台.html",
+  "sig": "02rssAT6cs6mRGzpfgplpoiUAYsxK4xbhqyiWJ9_-ftRBane_mkKHnkgej5wBM16_ZpLIDLSH40dC9kC96neCw"
+}

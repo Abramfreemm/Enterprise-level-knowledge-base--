@@ -1,0 +1,23 @@
+{
+  "id": "MP-02",
+  "title": "波段畅滞销归因复盘",
+  "role": "mp",
+  "role_name": "商品企划与买手",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "每周高频",
+    "售罄率矩阵",
+    "归因判断",
+    "动作清单"
+  ],
+  "hook": "每周都在拉畅滞销排名 · 拉完排名没有人回答「那又怎样」",
+  "slug": "weekly-sellthrough-review",
+  "has_case": true,
+  "library": "时尚服饰场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Kl9lrQajq92A5cy9pCtqwj"
+}

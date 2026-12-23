@@ -1,0 +1,21 @@
+{
+  "id": "DL-01",
+  "title": "诉讼时效倒推预警表",
+  "role": "dl",
+  "role_name": "应收账款与时效抢救",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "3 年倒推",
+    "最后有效催收日",
+    "四色预警",
+    "5 例判例"
+  ],
+  "hook": "对方在庭上承认欠钱 · 法院照样全额驳回 —— 时效过了，认债的录音都救不回来",
+  "slug": "limitation-countdown",
+  "has_case": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "GE-03",
+  "title": "储量核实报告提交前资料自洽预检 —— 评审退回的主因不是储量算错，是报告的数和县局台账对不上",
+  "role": "ge",
+  "role_name": "地质与钻探技术",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨源核对",
+    "台账稽核",
+    "清单生成",
+    "留证"
+  ],
+  "hook": "报告是资质单位编的、字是专家签的 · 退回的理由常常是动用储量与报给县局的开采台账差了 800 吨",
+  "slug": "reserve-report-precheck",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

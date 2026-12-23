@@ -1,0 +1,15 @@
+{
+  "id": "lib-9a5ae6cb22",
+  "name": "消费电子_家电_通信",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 3,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/消费电子_家电_通信",
+  "digest": "6c5db4d72bd4b254d8af8839115fe6eab70f5284c4f25e77f2f758e23225458e",
+  "workbench": null,
+  "sig": "_DrNhIAavKAjQ5TX0u5LvxNeEOun083jhGs0-Qm4l5dlSuJy9Nf4btDJm6a7Ikk4NZBw1lICfr6vplGaH_4QDw"
+}

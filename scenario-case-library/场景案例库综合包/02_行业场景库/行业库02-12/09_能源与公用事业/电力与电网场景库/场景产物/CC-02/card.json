@@ -1,0 +1,23 @@
+{
+  "id": "CC-02",
+  "title": "检修停电计划与保电冲突平衡",
+  "role": "cc",
+  "role_name": "调度与运行方式",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "停电平衡",
+    "保电时段",
+    "计划冲突",
+    "方式安排"
+  ],
+  "hook": "停电计划 23 项批了 22 项 · 元旦保电时段和主变消缺撞了个满怀，还是调度在日历上肉眼发现的",
+  "slug": "outage-balance",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "PM-01",
+  "title": "私募月度运作报告初稿 —— 持仓、净值与归因先对上再写",
+  "role": "pm",
+  "role_name": "投资与组合岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "运作报告",
+    "数据勾稽",
+    "归因初稿",
+    "合规口径"
+  ],
+  "hook": "运作分析是给投资人看的作文题 · 写错成本总额的那家基金上了新闻",
+  "slug": "monthly-operation-report",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

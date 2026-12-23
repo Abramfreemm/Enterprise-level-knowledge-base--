@@ -1,0 +1,23 @@
+{
+  "id": "PS-02",
+  "title": "首营品种资料预审 —— 每上一个新品先过八道资料关，缺件一次性列清",
+  "role": "ps",
+  "role_name": "商品准入与采购",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "首营品种",
+    "资料预审",
+    "缺件清单",
+    "补件函"
+  ],
+  "hook": "业务说「这个品下周就要上」 · 审批表上一次签「资料齐全」是在货到之后",
+  "slug": "first-purchase-precheck",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

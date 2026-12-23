@@ -1,0 +1,17 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-LIVE-FO-02",
+  "tool": "素材衰退与亏损诊断器",
+  "inputs": {
+    "material": "A-17",
+    "pay": 50000,
+    "refund": 18000,
+    "auth_days": 3,
+    "spend": 12000
+  },
+  "expected_outputs": [
+    "净贡献（元）",
+    "素材状态",
+    "建议动作"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-FIN-03",
+  "title": "保单条款问答核对器",
+  "industry": "金融",
+  "customer": "中国太平",
+  "customer_industry": "保险",
+  "scene_original": "保单条款智能问答",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "diagnostic",
+  "tool_logic": "版本不一致或存在冲突即转人工；有对外承诺风险必须拦截；否则给出条款依据草稿",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "条款依据草稿",
+    "转人工原因",
+    "复核栏"
+  ]
+}

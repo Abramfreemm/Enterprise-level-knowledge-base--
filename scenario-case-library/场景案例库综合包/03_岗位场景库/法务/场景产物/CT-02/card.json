@@ -1,0 +1,21 @@
+{
+  "id": "CT-02",
+  "title": "散落合同抽取建台账",
+  "role": "ct",
+  "role_name": "合同全周期管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "微信文件挖矿",
+    "账外合同",
+    "到期日/通知期",
+    "台账重建"
+  ],
+  "hook": "法务电脑 4 个文件夹 62 份扫描件 · 业务员微信里还躺着 30 多份，台账登记的只有 38 条",
+  "slug": "contract-extraction-ledger",
+  "has_case": true
+}

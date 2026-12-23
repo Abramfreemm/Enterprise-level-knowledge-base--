@@ -1,0 +1,22 @@
+{
+  "id": "RE-03",
+  "title": "漫画分镜脚本与原著一致性核查 —— 百万字原著全靠编剧记忆比对不现实",
+  "role": "re",
+  "role_name": "责任编辑（追更运营）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "漫画改编",
+    "分镜一致性",
+    "跨文本核对"
+  ],
+  "hook": "表面看是编剧不够细心 · 实际上原著动辄百万字，分镜脚本跨越几十集连载，靠人脑记住人物设定和道具前后一致，本身不现实",
+  "slug": "manga-panel-consistency",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

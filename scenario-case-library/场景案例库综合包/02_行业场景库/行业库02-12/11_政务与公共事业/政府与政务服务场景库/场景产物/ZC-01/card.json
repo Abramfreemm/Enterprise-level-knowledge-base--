@@ -1,0 +1,23 @@
+{
+  "id": "ZC-01",
+  "title": "办事指南要素复核 —— 政策换版之后，逐项比对出差异清单",
+  "role": "zc",
+  "role_name": "政策与事项管理岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "依据比对",
+    "要素核查",
+    "整改清单",
+    "考核对标"
+  ],
+  "hook": "指南挂在网上的那一刻就开始过时 · 一个区上千项事项，靠人工每周比对永远排不进日程",
+  "slug": "guide-recheck",
+  "has_case": true,
+  "library": "政府与政务服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/oMdo4EEPzzkHh38Gqu6hff"
+}

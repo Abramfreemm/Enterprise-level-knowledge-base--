@@ -1,0 +1,18 @@
+{
+  "id": "lib-187ca497ba",
+  "name": "文旅与体育",
+  "group": "建筑文旅与农业",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "合规 / 申报",
+    "招商 / 商务",
+    "策划 / 内容",
+    "运营 / 票务 / 游客服务"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/12_建筑文旅与农业/文旅与体育",
+  "digest": "f45e2ae50cfeb06e631b7ea3e15d9d3defee42e3c13d94aeeb67664860c6db1b",
+  "workbench": "工作台.html",
+  "sig": "_i_UH2zcLqAlVaFkzh2Wek0fvImVY3lSabugldSLx9P9eooF-5BlvogzNtpNmvmNrUnWvvICKpRjpmJMgeI0Dw"
+}

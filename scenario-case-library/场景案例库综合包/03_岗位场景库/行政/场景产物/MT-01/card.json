@@ -1,0 +1,21 @@
+{
+  "id": "MT-01",
+  "title": "跨会议待办闭环追踪",
+  "role": "mt",
+  "role_name": "会议与文书管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "跨会交叉",
+    "重复提及",
+    "逾期天数",
+    "闭环台账"
+  ],
+  "hook": "会开了 · 纪要发了 · 然后就没有然后了",
+  "slug": "action-item-tracking",
+  "has_case": true
+}

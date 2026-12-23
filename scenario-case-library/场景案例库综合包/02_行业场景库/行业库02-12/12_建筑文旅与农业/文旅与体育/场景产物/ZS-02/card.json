@@ -1,0 +1,23 @@
+{
+  "id": "ZS-02",
+  "title": "赞助合同履约与尾款催收 · 权益落地核对",
+  "role": "zs",
+  "role_name": "招商 / 商务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "尾款催收",
+    "权益落地",
+    "履约核对",
+    "留证"
+  ],
+  "hook": "表面看是催尾款 · 实际是权益没给足被拒付，催收无留痕",
+  "slug": "sponsor-contract-collect",
+  "has_case": true,
+  "library": "文旅与体育",
+  "source_url": "https://www.workbuddy.cn/space/d/0uQYWRxqyJ4hiNfgesApuB"
+}

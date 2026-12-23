@@ -1,0 +1,23 @@
+{
+  "id": "OM-02",
+  "title": "负面舆情预警与应对建议",
+  "role": "om",
+  "role_name": "舆情监测专员",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "负面预警",
+    "危机应对",
+    "声誉保护",
+    "预案激活"
+  ],
+  "hook": "大多数危机不是突然爆发的，而是提前一周就有信号了 · 但我们从来没有系统性地看过这些信号",
+  "slug": "negative-opinion-warning",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "FZ-02",
+  "title": "行政复议答复初稿 —— 逐项回应申请人主张，先替自己把纠错风险扫一遍",
+  "role": "fz",
+  "role_name": "案卷质检与执法监督",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "复议答复",
+    "自我纠错扫描",
+    "证据对应",
+    "时限核对"
+  ],
+  "hook": "复议纠错率全国通报 11.5% · 答复写不好，纠的就是自己局的执法卷",
+  "slug": "reconsideration-reply-draft",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

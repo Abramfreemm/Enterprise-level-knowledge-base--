@@ -1,0 +1,23 @@
+{
+  "id": "SO-02",
+  "title": "巡检当天变整改单",
+  "role": "so",
+  "role_name": "门店运营与督导",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.6",
+  "pain_v": 4,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "巡检评分",
+    "整改闭环",
+    "共性归因",
+    "督导排期"
+  ],
+  "hook": "督导巡完店拍了照片发群里 · 问题没人跟进，下个月同一家店同样的问题又出现",
+  "slug": "store-inspection-loop",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

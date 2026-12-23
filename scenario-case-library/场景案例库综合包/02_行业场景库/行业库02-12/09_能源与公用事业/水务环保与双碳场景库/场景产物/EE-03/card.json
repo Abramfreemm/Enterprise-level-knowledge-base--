@@ -1,0 +1,23 @@
+{
+  "id": "EE-03",
+  "title": "环保管家月报与园区诊断报告 —— 检测巡查隐患一表成报，合同交付不欠账",
+  "role": "ee",
+  "role_name": "环保工程与管家服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "管家月报",
+    "园区诊断",
+    "合同交付",
+    "隐患闭环"
+  ],
+  "hook": "月报是合同里的硬性交付物 · 但报告要的数在检测报告里、隐患在巡查照片里、整改在微信群里",
+  "slug": "stewardship-monthly-report",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

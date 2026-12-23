@@ -1,0 +1,23 @@
+{
+  "id": "DD-02",
+  "title": "碳排放重点参数链路核验",
+  "role": "dd",
+  "role_name": "营业客服与合规申报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "碳核查",
+    "参数链路",
+    "留痕核验",
+    "百万级罚单"
+  ],
+  "hook": "排放报告的每一个数都「有据可查」 · 直到核查机构问起某月缩分样的留样量——才发现链路上有个环节没留痕",
+  "slug": "carbon-audit",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

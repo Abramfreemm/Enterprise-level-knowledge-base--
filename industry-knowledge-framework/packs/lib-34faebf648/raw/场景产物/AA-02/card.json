@@ -1,0 +1,23 @@
+{
+  "id": "AA-02",
+  "title": "社保业务一次性告知单与材料预审 —— 让群众第一次来就把材料带齐",
+  "role": "aa",
+  "role_name": "窗口经办与咨询答复岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "一次性告知",
+    "材料预审",
+    "社保经办",
+    "滞纳金测算"
+  ],
+  "hook": "「一次性告知」是写进法规的义务 · 但清单散在五个经办系统里，窗口靠记忆拼",
+  "slug": "shebao-tell-once-checklist",
+  "has_case": true,
+  "library": "财税人社与市场监管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/tfxuLxg4WwHP7XqiRoMo8V"
+}

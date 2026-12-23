@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-GOV-01",
+  "title": "公文材料校核器",
+  "industry": "政务 / 公共 / 港航",
+  "customer": "湾擎（广东省级政务智能中枢）",
+  "customer_industry": "政务 / 数字政府 · 全国首个省级政务智能中枢",
+  "scene_original": "公文辅助+材料校核、政策检索+业务咨询、流程协同+任务辅助",
+  "value_original": "六类办公动作串成同一工作链；信创适配/数据不出域/Token 级安全沙箱",
+  "scale_original": "100+ 场景 · 首批 8 地市授牌",
+  "quote_original": "",
+  "tool_type": "checklist",
+  "tool_logic": "涉密或数据不出域任一“否”即阻断；其余缺项列为修改项；最终由签发人负责",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "阻断项",
+    "修改项",
+    "签发栏"
+  ]
+}

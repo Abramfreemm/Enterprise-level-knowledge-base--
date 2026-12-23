@@ -1,0 +1,23 @@
+{
+  "id": "FU-01",
+  "title": "出院随访分层排期表 —— 墙上挂着 95%，台账里只有 8%",
+  "role": "fu",
+  "role_name": "随访与患者服务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "分层排期",
+    "病案驱动",
+    "失访预警",
+    "台账直出"
+  ],
+  "hook": "随访不是没人做 · 是按术式和风险分层的计划从来没真正做过",
+  "slug": "followup-tiered-schedule",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

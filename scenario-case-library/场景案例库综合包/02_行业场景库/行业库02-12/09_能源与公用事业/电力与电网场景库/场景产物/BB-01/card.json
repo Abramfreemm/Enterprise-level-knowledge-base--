@@ -1,0 +1,23 @@
+{
+  "id": "BB-01",
+  "title": "变电站巡视记录与历史缺陷比对",
+  "role": "bb",
+  "role_name": "变电运维与线路护线",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "巡视记录",
+    "红外测温",
+    "重复缺陷",
+    "闭环督办"
+  ],
+  "hook": "巡视完成率月月 100% · 同一个间隔的红外测温异常记了 4 次，没人发现它是同一处",
+  "slug": "substation-patrol",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

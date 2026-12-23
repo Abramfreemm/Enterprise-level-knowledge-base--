@@ -1,0 +1,21 @@
+{
+  "id": "DR-01",
+  "title": "多平台经营日报（口径统一版）",
+  "role": "dr",
+  "role_name": "经营数据与口径治理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "双口径",
+    "82% 告警线",
+    "多后台取数",
+    "异常标红"
+  ],
+  "hook": "日报上 GMV 漂漂亮亮 · 老板娘问「钱呢」，支付口径和实收之间隔着 15% 的水分",
+  "slug": "multi-platform-daily",
+  "has_case": true
+}

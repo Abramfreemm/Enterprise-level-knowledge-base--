@@ -1,0 +1,18 @@
+{
+  "id": "lib-675a04f2af",
+  "name": "网文IP孵化场景库",
+  "group": "数字内容与创意",
+  "version": "1.0.0",
+  "sceneCount": 12,
+  "roles": [
+    "IP评估与改编开发岗",
+    "来稿初审编辑",
+    "版权授权与合同管理岗",
+    "责任编辑（追更运营）"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/03_数字内容与创意/网文IP孵化场景库",
+  "digest": "d7d3a287045c2264e988aa8aa51e15cd8ba40e1b242cccd3546a58f2ab723eb1",
+  "workbench": "工作台.html",
+  "sig": "8HwH5XvtjhYZ1IACiBkQ0HDqS7PjS_1OYqXjtrjNG0rz7Y6egMuCUfLS1YmwBk5SazWKDoNlZ1Z2eVt43DHUBw"
+}

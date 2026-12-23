@@ -1,0 +1,21 @@
+{
+  "id": "MD-03",
+  "title": "投放周归集与应停投计划标注",
+  "role": "md",
+  "role_name": "商品与投放诊断",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "ROI 归集",
+    "应停计划",
+    "健康线",
+    "只诊断不执行"
+  ],
+  "hook": "一年烧掉 582 万推广费净利剩 5.3 万 · 该停哪个计划，从来没人每周看一眼",
+  "slug": "ads-pause-diagnosis",
+  "has_case": true
+}

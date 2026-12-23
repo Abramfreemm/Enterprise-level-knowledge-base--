@@ -1,0 +1,23 @@
+{
+  "id": "OM-03",
+  "title": "历史工单知识库检索",
+  "role": "om",
+  "role_name": "运维与质保工程师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "经验结构化",
+    "处置方案检索",
+    "役龄失效窗口",
+    "备件缺口"
+  ],
+  "hook": "那 613 张工单上写着「已处理」三个字 · 这三个字是这家公司三年里最贵的三个字",
+  "slug": "fault-ticket-knowledge-retrieval",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

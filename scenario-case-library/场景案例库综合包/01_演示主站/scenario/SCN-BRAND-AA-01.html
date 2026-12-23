@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>成分合规三库查证 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-BRAND.html">品牌与快消</a><span>›</span><a href="../role/BRAND-BRAND-reg.html">产品法规与标签合规</a>成分合规三库查证</div><div class="wrap"><div class="detail-hd">
+<div class="id" style="font-family:monospace;color:#0052D9;font-size:12px">SCN-BRAND-AA-01 · AA-01</div>
+<h1>成分合规三库查证</h1>
+<div class="hook">研发送来新原料立项申请（如「包裹视黄醇 PRO」），两天内要出合规意见，老板会问「这个原料敢不敢用在备案里」。</div>
+<div><span class="tag">品牌与快消</span><span class="tag">产品法规与标签合规</span><span class="tag">S标准</span><span class="tag">法规查证</span><span class="tag">多源检索</span><span class="tag">依据汇编</span></div>
+<div class="kv"><span>级别 <b>标准</b></span><span>自述评分 <b>6.7</b></span><span>角色 <b>产品法规与标签合规</b></span><span>工具形态 <b>checklist</b></span></div>
+</div>
+
+<div class="panel" style="border:2px solid #0052D9;padding:18px 22px">
+<h2 style="margin-bottom:8px">▶ 现在就演示：成分合规三库查证器</h2>
+<div style="font-size:12px;color:#4E5969;margin-bottom:10px">一个原料查三个库才算查完。逐原料勾选三个库并留证据编号。</div>
+<div style="background:#FFF7E6;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400E;margin-bottom:12px">
+演示数据已预填，点「开始计算 / 判定」即可看结果 · 交互工具为我方设计 · 非腾讯原文 · 全部为虚构演示设定</div>
+<iframe class="tool-embed" src="../tools/SCN-BRAND-AA-01.html" loading="eager" scrolling="yes" style="height:720px;margin-top:6px"></iframe>
+<div style="margin-top:10px"><a class="btn" href="../tools/SCN-BRAND-AA-01.html" target="_blank">在新窗口打开完整工具 →</a></div>
+</div>
+
+<div class="panel"><h2>一、这件事现在什么样（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 场景引入页</div>
+<div style="font-size:13px;line-height:1.8;margin-bottom:14px">研发送来新原料立项申请（如「包裹视黄醇 PRO」），两天内要出合规意见，老板会问「这个原料敢不敢用在备案里」。</div>
+<div class="sec-title" style="font-size:14px;margin:18px 0 8px">痛点 · 每条都有出处</div><div class="pain">《已使用化妆品原料目录》收载近 9000 种，每引一个新原料都要人工核对是否在目录内、是否触及禁限用，一次漏查备案即被驳回<div class="ev">依据：《已使用化妆品原料目录》收载近 9000 种，每引入新原料都要人工核对是否在目录内、是否触及禁限用，一次漏查备案即被驳回；备案链条层层前置</div></div><div class="pain">完整版安评落地后，单一原料全套毒理试验外送约 20 万元、周期延长 3-6 个月——能靠文献与使用历史先筛掉一轮，就能少花这笔钱<div class="ev">依据：界面新闻：化妆品完整版安评落地后，单一原料全套毒理试验外送约 20 万元，检测周期延长 3-6 个月</div></div><div class="pain">功效宣称依据分文献资料、研究数据、功效评价试验三类，免予摘要的仅限感官可直接识别类——原料查证的留档格式直接决定后续宣称能不能挂上<div class="ev">依据：《化妆品功效宣称评价规范》：依据分文献资料、研究数据、功效评价试验三类，原料查证的留档格式直接决定后续宣称能否挂上</div></div><div class="pain">查证要同时看药监目录、权威评估结论、供应商技术文件三个来源，分别散在监管网站、外文数据库和邮箱附件里，法规质量四合一的岗位一个人拼<div class="ev">依据：德玛生物法规专员 JD：国内+韩国法规跟踪、备案注册、送检、安全风险评估、不良反应监测、客服法规后援、六部门内训——法规质量四合一的真实岗位</div></div><div class="pain">26 类功效目录之外的宣称按新功效论处，须特殊化妆品注册、周期以年计——证据链断在「查过但没留档」，事后补不回来<div class="ev">依据：上海合规指引：26 类功效目录之外的宣称按新功效论处，须特殊化妆品注册（周期以年计）</div></div><div class="pain">未备案与虚假宣传常常一起罚：广州韩盛案罚没合计 24.87 万元，其中虚假宣传部分 20 万<div class="ev">依据：广州韩盛案：未备案销售叠加刷单虚假宣传，罚没合计 24.87 万元，其中虚假宣传部分 20 万——「没备案」与「说错了」常常一起罚</div></div></div>
+
+<div class="panel"><h2>二、执行闭环 5 步（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 每一步产出都是下一步输入</div>
+<div class="steps"><div class="step"><b>要素校验 · 先判断这批材料够不够查</b><div class="d">逐项核对 TDS 上的中文名、INCI 名、CAS 号、供应商与批次；缺 CAS 号不阻塞，但标注「目录比对按名称模糊匹配，需人工复核」</div></div><div class="step"><b>目录比对 · 逐条对上已使用原料目录</b><div class="d">命中的写明目录序号与历史使用上限；未命中的单列，标注「目录外原料」并提示后续路径（安全评估或更换）</div></div><div class="step"><b>限量核对 · 禁限用与防腐剂限量的阈值检查</b><div class="d">对照禁限用组分表，超限或贴限的标红，并给出限值出处条款号</div></div><div class="step"><b>历史交叉 · 与现有配方台账对齐</b><div class="d">检查该原料是否已在其他产品使用过、历史备案是否留过档——避免同一原料在不同产品线重复查证、口径不一</div></div><div class="step"><b>依据汇编 · 生成带出处的合规查证底稿</b><div class="d">每条结论挂来源（目录条目/TDS 页码/法规条款），结论栏留空给人填，附签批栏</div></div></div></div>
+
+<div class="panel"><h2>三、要准备什么（页面原文）</h2><div class="pain">· 新原料申请单与供应商 TDS（PDF，中英混排）（研发立项时随邮件转来，登记号与限量信息埋在附页）</div><div class="pain">· 《已使用化妆品原料目录》与禁限用组分表（导出表格）（药监公开数据整理版，半年更新一次）</div><div class="pain">· 本品现有配方台账（Excel）（法规专员自己维护，含在用原料与最高历史用量）</div></div>
+
+<div class="panel"><h2>四、会产出什么（页面原文）</h2><div class="deliver"><div class="d"><div class="kind">正式件本体</div><b>原料合规查证底稿.xlsx</b><div style="font-size:12px;color:#4E5969">正式件本体 · 5 sheet · 含签批栏</div></div><div class="d"><div class="kind">可派发清单</div><b>目录外与超限清单.xlsx</b><div style="font-size:12px;color:#4E5969">可派发 · 每条带条款出处与建议动作</div></div><div class="d"><div class="kind">可派发清单</div><b>查证依据索引.xlsx</b><div style="font-size:12px;color:#4E5969">对应备案留档 · 目录条目/TDS 页码/法规条款</div></div></div>
+<div style="margin-top:16px;font-size:12px;color:#4E5969">不承诺：不做安全评估结论、不出具毒理判断——最终能否使用的判定必须由具资质的评估人员签署；查证结果只汇编依据与出处，结论栏留空。</div></div>
+
+<div class="panel"><h2>五、可以直接复制的提示词（页面原文）</h2>
+<div class="prompt-box">研发报了个新原料上来，把供应商给的文件和我们的目录、在用配方都对一遍。 目录外的、超限的、检测过期的，都单独列出来，写清依据在哪一条。 能不能用这个结论我不让你下，留空我自己填。 查证规则与目录口径都写在能力包里。现场只需要说清这是什么原料、要查什么。</div>
+<button class="btn" onclick="copyPrompt(this)">复制提示词</button></div>
+
+<div class="panel"><h2>六、人工审批边界</h2>
+<div class="approval"><b>AI 做：</b>跨源读取、逐项核对、生成结论与清单（页面原文闭环步骤）<br><b>人决定：</b>最终准入、改价、停播、赔付与对外承诺（页面原文不承诺清单）<br><b>审批点：</b>正式件签批栏留空，由责任人签署（页面原文）<br><b>工具边界（我方设计）：</b>原料是否准入由法规负责人判定（我方设计·非原文）。</div></div>
+
+<div class="panel"><h2>七、现场可能被问到的问题（页面原文）</h2><div class="pain"><b>它能替代安全评估吗？</b><div class="ev">不能。评估结论与签字必须由具资质的人员出，这里只做依据汇编与形式核对。</div></div><div class="pain"><b>目录外的原料怎么办？</b><div class="ev">底稿会标出路径（安全评估送审或换原料），但选哪条路要结合成本与档期，这个决定我们不做。</div></div><div class="pain"><b>查证结果监管认吗？</b><div class="ev">认的是你留在备案资料里的依据链。这里保证的是出处逐条可回溯，不是替监管背书。</div></div><div class="pain"><b>想回顾完整案例？</b><div class="ev">返回场景引入页，可查看完整案例背景、演示步骤与提示词</div></div></div>
+
+<div class="panel"><h2>来源核对</h2>
+<div style="font-size:12px;line-height:2">
+<div>· 场景引入原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/ingredient-compliance.html" target="_blank">点开核对</a></div>
+<div>· Live Demo 原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/live-demos/ingredient-compliance.html" target="_blank">点开核对</a></div>
+<div>· 最大差异点（页面原文）：</div>
+</div></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

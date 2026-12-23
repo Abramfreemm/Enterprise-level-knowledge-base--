@@ -1,0 +1,22 @@
+{
+  "id": "CM-02",
+  "title": "尽调五摊资料聚合 —— 资料齐备度面板，缺什么、找谁要",
+  "role": "cm",
+  "role_name": "客户经理与贷前尽调",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨源取数",
+    "清单管理",
+    "流程发起"
+  ],
+  "hook": "尽调最难的不是判断 · 是凑齐散在五个地方的材料",
+  "slug": "dudao-material-assembly",
+  "has_case": true,
+  "library": "银行场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZmFMYgh6tOecWzRaXE48qZ"
+}

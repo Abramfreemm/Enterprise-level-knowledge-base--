@@ -1,0 +1,23 @@
+{
+  "id": "RD-02",
+  "title": "调研纪要结构化入库 —— 监管要的底稿，别再散在个人电脑里",
+  "role": "rd",
+  "role_name": "研究与信息岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "录音转写",
+    "结构化",
+    "底稿归档",
+    "敏感信息筛查"
+  ],
+  "hook": "纪要写完存进「我的文档」就再没人见过 · 监管检查时它成了「底稿留存不完整」的证据",
+  "slug": "research-minutes-archived",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

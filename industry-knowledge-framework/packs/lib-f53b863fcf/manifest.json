@@ -1,0 +1,18 @@
+{
+  "id": "lib-f53b863fcf",
+  "name": "餐饮与即时零售场景库",
+  "group": "消费与零售",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "产品研发与供应链",
+    "外卖运营与客服",
+    "门店运营与督导",
+    "食安品控"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/04_消费与零售/餐饮与即时零售场景库",
+  "digest": "fce3ec706411c7b62c3115751d9c68ffc67e4c19c2e04d760984b5e538a08df9",
+  "workbench": "工作台.html",
+  "sig": "ELox4YcWfl7VFSdJQWbvgZROq_4b-VROW4MtA79bRVG1GaxI_j_3kcC0_Yh8k_zaGgoLUNqGlR003EY-aL3RAw"
+}

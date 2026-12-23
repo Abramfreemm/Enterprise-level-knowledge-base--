@@ -1,0 +1,24 @@
+{
+  "id": "CD-01",
+  "title": "创意方向与概念板（数据驱动版）",
+  "role": "cd",
+  "role_name": "创意指导",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 3,
+  "fit": 5,
+  "diff": 1,
+  "tags": [
+    "概念板",
+    "Moodboard",
+    "创意方向",
+    "历史视觉",
+    "比稿"
+  ],
+  "hook": "美术指导凭记忆拍方向 · 甲方说「你做出来给我看了之后我就知道我需要什么了」",
+  "slug": "moodboard-datadriven",
+  "has_case": true,
+  "library": "广告图片生成场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6UwmVsY30xrXGRzCw8CCFI"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "GA-01",
+  "title": "版号申报材料一致性自查 —— 名称差三个字，受理窗口直接关门",
+  "role": "ga",
+  "role_name": "版号与合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "文本比对",
+    "风险拦截",
+    "留证归档",
+    "版号申报"
+  ],
+  "hook": "终审阶段无法主动补充材料 · 也就是说，递交那一刻就是自查的最后期限——而 35% 的驳回死于材料疏漏",
+  "slug": "banhao-material-consistency",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

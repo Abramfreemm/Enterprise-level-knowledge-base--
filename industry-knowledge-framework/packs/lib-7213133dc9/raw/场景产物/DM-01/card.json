@@ -1,0 +1,23 @@
+{
+  "id": "DM-01",
+  "title": "客诉工单分诊与优先级 —— 群里 1,200 条消息，食安的那条不能沉底",
+  "role": "dm",
+  "role_name": "客诉与判责",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "工单分诊",
+    "优先级",
+    "食安预警",
+    "SLA"
+  ],
+  "hook": "督导实录：326 个群、每天 1,200 条消息，「群聊爬楼成了必修课」 · 食安投诉会直接触发监管介入",
+  "slug": "complaint-triage-and-priority",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

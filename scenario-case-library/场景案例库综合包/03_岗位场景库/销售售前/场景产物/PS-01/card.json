@@ -1,0 +1,21 @@
+{
+  "id": "PS-01",
+  "title": "需求澄清纪要",
+  "role": "ps",
+  "role_name": "售前与方案",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "一句话需求",
+    "决策链还原",
+    "矛盾需求",
+    "客户签字版"
+  ],
+  "hook": "销售和客户聊了两小时 · 传给售前的需求是微信里一句「他们要上自动线，出个方案」",
+  "slug": "requirement-clarify",
+  "has_case": true
+}

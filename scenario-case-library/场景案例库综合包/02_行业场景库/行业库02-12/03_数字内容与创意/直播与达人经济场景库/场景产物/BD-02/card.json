@@ -1,0 +1,23 @@
+{
+  "id": "BD-02",
+  "title": "达人合作档案与复投判断 —— 每个达人一张成绩单，投入留痕是打官司的底数",
+  "role": "bd",
+  "role_name": "商务拓客与达人经纪（提案侧）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "达人档案",
+    "复投判断",
+    "投入留痕",
+    "流失信号"
+  ],
+  "hook": "每个商务都记得头部达人去年拿了多少 GMV · 具体哪个达人哪次合作亏了钱，换个人接手就没人知道",
+  "slug": "talent-record-review",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

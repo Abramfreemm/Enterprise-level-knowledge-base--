@@ -1,0 +1,23 @@
+{
+  "id": "QE-01",
+  "title": "客诉 8D 回复初稿 —— 从本厂历史案例里长出来的 D1-D4，工程师只改数据和结论",
+  "role": "qe",
+  "role_name": "品质与客诉工程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "历史案例检索",
+    "结构化成文",
+    "时限压力",
+    "发生/流出区分"
+  ],
+  "hook": "8D 人人都在写 · 但客户最反感的那种回复，恰恰是没有历史案例撑腰的那种",
+  "slug": "complaint-8d-draft",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

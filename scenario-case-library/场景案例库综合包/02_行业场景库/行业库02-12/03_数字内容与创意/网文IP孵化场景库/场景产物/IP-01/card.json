@@ -1,0 +1,22 @@
+{
+  "id": "IP-01",
+  "title": "IP改编评估底稿跨源生成 —— 把内容/市场/法律/作者四个维度并排放到一张桌上",
+  "role": "ip",
+  "role_name": "IP评估与改编开发岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.2",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 4,
+  "tags": [
+    "跨源取数",
+    "结构化打分卡",
+    "评审会议材料"
+  ],
+  "hook": "表面看是缺一个更懂行的评估专家 · 实际上四块数据分别在编辑/数据运营/法务/作者运营手上，从未被系统整合过，不是判断能力不够，是材料从来没凑到一起看",
+  "slug": "adaptation-eval-draft",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

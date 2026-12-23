@@ -1,0 +1,21 @@
+{
+  "id": "CP-01",
+  "title": "制度冲突与失效引用排查",
+  "role": "cp",
+  "role_name": "证照合规与制度治理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "20.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 1,
+  "tags": [
+    "条款级比对",
+    "失效引用",
+    "僵尸制度",
+    "零集成"
+  ],
+  "hook": "考勤制度去年改了 · 用车制度里引用的还是那条已经作废的条款",
+  "slug": "policy-conflict-scan",
+  "has_case": true
+}

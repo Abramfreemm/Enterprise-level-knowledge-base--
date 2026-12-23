@@ -1,0 +1,23 @@
+{
+  "id": "DD-03",
+  "title": "临期批次周内清完 —— 距过期与未动销天数连着看",
+  "role": "dd",
+  "role_name": "消费者服务与质量协同",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "库龄监测",
+    "双指标预警",
+    "处置分级",
+    "翻译成钱"
+  ],
+  "hook": "超一半 SKU 三个月零动销 · 等传统月报反映过来，处理窗口已经过了",
+  "slug": "expiring-stock",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

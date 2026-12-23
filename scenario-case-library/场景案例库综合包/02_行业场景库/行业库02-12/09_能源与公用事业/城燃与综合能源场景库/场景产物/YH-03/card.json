@@ -1,0 +1,23 @@
+{
+  "id": "YH-03",
+  "title": "本地化客服知识库问答 —— 私有政策数据支撑的应答口径与工单预生成",
+  "role": "yh",
+  "role_name": "营业安检与用户服务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "高频入口",
+    "私有数据",
+    "应答口径",
+    "工单预生成"
+  ],
+  "hook": "通用 AI 客服答得了「怎么缴费」 · 答不了「青云尚府为什么还不通气、我为什么被限购",
+  "slug": "local-service-desk-kb",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

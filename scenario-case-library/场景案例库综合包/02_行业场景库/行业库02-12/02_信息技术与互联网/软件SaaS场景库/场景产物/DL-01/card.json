@@ -1,0 +1,23 @@
+{
+  "id": "DL-01",
+  "title": "验收报告初稿与功能点核对 —— 72 个功能点逐项对，5 项不达标各有各的处置",
+  "role": "dl",
+  "role_name": "交付实施",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.5",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "验收核对",
+    "证据链",
+    "争议处置",
+    "功能点"
+  ],
+  "hook": "法院的验收判定框架就一句话：需求书功能点逐项是否实现 · 而多数团队的核对表在验收前夜才拼出来",
+  "slug": "acceptance-report-and-feature-check",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

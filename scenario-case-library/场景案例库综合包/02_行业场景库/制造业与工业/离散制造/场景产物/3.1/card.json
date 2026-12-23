@@ -1,0 +1,24 @@
+{
+  "id": "3.1",
+  "title": "BOM 导入",
+  "role": "discrete",
+  "role_name": "工程技术（工程）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "多格式解析",
+    "差异分类比对",
+    "脏数据体检",
+    "料号模糊匹配",
+    "变更影响面展开"
+  ],
+  "hook": "BOM 换版了 · 先把里面的雷找出来，再谈导入",
+  "slug": "3.1-bom-import",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

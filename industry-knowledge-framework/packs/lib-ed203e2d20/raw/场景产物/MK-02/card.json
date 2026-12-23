@@ -1,0 +1,23 @@
+{
+  "id": "MK-02",
+  "title": "集采与投标资质自检 —— 跨四部门的证照交叉核验出缺口清单",
+  "role": "mk",
+  "role_name": "市场与投标",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.5",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "资质自检",
+    "交叉核验",
+    "缺口清单",
+    "废标预防"
+  ],
+  "hook": "资质类错误占医疗标书废标的 32% · 而且全是跨部门的章",
+  "slug": "bid-qualification-check",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

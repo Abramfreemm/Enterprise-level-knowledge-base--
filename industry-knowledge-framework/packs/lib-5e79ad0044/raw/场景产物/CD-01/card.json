@@ -1,0 +1,24 @@
+{
+  "id": "CD-01",
+  "title": "作废码与物料平衡逐条对账",
+  "role": "cd",
+  "role_name": "外包赋码岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "批次序列号映射",
+    "作废码",
+    "物料平衡",
+    "法定栏位缺失",
+    "码值对账"
+  ],
+  "hook": "物料平衡 100.00% 闭合，纸面上完美无缺 · 但有 3 个该作废的码，此刻仍是「已关联」状态",
+  "slug": "void-code-reconcile",
+  "has_case": true,
+  "library": "混合制造",
+  "source_url": "https://www.workbuddy.cn/space/d/w9bxj1OLC5UDizLRiku2l8"
+}

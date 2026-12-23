@@ -1,0 +1,21 @@
+{
+  "id": "CP-03",
+  "title": "活动预算与盈亏平衡测算",
+  "role": "cp",
+  "role_name": "活动与优惠风控",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "盈亏平衡",
+    "五项成本",
+    "报名决策",
+    "一页纸"
+  ],
+  "hook": "报名页写着「预计引流 10 万」· 没人算过要卖多少件才不亏",
+  "slug": "campaign-breakeven",
+  "has_case": true
+}

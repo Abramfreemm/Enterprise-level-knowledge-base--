@@ -1,0 +1,21 @@
+{
+  "id": "CT-02",
+  "title": "内容选题库周更",
+  "role": "ct",
+  "role_name": "内容与合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "选题表",
+    "枯竭循环",
+    "AI 出表人定方向",
+    "不碰创作层"
+  ],
+  "hook": "周一的选题会开成了沉默会 · 「这周写什么」的答案永远是「看看同行写了什么」",
+  "slug": "topic-library",
+  "has_case": true
+}

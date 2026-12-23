@@ -1,0 +1,23 @@
+{
+  "id": "CS-02",
+  "title": "掉单与重复支付排查底稿 —— 跨三个系统的排查一次组装完",
+  "role": "cs",
+  "role_name": "清结算与对账",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.4",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨系统取数",
+    "三方比对",
+    "排查底稿",
+    "时限管理"
+  ],
+  "hook": "商户喊「钱扣了没到账」 · 你要在三个系统里各查一遍才知道他说的真的假的",
+  "slug": "dropped-order-triage",
+  "has_case": true,
+  "library": "数字金融与支付场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/uqFh3tA2k7P4493D19I1FK"
+}

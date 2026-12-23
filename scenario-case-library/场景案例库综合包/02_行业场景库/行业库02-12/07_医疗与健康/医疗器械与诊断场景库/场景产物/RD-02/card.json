@@ -1,0 +1,23 @@
+{
+  "id": "RD-02",
+  "title": "同品种临床评价文献底稿 —— 检索留痕、逐篇分级、关联性核验",
+  "role": "rd",
+  "role_name": "研发与技术资料",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "文献检索",
+    "证据分级",
+    "等同性核验",
+    "检索留痕"
+  ],
+  "hook": "文献检索报告看着引用了几十篇 · 一半与对比产品根本无关",
+  "slug": "clinical-literature-evidence",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

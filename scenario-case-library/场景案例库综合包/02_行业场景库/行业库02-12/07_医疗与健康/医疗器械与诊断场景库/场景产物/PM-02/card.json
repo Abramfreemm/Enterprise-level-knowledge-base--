@@ -1,0 +1,23 @@
+{
+  "id": "PM-02",
+  "title": "医院问询与报修应答 —— 按序列号调档案，排查建议带历史工单引用",
+  "role": "pm",
+  "role_name": "上市后监测与售后",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "问询应答",
+    "设备档案",
+    "经验沉淀",
+    "派单建议"
+  ],
+  "hook": "每台仪器的故障史都在老工程师脑子里 · 人一离职全归零",
+  "slug": "hospital-inquiry-response",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

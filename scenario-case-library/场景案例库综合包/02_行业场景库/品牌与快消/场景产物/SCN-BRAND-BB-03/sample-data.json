@@ -1,0 +1,16 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-BRAND-BB-03",
+  "tool": "宣称合规逐句核对器",
+  "inputs": {
+    "product": "DEMO-SKU-C",
+    "claims": "修复紧致\n补水保湿\n适用敏感肌",
+    "filing": "保湿",
+    "absolute_scan": true,
+    "medical_scan": false
+  },
+  "expected_outputs": [
+    "逐句核对意见表",
+    "红线条数"
+  ]
+}

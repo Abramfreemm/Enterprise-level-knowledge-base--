@@ -1,0 +1,23 @@
+{
+  "id": "5.1",
+  "title": "订单接单评审",
+  "role": "discrete",
+  "role_name": "PMC / 生产计划（计划）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "反向排程",
+    "物料齐套",
+    "红/ 黄 / 绿三色",
+    "卡点补齐建议"
+  ],
+  "hook": "订单接单评审 · 30秒三色接单结论",
+  "slug": "5.1-order-review",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

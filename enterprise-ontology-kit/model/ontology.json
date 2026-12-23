@@ -1,0 +1,351 @@
+{
+  "meta": {
+    "name": "企业运营知识本体（入门版）",
+    "version": "0.1.0",
+    "description": "以订单履约与供应链应急为主线，覆盖知识检索、影响分析、方案推荐、受控行动与审计的企业可执行本体示例。",
+    "dataVersion": "2026-01-10T08:00:00+08:00",
+    "owner": "知识工程小组（示例）",
+    "note": "全部数据为合成数据，仅用于演示方法，不代表任何真实企业。"
+  },
+  "objectTypes": [
+    {
+      "name": "Department",
+      "displayName": "部门",
+      "primaryKey": "id",
+      "description": "组织单元，知识、制度与流程的所有者。",
+      "owner": "人力资源部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "部门编号"},
+        {"name": "name", "type": "string", "description": "部门名称"},
+        {"name": "costCenter", "type": "string", "description": "成本中心"},
+        {"name": "description", "type": "string", "description": "职责说明"}
+      ]
+    },
+    {
+      "name": "Employee",
+      "displayName": "员工",
+      "primaryKey": "id",
+      "description": "企业内的人员，承担角色、审批与知识责任。",
+      "owner": "人力资源部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "员工编号"},
+        {"name": "name", "type": "string", "description": "姓名"},
+        {"name": "title", "type": "string", "description": "职位"},
+        {"name": "deptId", "type": "string", "description": "所属部门"},
+        {"name": "managerId", "type": "string", "description": "直属上级"},
+        {"name": "email", "type": "string", "description": "邮箱"}
+      ]
+    },
+    {
+      "name": "Customer",
+      "displayName": "客户",
+      "primaryKey": "id",
+      "description": "购买产品与服务的客户，带等级与负责人。",
+      "owner": "销售部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "客户编号"},
+        {"name": "name", "type": "string", "description": "客户名称"},
+        {"name": "industry", "type": "string", "description": "行业"},
+        {"name": "tier", "type": "string", "description": "客户等级 A/B/C"},
+        {"name": "contactName", "type": "string", "description": "联系人"},
+        {"name": "contactPhone", "type": "string", "description": "联系电话（脱敏字段）"},
+        {"name": "ownerId", "type": "string", "description": "客户负责人"}
+      ]
+    },
+    {
+      "name": "Product",
+      "displayName": "产品",
+      "primaryKey": "id",
+      "description": "对外销售的产品，关联物料清单（BOM）与文档。",
+      "owner": "产品与研发部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "产品编号"},
+        {"name": "name", "type": "string", "description": "产品名称"},
+        {"name": "category", "type": "string", "description": "产品类别"},
+        {"name": "listPrice", "type": "number", "description": "目录价"},
+        {"name": "lifecycle", "type": "string", "description": "生命周期状态"},
+        {"name": "description", "type": "string", "description": "产品说明"}
+      ]
+    },
+    {
+      "name": "Supplier",
+      "displayName": "供应商",
+      "primaryKey": "id",
+      "description": "提供原材料的供应商，状态变化会触发风险分析。",
+      "owner": "供应链部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "供应商编号"},
+        {"name": "name", "type": "string", "description": "供应商名称"},
+        {"name": "status", "type": "string", "description": "active / suspended / stopped"},
+        {"name": "riskLevel", "type": "string", "description": "风险等级 low / medium / high"},
+        {"name": "contactName", "type": "string", "description": "联系人"}
+      ]
+    },
+    {
+      "name": "Material",
+      "displayName": "物料",
+      "primaryKey": "id",
+      "description": "生产所需的原材料或零部件，带库存与安全库存。",
+      "owner": "供应链部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "物料编号"},
+        {"name": "name", "type": "string", "description": "物料名称"},
+        {"name": "unit", "type": "string", "description": "计量单位"},
+        {"name": "stockQty", "type": "number", "description": "当前库存"},
+        {"name": "safetyStock", "type": "number", "description": "安全库存"},
+        {"name": "leadTimeDays", "type": "number", "description": "采购提前期（天）"},
+        {"name": "ownerId", "type": "string", "description": "物料负责人"}
+      ]
+    },
+    {
+      "name": "ProductionOrder",
+      "displayName": "生产订单",
+      "primaryKey": "id",
+      "description": "工厂的生产批次，消耗物料并产出产品，是重分配动作的对象。",
+      "owner": "生产部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "生产订单编号"},
+        {"name": "name", "type": "string", "description": "名称"},
+        {"name": "productId", "type": "string", "description": "产出产品"},
+        {"name": "qty", "type": "number", "description": "计划数量"},
+        {"name": "status", "type": "string", "description": "planned / released / in_progress / delayed / done"},
+        {"name": "dueDate", "type": "string", "description": "计划完工日期"},
+        {"name": "materialRequirements", "type": "array", "description": "物料需求与已分配量 [{materialId, qty, allocated}]"},
+        {"name": "ownerId", "type": "string", "description": "生产负责人"}
+      ]
+    },
+    {
+      "name": "Order",
+      "displayName": "客户订单",
+      "primaryKey": "id",
+      "description": "客户订单，关联客户、产品、生产订单与处理流程。",
+      "owner": "销售部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "订单编号"},
+        {"name": "name", "type": "string", "description": "订单名称"},
+        {"name": "customerId", "type": "string", "description": "客户"},
+        {"name": "productId", "type": "string", "description": "产品"},
+        {"name": "qty", "type": "number", "description": "数量"},
+        {"name": "amount", "type": "number", "description": "金额（脱敏字段）"},
+        {"name": "status", "type": "string", "description": "订单状态"},
+        {"name": "promisedDate", "type": "string", "description": "承诺交付日期"},
+        {"name": "createdAt", "type": "string", "description": "创建日期"},
+        {"name": "riskLevel", "type": "string", "description": "风险等级"},
+        {"name": "ownerId", "type": "string", "description": "销售负责人"}
+      ]
+    },
+    {
+      "name": "Issue",
+      "displayName": "风险事项",
+      "primaryKey": "id",
+      "description": "由动作创建的风险事项，记录问题、等级与状态。",
+      "owner": "供应链部",
+      "properties": [
+        {"name": "id", "type": "string", "description": "事项编号"},
+        {"name": "title", "type": "string", "description": "标题"},
+        {"name": "level", "type": "string", "description": "风险等级"},
+        {"name": "status", "type": "string", "description": "open / in_progress / closed"},
+        {"name": "orderId", "type": "string", "description": "关联订单"},
+        {"name": "reason", "type": "string", "description": "原因"},
+        {"name": "ownerId", "type": "string", "description": "负责人"},
+        {"name": "createdAt", "type": "string", "description": "创建时间"}
+      ]
+    },
+    {
+      "name": "Document",
+      "displayName": "知识文档",
+      "primaryKey": "id",
+      "description": "制度、流程、产品与术语类知识文档，是知识库的核心载体。",
+      "owner": "知识工程小组",
+      "properties": [
+        {"name": "id", "type": "string", "description": "文档编号"},
+        {"name": "title", "type": "string", "description": "标题"},
+        {"name": "docType", "type": "string", "description": "流程手册 / 制度 / 规范 / 产品文档 / 术语表 / 预案"},
+        {"name": "summary", "type": "string", "description": "摘要"},
+        {"name": "content", "type": "string", "description": "正文"},
+        {"name": "ownerId", "type": "string", "description": "文档负责人"},
+        {"name": "deptId", "type": "string", "description": "所属部门"},
+        {"name": "updatedAt", "type": "string", "description": "更新日期"},
+        {"name": "tags", "type": "array", "description": "标签"}
+      ]
+    },
+    {
+      "name": "Policy",
+      "displayName": "制度",
+      "primaryKey": "id",
+      "description": "需要被流程和动作遵守的制度规则。",
+      "owner": "制度归口部门",
+      "properties": [
+        {"name": "id", "type": "string", "description": "制度编号"},
+        {"name": "title", "type": "string", "description": "标题"},
+        {"name": "summary", "type": "string", "description": "摘要"},
+        {"name": "content", "type": "string", "description": "条款正文"},
+        {"name": "effectiveDate", "type": "string", "description": "生效日期"},
+        {"name": "ownerId", "type": "string", "description": "制度负责人"},
+        {"name": "deptId", "type": "string", "description": "归口部门"},
+        {"name": "tags", "type": "array", "description": "标签"}
+      ]
+    },
+    {
+      "name": "Process",
+      "displayName": "业务流程",
+      "primaryKey": "id",
+      "description": "跨部门协作的流程定义，连接制度、文档与订单。",
+      "owner": "流程归口部门",
+      "properties": [
+        {"name": "id", "type": "string", "description": "流程编号"},
+        {"name": "name", "type": "string", "description": "流程名称"},
+        {"name": "summary", "type": "string", "description": "摘要"},
+        {"name": "steps", "type": "array", "description": "流程步骤"},
+        {"name": "ownerId", "type": "string", "description": "流程负责人"},
+        {"name": "deptId", "type": "string", "description": "归口部门"},
+        {"name": "tags", "type": "array", "description": "标签"}
+      ]
+    },
+    {
+      "name": "Term",
+      "displayName": "术语",
+      "primaryKey": "id",
+      "description": "企业统一口径的业务术语。",
+      "owner": "知识工程小组",
+      "properties": [
+        {"name": "id", "type": "string", "description": "术语编号"},
+        {"name": "name", "type": "string", "description": "术语"},
+        {"name": "definition", "type": "string", "description": "定义"},
+        {"name": "synonyms", "type": "array", "description": "同义词"},
+        {"name": "ownerId", "type": "string", "description": "术语负责人"}
+      ]
+    }
+  ],
+  "linkTypes": [
+    {"name": "worksIn", "displayName": "就职于", "from": "Employee", "to": "Department", "cardinality": "many-to-one"},
+    {"name": "reportsTo", "displayName": "汇报给", "from": "Employee", "to": "Employee", "cardinality": "many-to-one"},
+    {"name": "customerOwner", "displayName": "客户负责人", "from": "Customer", "to": "Employee", "cardinality": "many-to-one"},
+    {"name": "placedBy", "displayName": "下单客户", "from": "Order", "to": "Customer", "cardinality": "many-to-one"},
+    {"name": "includes", "displayName": "包含产品", "from": "Order", "to": "Product", "cardinality": "many-to-one"},
+    {"name": "fulfilledBy", "displayName": "由生产订单履约", "from": "Order", "to": "ProductionOrder", "cardinality": "many-to-one"},
+    {"name": "salesOwner", "displayName": "销售负责人", "from": "Order", "to": "Employee", "cardinality": "many-to-one"},
+    {"name": "orderProcess", "displayName": "适用流程", "from": "Order", "to": "Process", "cardinality": "many-to-one"},
+    {"name": "produces", "displayName": "产出产品", "from": "ProductionOrder", "to": "Product", "cardinality": "many-to-one"},
+    {"name": "consumes", "displayName": "消耗物料", "from": "ProductionOrder", "to": "Material", "cardinality": "many-to-many"},
+    {"name": "requiresMaterial", "displayName": "BOM 需要物料", "from": "Product", "to": "Material", "cardinality": "many-to-many"},
+    {"name": "supplies", "displayName": "供应物料", "from": "Supplier", "to": "Material", "cardinality": "many-to-many"},
+    {"name": "materialOwner", "displayName": "物料负责人", "from": "Material", "to": "Employee", "cardinality": "many-to-one"},
+    {"name": "docProcess", "displayName": "文档描述流程", "from": "Document", "to": "Process", "cardinality": "many-to-one"},
+    {"name": "docPolicy", "displayName": "文档描述制度", "from": "Document", "to": "Policy", "cardinality": "many-to-one"},
+    {"name": "docProduct", "displayName": "文档描述产品", "from": "Document", "to": "Product", "cardinality": "many-to-one"},
+    {"name": "docTerm", "displayName": "文档定义术语", "from": "Document", "to": "Term", "cardinality": "many-to-many"},
+    {"name": "processGovernedBy", "displayName": "流程受制度约束", "from": "Process", "to": "Policy", "cardinality": "many-to-many"},
+    {"name": "processOwner", "displayName": "流程负责人", "from": "Process", "to": "Employee", "cardinality": "many-to-one"},
+    {"name": "policyOwner", "displayName": "制度负责人", "from": "Policy", "to": "Employee", "cardinality": "many-to-one"},
+    {"name": "docOwner", "displayName": "文档负责人", "from": "Document", "to": "Employee", "cardinality": "many-to-one"},
+    {"name": "policyAppliesTo", "displayName": "制度适用于部门", "from": "Policy", "to": "Department", "cardinality": "many-to-many"},
+    {"name": "issueForOrder", "displayName": "风险事项关联订单", "from": "Issue", "to": "Order", "cardinality": "many-to-one"},
+    {"name": "issueOwner", "displayName": "风险事项负责人", "from": "Issue", "to": "Employee", "cardinality": "many-to-one"}
+  ],
+  "actionTypes": [
+    {
+      "name": "ReallocateMaterial",
+      "displayName": "物料重分配",
+      "description": "把某物料的生产分配量从低优先级生产订单转移到高优先级生产订单。需要生产经理审批后生效。",
+      "requiresApproval": true,
+      "params": [
+        {"name": "materialId", "type": "string", "description": "物料编号"},
+        {"name": "fromProductionOrderId", "type": "string", "description": "让出分配量的生产订单"},
+        {"name": "toProductionOrderId", "type": "string", "description": "获得分配量的生产订单"},
+        {"name": "quantity", "type": "number", "description": "转移数量"},
+        {"name": "reason", "type": "string", "description": "业务理由"}
+      ],
+      "submitRoles": ["supply_chain_analyst", "supply_chain_director"],
+      "approveRoles": ["production_manager", "production_director"],
+      "preconditions": [
+        "quantity > 0",
+        "让出方该物料已分配量 >= quantity",
+        "目标生产订单状态属于 planned / released / in_progress"
+      ],
+      "mutations": [
+        "from.materialRequirements[].allocated -= quantity",
+        "to.materialRequirements[].allocated += quantity"
+      ],
+      "sideEffects": ["writeback:ERP.production_order_allocations"],
+      "idempotencyKey": "{materialId}:{fromProductionOrderId}:{toProductionOrderId}:{quantity}"
+    },
+    {
+      "name": "EscalateOrderRisk",
+      "displayName": "升级订单风险",
+      "description": "将订单风险等级升级，并创建风险事项（Issue）以便跟踪。",
+      "requiresApproval": false,
+      "params": [
+        {"name": "orderId", "type": "string", "description": "订单编号"},
+        {"name": "level", "type": "string", "description": "风险等级 low / medium / high"},
+        {"name": "reason", "type": "string", "description": "升级理由"}
+      ],
+      "submitRoles": ["sales_manager", "sales_director", "supply_chain_analyst", "supply_chain_director"],
+      "approveRoles": [],
+      "preconditions": [
+        "订单存在",
+        "level 属于 low / medium / high"
+      ],
+      "mutations": [
+        "order.riskLevel = level",
+        "create Issue"
+      ],
+      "sideEffects": ["create:Issue"],
+      "idempotencyKey": "{orderId}:{level}"
+    }
+  ],
+  "functions": [
+    {
+      "name": "search_knowledge",
+      "version": "1.0.0",
+      "description": "在制度、流程、文档、术语与业务对象中做关键词检索，返回带出处的命中结果。",
+      "inputs": ["query"],
+      "outputs": ["ranked_results_with_refs"]
+    },
+    {
+      "name": "impact_analysis",
+      "version": "1.0.0",
+      "description": "给定停供供应商，沿供应—消耗—生产—履约关系计算受影响物料、生产订单与客户订单，并估算缺口。",
+      "inputs": ["supplierId"],
+      "outputs": ["materials", "affectedProductionOrders", "affectedOrders"]
+    },
+    {
+      "name": "order_priority",
+      "version": "1.0.0",
+      "description": "按客户等级、承诺日期紧迫度与风险等级计算订单优先级分数。",
+      "inputs": ["orderRef"],
+      "outputs": ["score", "reasons"]
+    },
+    {
+      "name": "recommend_reallocation",
+      "version": "1.0.0",
+      "description": "确定性贪心算法：把低优先级生产订单的物料分配量转移给高优先级缺口订单，输出候选方案。",
+      "inputs": ["materialId"],
+      "outputs": ["options"]
+    },
+    {
+      "name": "knowledge_for_order",
+      "version": "1.0.0",
+      "description": "沿订单—流程—制度—文档—术语关系，返回处理该订单应遵循的知识与责任人。",
+      "inputs": ["orderId"],
+      "outputs": ["processes", "policies", "documents", "terms", "people"]
+    }
+  ],
+  "security": {
+    "note": "读权限默认允许；敏感字段按角色动态脱敏。动作权限由 actionTypes 的 submitRoles / approveRoles 控制。",
+    "readRules": {
+      "Order": {
+        "roles": ["*"],
+        "maskedFields": {
+          "amount": ["sales_manager", "sales_director", "finance_analyst", "finance_director"]
+        }
+      },
+      "Customer": {
+        "roles": ["*"],
+        "maskedFields": {
+          "contactPhone": ["sales_manager", "sales_director"]
+        }
+      }
+    }
+  }
+}

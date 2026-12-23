@@ -1,0 +1,21 @@
+{
+  "id": "PR-01",
+  "title": "算薪跨部门数据拼图",
+  "role": "pr",
+  "role_name": "薪酬与社保数据拼图",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "五源收数",
+    "口径归一",
+    "交叉对账",
+    "法定栏位"
+  ],
+  "hook": "工资表 12 个 Sheet 月月手工拼 · 数字算对了，规则用错了，错得天衣无缝",
+  "slug": "payroll-data-assembly",
+  "has_case": true
+}

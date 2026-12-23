@@ -1,0 +1,23 @@
+{
+  "id": "CH-01",
+  "title": "活动策划方案与宣传推文 · 数据驱动差异化初稿",
+  "role": "ch",
+  "role_name": "策划 / 内容",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "方案初稿",
+    "推文生成",
+    "历史归集",
+    "口径对齐"
+  ],
+  "hook": "表面看是缺创意、要憋方案 · 实际是往年方案散落各处、新方案永远从零重写",
+  "slug": "event-plan-pitch",
+  "has_case": true,
+  "library": "文旅与体育",
+  "source_url": "https://www.workbuddy.cn/space/d/0uQYWRxqyJ4hiNfgesApuB"
+}

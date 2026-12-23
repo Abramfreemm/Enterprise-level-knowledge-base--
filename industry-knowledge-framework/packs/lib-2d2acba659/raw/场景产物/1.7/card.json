@@ -1,0 +1,23 @@
+{
+  "id": "1.7",
+  "title": "客户单据转订单",
+  "role": "discrete",
+  "role_name": "销售/商务（销售）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "料号翻译",
+    "单位陷阱",
+    "日期归一",
+    "三色归口"
+  ],
+  "hook": "客户单据转订单 · 18 行客户口径→ 规范订单",
+  "slug": "1.7-order-intake",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

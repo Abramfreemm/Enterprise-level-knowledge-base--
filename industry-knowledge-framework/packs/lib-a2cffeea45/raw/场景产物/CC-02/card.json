@@ -1,0 +1,23 @@
+{
+  "id": "CC-02",
+  "title": "订单履约缺货预警",
+  "role": "cc",
+  "role_name": "仓储履约",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.4",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "订单履约",
+    "缺货预警",
+    "超卖拦截",
+    "波次比对"
+  ],
+  "hook": "订单来了才发现货不够发 · 库存不准，超卖缺货是常态",
+  "slug": "fulfillment-stockout-alert",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

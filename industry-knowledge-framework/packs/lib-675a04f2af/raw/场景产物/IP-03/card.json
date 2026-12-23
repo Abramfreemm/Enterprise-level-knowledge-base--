@@ -1,0 +1,22 @@
+{
+  "id": "IP-03",
+  "title": "短剧/漫剧改编谈判材料包 —— 商务谈判前的资料准备，不是谈判本身",
+  "role": "ip",
+  "role_name": "IP评估与改编开发岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "谈判briefing",
+    "行情价格区间",
+    "既往案例对比"
+  ],
+  "hook": "表面看是谈判技巧的问题 · 实际上谈判前的资料准备耗时才是真瓶颈，谈判桌上的临场判断从来不是AI能替代的",
+  "slug": "drama-nego-briefing",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

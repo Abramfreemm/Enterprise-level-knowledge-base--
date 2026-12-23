@@ -1,0 +1,24 @@
+{
+  "id": "10.3",
+  "title": "利润风险提示",
+  "role": "discrete",
+  "role_name": "财务（财务）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "事中盯单",
+    "四项增量成本",
+    "估算项明确标注",
+    "运费反查订单",
+    "阈值触发提示"
+  ],
+  "hook": "这单报价毛利 27.5% · 还没交货已经只剩 11.8%",
+  "slug": "10.3-profit-risk",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

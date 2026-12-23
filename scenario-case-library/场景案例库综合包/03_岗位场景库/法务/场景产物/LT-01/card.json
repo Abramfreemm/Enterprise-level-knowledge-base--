@@ -1,0 +1,21 @@
+{
+  "id": "LT-01",
+  "title": "律师函委托需求包",
+  "role": "lt",
+  "role_name": "诉讼支持与对外文书",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "事实摘要",
+    "证据索引",
+    "诉求清单",
+    "当天出函"
+  ],
+  "hook": "为发一封律师函跑三趟律所 · 大部分时间在回答「你们证据在哪」",
+  "slug": "lawyer-letter-brief",
+  "has_case": true
+}

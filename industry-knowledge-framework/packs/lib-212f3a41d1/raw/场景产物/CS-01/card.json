@@ -1,0 +1,23 @@
+{
+  "id": "CS-01",
+  "title": "工信部申诉答复报告 —— 每一件都计考核分，每一句都要有出处",
+  "role": "cs",
+  "role_name": "客服与申诉处理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "监管口径",
+    "跨源取数",
+    "留证归档",
+    "红线拦截"
+  ],
+  "hook": "申诉件直接计入分公司考核 · 答复却是连夜手写的",
+  "slug": "miit-appeal-reply",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

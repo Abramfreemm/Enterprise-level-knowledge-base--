@@ -1,0 +1,21 @@
+{
+  "id": "CR-01",
+  "title": "客户额度占用与超限发货预警",
+  "role": "cr",
+  "role_name": "回款、额度与应收风险",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "额度占用",
+    "在途未清",
+    "已批未执行",
+    "超限证据链"
+  ],
+  "hook": "系统里能录信用额度 · 销售开单照样超限",
+  "slug": "credit-limit-exposure",
+  "has_case": true
+}

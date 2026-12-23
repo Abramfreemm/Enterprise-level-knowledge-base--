@@ -1,0 +1,31 @@
+{
+  "card_id": "EDU-ENT-02",
+  "inputs": {
+    "total": {
+      "label": "教案总数",
+      "type": "number",
+      "demo_value": 30
+    },
+    "verified": {
+      "label": "已课堂验证数",
+      "type": "number",
+      "demo_value": 18
+    },
+    "qa": {
+      "label": "家长问题条数",
+      "type": "number",
+      "demo_value": 45
+    },
+    "answered": {
+      "label": "已应答条数",
+      "type": "number",
+      "demo_value": 30
+    },
+    "conflict": {
+      "label": "口径冲突数",
+      "type": "number",
+      "demo_value": 4
+    }
+  },
+  "note": "演示数据均为虚构设定；数字以本单位试点实测为准。"
+}

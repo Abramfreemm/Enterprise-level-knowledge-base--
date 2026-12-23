@@ -1,0 +1,23 @@
+{
+  "id": "CO-01",
+  "title": "采矿证延续节点跟踪与材料倒排 —— 新条例的受理窗口在届满前 6 个月到 3 个月，错过窗口矿权直接消灭",
+  "role": "co",
+  "role_name": "证照与承包商管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "台账稽核",
+    "节点管理",
+    "清单生成",
+    "风险预警"
+  ],
+  "hook": "证照复印件在档案柜里安安静静躺了四年 · 延续窗口从到期前 30 天改成提前半年，多少矿主还以为来得及",
+  "slug": "mining-license-tracker",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

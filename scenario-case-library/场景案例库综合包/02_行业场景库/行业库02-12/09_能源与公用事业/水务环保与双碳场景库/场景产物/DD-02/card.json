@@ -1,0 +1,23 @@
+{
+  "id": "DD-02",
+  "title": "ESG 可持续发展报告编制 —— 二十一项议题逐项配数据，漂绿质疑从源头防",
+  "role": "dd",
+  "role_name": "双碳与 ESG 披露",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "ESG 披露",
+    "双重重要性",
+    "议题矩阵",
+    "数据一致性"
+  ],
+  "hook": "报告四月三十日前必须披露 · 但数据收集是从一月就开始的黑洞——九成企业还在 Excel 手工填",
+  "slug": "esg-report-drafting",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

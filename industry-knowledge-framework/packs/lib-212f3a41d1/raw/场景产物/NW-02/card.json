@@ -1,0 +1,23 @@
+{
+  "id": "NW-02",
+  "title": "割接方案初稿与审批链校验 —— 历史方案是私有资产，别再从空白文档写起",
+  "role": "nw",
+  "role_name": "网络运维与割接",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "模板生成",
+    "跨源取数",
+    "审批链校验",
+    "红线拦截"
+  ],
+  "hook": "割接文档模板全网都在传 · 每个机房的坑只有自己知道",
+  "slug": "cutover-plan-draft",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

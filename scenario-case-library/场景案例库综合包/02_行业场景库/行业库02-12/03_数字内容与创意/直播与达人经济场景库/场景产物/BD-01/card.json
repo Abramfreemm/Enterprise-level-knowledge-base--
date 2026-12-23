@@ -1,0 +1,23 @@
+{
+  "id": "BD-01",
+  "title": "达人商务合作提案与报价对比单 —— 一份让品牌方算得清账的组合报价",
+  "role": "bd",
+  "role_name": "商务拓客与达人经纪（提案侧）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "提案生成",
+    "达人比价",
+    "报价核算",
+    "风险核查"
+  ],
+  "hook": "提案看着是内容创意的比拼 · 品牌方桌上过不过得了关，其实先看 CPE 那一列",
+  "slug": "talent-proposal-quote",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

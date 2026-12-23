@@ -1,0 +1,23 @@
+{
+  "id": "MK-01",
+  "title": "网格经营日报 —— 蜗牛榜天天发，数不该天天手凑",
+  "role": "mk",
+  "role_name": "市场渠道与资费",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "14.4",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "模板生成",
+    "跨源取数",
+    "口径核对",
+    "高频入口"
+  ],
+  "hook": "通报天天发 · 数是天天手凑的",
+  "slug": "grid-daily-report",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

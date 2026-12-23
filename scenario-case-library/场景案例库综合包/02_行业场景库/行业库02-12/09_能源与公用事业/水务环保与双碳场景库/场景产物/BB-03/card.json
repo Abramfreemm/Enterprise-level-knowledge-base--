@@ -1,0 +1,23 @@
+{
+  "id": "BB-03",
+  "title": "出水超标归因与陈述申辩证据包 —— 进水冲击的证据链一次配齐",
+  "role": "bb",
+  "role_name": "污水运营与达标排放",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "超标归因",
+    "证据链",
+    "陈述申辩",
+    "减免罚则"
+  ],
+  "hook": "超标罚单动辄十万起步 · 但同样的案子，有人 48 万有人 10 万还有人不罚——差别全在证据链",
+  "slug": "effluent-exceedance-defense",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

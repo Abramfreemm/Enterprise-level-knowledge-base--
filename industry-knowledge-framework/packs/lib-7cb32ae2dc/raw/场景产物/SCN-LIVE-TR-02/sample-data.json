@@ -1,0 +1,19 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-LIVE-TR-02",
+  "tool": "退款后净收入复盘计算器",
+  "inputs": {
+    "sku": "DEMO-明星SKU-A",
+    "pay": 486000,
+    "refund": 120000,
+    "commission_rate": 20,
+    "ads": 80000,
+    "fulfill": 45000
+  },
+  "expected_outputs": [
+    "佣金（元）",
+    "净收入（元）",
+    "净贡献率",
+    "健康度"
+  ]
+}

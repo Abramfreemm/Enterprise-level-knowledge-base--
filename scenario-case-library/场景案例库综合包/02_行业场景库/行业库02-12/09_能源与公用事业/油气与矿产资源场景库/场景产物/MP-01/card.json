@@ -1,0 +1,23 @@
+{
+  "id": "MP-01",
+  "title": "调度会一页会材 —— 生产、安全、设备三本账每天早上合成一张纸，矿长问什么都答得上来",
+  "role": "mp",
+  "role_name": "矿山生产与选矿",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "非结构化读取",
+    "结构化生成",
+    "闭环跟踪"
+  ],
+  "hook": "调度会上矿长问「昨天井下到底出了什么事」 · 三个科室翻了十分钟微信记录，会开成了找资料大赛",
+  "slug": "dispatch-meeting-sheet",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

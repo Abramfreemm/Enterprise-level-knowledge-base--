@@ -1,0 +1,16 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-CROSS-AD-02",
+  "tool": "TikTok 素材衰退预警器",
+  "inputs": {
+    "material": "DEMO-MAT-01",
+    "days": 7,
+    "roas1": 3.2,
+    "roas2": 1.1
+  },
+  "expected_outputs": [
+    "ROAS 跌幅",
+    "疲劳判定",
+    "上新排期建议"
+  ]
+}

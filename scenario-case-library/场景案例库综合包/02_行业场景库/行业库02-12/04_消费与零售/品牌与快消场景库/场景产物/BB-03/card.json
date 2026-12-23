@@ -1,0 +1,23 @@
+{
+  "id": "BB-03",
+  "title": "宣称合规逐句核对 —— 每句对外的话都对上备案",
+  "role": "bb",
+  "role_name": "品牌市场与内容",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "宣称比对",
+    "违禁词",
+    "直播口播",
+    "红线辅助"
+  ],
+  "hook": "商品参数里随手勾的一句「修复紧致」 · 成交四千单后成了虚假宣传立案证据",
+  "slug": "claims-check",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

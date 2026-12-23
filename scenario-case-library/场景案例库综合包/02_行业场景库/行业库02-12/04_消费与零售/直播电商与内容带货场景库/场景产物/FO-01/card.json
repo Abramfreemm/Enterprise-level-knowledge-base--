@@ -1,0 +1,23 @@
+{
+  "id": "FO-01",
+  "title": "开播前人货场投联检",
+  "role": "fo",
+  "role_name": "场次与流量运营负责人",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "开播联检",
+    "版本一致",
+    "权限矩阵",
+    "风险分级"
+  ],
+  "hook": "设备、主播和货盘都就绪 · 但库存锁定、券生效与数字人标识有 3 项未确认",
+  "slug": "prelive-command-check",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

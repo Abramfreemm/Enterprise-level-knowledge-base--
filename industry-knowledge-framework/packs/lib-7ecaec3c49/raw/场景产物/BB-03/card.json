@@ -1,0 +1,23 @@
+{
+  "id": "BB-03",
+  "title": "老师离职交接包 —— 学员、家长与承诺，一件不落",
+  "role": "bb",
+  "role_name": "授课教师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.5",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "离职交接",
+    "多源整合",
+    "承诺打捞",
+    "留证"
+  ],
+  "hook": "离职交接基本靠聊两小时 · 三个月后家长提起口头承诺，没人认得",
+  "slug": "teacher-handover-pack",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

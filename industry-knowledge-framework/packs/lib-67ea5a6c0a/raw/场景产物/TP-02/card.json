@@ -1,0 +1,23 @@
+{
+  "id": "TP-02",
+  "title": "图书选题评估与营销文案",
+  "role": "tp",
+  "role_name": "选题策划编辑",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "图书出版",
+    "市场分析",
+    "竞品书目",
+    "营销文案"
+  ],
+  "hook": "出版社论证一个选题要交四份材料、开两次会、等四周批复 · 而网上同类书已经上了三家",
+  "slug": "book-topic-evaluation",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}

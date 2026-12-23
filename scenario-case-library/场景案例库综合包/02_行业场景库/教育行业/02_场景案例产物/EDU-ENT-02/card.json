@@ -1,0 +1,22 @@
+{
+  "card_id": "EDU-ENT-02",
+  "title": "教研知识库沉淀：老师可以走，课和经验要留下",
+  "role": "教研与课程",
+  "industry": "教育企业 · 中小机构",
+  "scene_original": "全职教师提出离职，校长要求两周内完成课程交接，且经得起「下学期新来的老师能不能照着上」这一问——上一位老师离职时口头交接，接手的兼职老师把单元顺序上反了，两个班的家长在群里质疑。",
+  "value_original": "离职交接从「口头聊两小时」变成清单化归档；机构第一次有了「课程版本」概念",
+  "scale_original": "教案散在各老师电脑，格式不统一；教研群聊天记录从没被当资产",
+  "tool_type": "generator",
+  "tool_logic": "见 sop.md；判定逻辑在 tool.html 内可交互运行",
+  "truth": {
+    "original": "链接库 AA-01/AA-03 场景描述与产物形态",
+    "design": "我方设计 · 非原文（完备度评分、验证状态降级算法）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+  },
+  "outputs": [
+    "教研库目录与缺口清单.xlsx",
+    "口径冲突与待验证清单.xlsx",
+    "家长高频问题应答库.xlsx"
+  ]
+}

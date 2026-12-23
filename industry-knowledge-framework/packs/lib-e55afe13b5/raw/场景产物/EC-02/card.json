@@ -1,0 +1,23 @@
+{
+  "id": "EC-02",
+  "title": "退换货归因月报",
+  "role": "ec",
+  "role_name": "电商运营",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨部门取数",
+    "归因判断",
+    "金额翻译",
+    "闭环动作"
+  ],
+  "hook": "退货理由靠客服手选 · 「尺码不合」和「不喜欢」背后是两笔完全不同的账",
+  "slug": "returns-root-cause",
+  "has_case": true,
+  "library": "时尚服饰场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Kl9lrQajq92A5cy9pCtqwj"
+}

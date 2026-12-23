@@ -1,0 +1,31 @@
+{
+  "card_id": "EDU-ENT-01",
+  "inputs": {
+    "n": {
+      "label": "学员数",
+      "type": "number",
+      "demo_value": 6
+    },
+    "prog": {
+      "label": "平均课时进度(%)",
+      "type": "number",
+      "demo_value": 55
+    },
+    "left": {
+      "label": "剩余课时",
+      "type": "number",
+      "demo_value": 8
+    },
+    "gap": {
+      "label": "距上次沟通(天)",
+      "type": "number",
+      "demo_value": 21
+    },
+    "promise": {
+      "label": "未兑现承诺数",
+      "type": "number",
+      "demo_value": 1
+    }
+  },
+  "note": "演示数据均为虚构设定；数字以本单位试点实测为准。"
+}

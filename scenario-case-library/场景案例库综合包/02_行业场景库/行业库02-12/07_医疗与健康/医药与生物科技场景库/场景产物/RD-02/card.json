@@ -1,0 +1,23 @@
+{
+  "id": "RD-02",
+  "title": "方案修正案与登记平台核对",
+  "role": "rd",
+  "role_name": "研发立项情报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "登记合规",
+    "一致性核对",
+    "状态更新",
+    "版本管理"
+  ],
+  "hook": "伦理批了第 3 版方案 · 登记平台上挂的还是第 1 版的信息",
+  "slug": "protocol-amendment",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

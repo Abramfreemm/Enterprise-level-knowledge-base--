@@ -1,0 +1,24 @@
+{
+  "id": "CY-01",
+  "title": "城市运行体征周报自动编报 —— 12 局数据汇一份报",
+  "role": "cy",
+  "role_name": "城运研判员 · 受理立案与督办",
+  "tier": "F旗舰",
+  "truth": "T2",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "体征周报",
+    "12局数据汇聚",
+    "领导调阅",
+    "一网统管",
+    "54号文法定动作"
+  ],
+  "hook": "每周一催报 · 12 个委办局 · 汇编挤满研判员一周",
+  "slug": "city-pulse-weekly",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

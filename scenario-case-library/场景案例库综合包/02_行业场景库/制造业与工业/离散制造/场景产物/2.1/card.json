@@ -1,0 +1,23 @@
+{
+  "id": "2.1",
+  "title": "经营复盘",
+  "role": "discrete",
+  "role_name": "经营管理（经营）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "五条线健康度",
+    "指标矛盾检测",
+    "四层归因下钻",
+    "一页式简报"
+  ],
+  "hook": "经营复盘 · 五条线健康度 + 归因下钻",
+  "slug": "2.1-biz-review",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

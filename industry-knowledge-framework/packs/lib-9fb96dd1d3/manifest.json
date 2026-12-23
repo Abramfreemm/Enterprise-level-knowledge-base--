@@ -1,0 +1,15 @@
+{
+  "id": "lib-9fb96dd1d3",
+  "name": "金融",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 3,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/金融",
+  "digest": "859092edaa8d51e6f4e86a39986e7c99384cb0d8570a83afe82a94680847659a",
+  "workbench": null,
+  "sig": "MRjtpmbRf1Dnh1v0F4St13JVFcXDJnQ8-qVq4X9kMED3jBlRKNKjJFRZbDthMx97KoUr-o-ysvrpImJpgAjnCA"
+}

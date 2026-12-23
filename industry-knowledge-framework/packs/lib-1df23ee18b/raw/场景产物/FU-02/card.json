@@ -1,0 +1,23 @@
+{
+  "id": "FU-02",
+  "title": "按病种生成随访话术 —— 通用模板发不出去，本院病案才是输入",
+  "role": "fu",
+  "role_name": "随访与患者服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "24.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 1,
+  "tags": [
+    "话术生成",
+    "病案驱动",
+    "异常应答树",
+    "本院库沉淀"
+  ],
+  "hook": "随访话术人人会写 · 但「照着本院上个月 87 个髋关节置换患者写」只有一份",
+  "slug": "followup-scripts-by-disease",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

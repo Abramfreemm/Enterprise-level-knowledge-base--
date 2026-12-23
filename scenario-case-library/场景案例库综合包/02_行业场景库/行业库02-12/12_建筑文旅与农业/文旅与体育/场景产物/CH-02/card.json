@@ -1,0 +1,23 @@
+{
+  "id": "CH-02",
+  "title": "活动复盘与结案报告 · 从散装数据出可归档件",
+  "role": "ch",
+  "role_name": "策划 / 内容",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "结案报告",
+    "复盘归档",
+    "跨源汇总",
+    "整改回流"
+  ],
+  "hook": "表面看是活动做完写个总结 · 实际是票房、赞助、投诉、事故散在四处，结案报告永远凑不齐",
+  "slug": "event-review-report",
+  "has_case": true,
+  "library": "文旅与体育",
+  "source_url": "https://www.workbuddy.cn/space/d/0uQYWRxqyJ4hiNfgesApuB"
+}

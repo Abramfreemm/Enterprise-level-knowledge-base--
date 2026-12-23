@@ -1,0 +1,21 @@
+{
+  "id": "AM-03",
+  "title": "离职资产与授权回收核查",
+  "role": "am",
+  "role_name": "资产与空间管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨五源",
+    "授权未收回",
+    "表见代理",
+    "闭环清单"
+  ],
+  "hook": "人走了，电脑找不到了 · 更麻烦的是，他手上那份盖过章的授权书还在",
+  "slug": "offboarding-recovery",
+  "has_case": true
+}

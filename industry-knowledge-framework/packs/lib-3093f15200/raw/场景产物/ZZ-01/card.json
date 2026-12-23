@@ -1,0 +1,23 @@
+{
+  "id": "ZZ-01",
+  "title": "五证办理与报建审批进度追踪",
+  "role": "zz",
+  "role_name": "证照/合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "五证",
+    "报建审批",
+    "施工许可",
+    "预售许可"
+  ],
+  "hook": "报建进度表每周更新 · 却没人核对过五证的办理顺序和前置条件",
+  "slug": "five-permit-tracking",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

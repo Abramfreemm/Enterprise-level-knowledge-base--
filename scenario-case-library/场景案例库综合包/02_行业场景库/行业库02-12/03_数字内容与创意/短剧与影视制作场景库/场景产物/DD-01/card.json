@@ -1,0 +1,24 @@
+{
+  "id": "DD-01",
+  "title": "投流钩子文案批量产出",
+  "role": "dd",
+  "role_name": "投流发行与出海（投手与译制）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "钩子文案",
+    "素材衰退",
+    "账户数据",
+    "爆款对照",
+    "合规预过滤"
+  ],
+  "hook": "剪辑一天 40 条素材的 KPI 卡在文案上 · 而跑量文案的答案就躺在自己账户的历史数据里",
+  "slug": "hook-copy-factory",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

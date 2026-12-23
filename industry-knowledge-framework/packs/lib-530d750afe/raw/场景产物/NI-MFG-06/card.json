@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MFG-06",
+  "title": "售后客诉分级器",
+  "industry": "制造业 / 工业",
+  "customer": "某电器公司",
+  "customer_industry": "传统制造业",
+  "scene_original": "售后客诉、质检报告、实验室数据、排产库存、财务行政采购",
+  "value_original": "售后响应效率提升 40%；全员覆盖售后/品质/实验室/生产/仓库/财务/销售/行政/采购",
+  "scale_original": "18 个场景 · 覆盖 9 个部门",
+  "quote_original": "",
+  "tool_type": "diagnostic",
+  "tool_logic": "严重度≥4 或 件数≥10 或 涉及批次≥2 → 高信号，需当天上报；否则按件数分级",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "信号级别",
+    "上报建议",
+    "批次线索"
+  ]
+}

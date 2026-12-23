@@ -1,0 +1,23 @@
+{
+  "id": "DD-01",
+  "title": "继电保护定值单三方核对",
+  "role": "dd",
+  "role_name": "检修与继电保护",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "定值核对",
+    "三核对",
+    "一二次折算",
+    "误动防线"
+  ],
+  "hook": "规程要求控制字必须相同、其它定值误差小于 1% · 现场 3Ω 对通知单 0.33Ω 的事故，就差在没人逐项对",
+  "slug": "relay-setting-check",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

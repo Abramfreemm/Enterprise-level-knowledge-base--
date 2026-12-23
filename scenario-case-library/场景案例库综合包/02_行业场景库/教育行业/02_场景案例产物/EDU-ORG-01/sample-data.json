@@ -1,0 +1,31 @@
+{
+  "card_id": "EDU-ORG-01",
+  "inputs": {
+    "teachers": {
+      "label": "教师人数",
+      "type": "number",
+      "demo_value": 6000
+    },
+    "before": {
+      "label": "周备课耗时(前)",
+      "type": "number",
+      "demo_value": 10
+    },
+    "after": {
+      "label": "周备课耗时(后)",
+      "type": "number",
+      "demo_value": 6
+    },
+    "literacy": {
+      "label": "AI素养覆盖率(%)",
+      "type": "number",
+      "demo_value": 50
+    },
+    "policy": {
+      "label": "制度配套项数",
+      "type": "number",
+      "demo_value": 2
+    }
+  },
+  "note": "演示数据均为虚构设定；数字以本单位试点实测为准。"
+}

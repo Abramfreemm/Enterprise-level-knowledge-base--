@@ -1,0 +1,23 @@
+{
+  "id": "AA-01",
+  "title": "风机故障工单与损失电量归因",
+  "role": "aa",
+  "role_name": "发电与新能源运行",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "损失电量",
+    "故障工单归集",
+    "备件联动",
+    "翻译成钱"
+  ],
+  "hook": "137 张故障工单都闭环了 · 没人说得清这个月到底少发了多少度电、亏在哪个部件上",
+  "slug": "wind-loss-attribution",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

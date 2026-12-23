@@ -1,0 +1,23 @@
+{
+  "id": "CC-01",
+  "title": "试听后跟进摘要 —— 出校门 48 小时，是成单还是流失的分水岭",
+  "role": "cc",
+  "role_name": "课程顾问",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨角色取数",
+    "线索分层",
+    "话术生成",
+    "跟进留痕"
+  ],
+  "hook": "台账里写满了「已联系」 · 没人知道联系完到底聊了什么",
+  "slug": "trial-followup-brief",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

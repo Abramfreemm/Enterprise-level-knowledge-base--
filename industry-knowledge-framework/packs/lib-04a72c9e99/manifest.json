@@ -1,0 +1,19 @@
+{
+  "id": "lib-04a72c9e99",
+  "name": "水务环保与双碳场景库",
+  "group": "能源与公用事业",
+  "version": "1.0.0",
+  "sceneCount": 14,
+  "roles": [
+    "双碳与 ESG 披露",
+    "水厂化验与水质管理",
+    "污水运营与达标排放",
+    "环保合规与督察应对",
+    "环保工程与管家服务"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/09_能源与公用事业/水务环保与双碳场景库",
+  "digest": "22920abe504cadd677291aa06b2b5c4ecde2d0900a4cf6b589c673db65646665",
+  "workbench": "工作台.html",
+  "sig": "xjPr_wpe7sWByD_lvGd6P4Rr3HEKOZP4WVJ0SyxYRfN2yY9Ri82tneIITPkrwahBQpmjDRTFWJgXjMG0LQX3Ag"
+}

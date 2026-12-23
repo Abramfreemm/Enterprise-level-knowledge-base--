@@ -1,0 +1,24 @@
+{
+  "id": "YP-01",
+  "title": "园区企业咨询智能回复 —— 政策问答带出处",
+  "role": "yp",
+  "role_name": "园区招商与企业服务员 · 经济侧",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "政策咨询",
+    "企业档案",
+    "市区两级政策",
+    "申报指引",
+    "园区专属"
+  ],
+  "hook": "日均 200 件咨询 · 90% 是政策兑现与申报窗口期问题",
+  "slug": "park-policy-qa",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

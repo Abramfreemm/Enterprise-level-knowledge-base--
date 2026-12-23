@@ -1,0 +1,23 @@
+{
+  "id": "YH-02",
+  "title": "燃气具与连接管判废核对 —— 安检档案×判废年限的超期清单与换新线索",
+  "role": "yh",
+  "role_name": "营业安检与用户服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "判废核对",
+    "强规红线",
+    "换新线索",
+    "交叉营销"
+  ],
+  "hook": "胶管漏气占户内事故三分之一以上 · 哪户的灶是哪年买的，数据就躺在安检档案里没人盘过",
+  "slug": "appliance-scrap-check",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

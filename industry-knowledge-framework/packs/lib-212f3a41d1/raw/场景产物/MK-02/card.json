@@ -1,0 +1,23 @@
+{
+  "id": "MK-02",
+  "title": "资费政策问答与口径核对 —— 政策月月变，答案不能靠群里问",
+  "role": "mk",
+  "role_name": "市场渠道与资费",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "知识检索",
+    "口径核对",
+    "高频入口",
+    "排除性结论"
+  ],
+  "hook": "每个套餐都能改 · 每个营业员的说法都不一样",
+  "slug": "tariff-policy-qa",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

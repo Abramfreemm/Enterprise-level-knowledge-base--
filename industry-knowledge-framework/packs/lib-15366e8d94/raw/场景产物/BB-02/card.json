@@ -1,0 +1,23 @@
+{
+  "id": "BB-02",
+  "title": "评论里捞卖点 —— 几十万条里捞行得通的卖点",
+  "role": "bb",
+  "role_name": "品牌市场与内容",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "评论分析",
+    "竞品对照",
+    "需求迁移",
+    "洞察报告"
+  ],
+  "hook": "人工调研样本撑死两千条 · 后台里躺着几十万条，没人有空看",
+  "slug": "review-insight",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

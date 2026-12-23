@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>企业 Ontology 知识库 · 图谱浏览器</title>
+<style>
+  :root {
+    --bg: #0b1220; --panel: #111c2e; --line: #1e2f47;
+    --text: #e2e8f0; --muted: #94a3b8; --accent: #60a5fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  header {
+    display: flex; align-items: center; gap: 14px; padding: 10px 16px;
+    background: var(--panel); border-bottom: 1px solid var(--line); flex: none;
+  }
+  .brand { font-size: 15px; font-weight: 600; white-space: nowrap; }
+  .brand span { color: var(--muted); font-weight: 400; font-size: 12px; margin-left: 8px; }
+  #search {
+    flex: 1; max-width: 420px; background: #0b1424; color: var(--text);
+    border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; font-size: 13px; outline: none;
+  }
+  #search:focus { border-color: var(--accent); }
+  .btn {
+    background: #1a2a44; color: var(--text); border: 1px solid var(--line);
+    border-radius: 6px; padding: 6px 10px; font-size: 12px; cursor: pointer;
+  }
+  .btn:hover { border-color: var(--accent); }
+  #stats { margin-left: auto; color: var(--muted); font-size: 12px; white-space: nowrap; }
+  main { flex: 1; display: flex; min-height: 0; }
+  aside#legend {
+    width: 168px; flex: none; overflow-y: auto; padding: 10px 8px;
+    border-right: 1px solid var(--line); background: #0d1728;
+  }
+  .legend-title { font-size: 12px; color: var(--muted); margin: 2px 4px 8px; }
+  .legend-item {
+    display: flex; align-items: center; gap: 7px; padding: 4px 6px; border-radius: 5px;
+    font-size: 12px; cursor: pointer; user-select: none;
+  }
+  .legend-item:hover { background: #16253d; }
+  .legend-item.off { opacity: 0.35; text-decoration: line-through; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .legend-item .cnt { margin-left: auto; color: var(--muted); font-size: 11px; }
+  #stage { flex: 1; position: relative; min-width: 0; }
+  #graph { display: block; width: 100%; height: 100%; cursor: grab; }
+  #graph.dragging { cursor: grabbing; }
+  #hint {
+    position: absolute; left: 12px; bottom: 10px; font-size: 11px; color: var(--muted);
+    background: rgba(11, 18, 32, 0.75); padding: 4px 8px; border-radius: 5px; pointer-events: none;
+  }
+  aside#detail {
+    width: 320px; flex: none; overflow-y: auto; padding: 14px;
+    border-left: 1px solid var(--line); background: #0d1728;
+  }
+  .empty { color: var(--muted); font-size: 13px; line-height: 1.7; margin-top: 20px; }
+  .d-title { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+  .chip {
+    display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 10px;
+    color: #0b1220; font-weight: 600; margin-bottom: 12px;
+  }
+  .section-title { font-size: 12px; color: var(--muted); margin: 14px 0 6px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .prop { display: flex; gap: 8px; font-size: 12px; padding: 3px 0; line-height: 1.5; }
+  .prop .k { color: var(--muted); width: 92px; flex: none; word-break: break-all; }
+  .prop .v { word-break: break-word; white-space: pre-wrap; }
+  .rel { font-size: 12px; padding: 4px 6px; border-radius: 5px; cursor: pointer; line-height: 1.5; }
+  .rel:hover { background: #16253d; }
+  .rel .arrow { color: var(--muted); }
+  .rel .rtype { color: var(--accent); }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">企业 Ontology 知识库<span>图谱浏览器 · 合成示例数据</span></div>
+  <input id="search" placeholder="搜索对象：订单 / 物料 / 停供 / 王芳 …" autocomplete="off">
+  <button class="btn" id="fit">适应屏幕</button>
+  <button class="btn" id="reset">重置筛选</button>
+  <div id="stats"></div>
+</header>
+<main>
+  <aside id="legend"><div class="legend-title">对象类型（点击筛选）</div><div id="legend-list"></div></aside>
+  <section id="stage">
+    <canvas id="graph"></canvas>
+    <div id="hint">拖拽节点 · 滚轮缩放 · 空白处拖动平移 · 点击节点查看属性与关系</div>
+  </section>
+  <aside id="detail"><div class="empty">点击一个节点，查看它的属性、关系和它在知识网络中的位置。</div></aside>
+</main>
+<script>
+const DATA = {"meta": {"name": "企业运营知识本体（入门版）", "version": "0.1.0", "description": "以订单履约与供应链应急为主线，覆盖知识检索、影响分析、方案推荐、受控行动与审计的企业可执行本体示例。", "dataVersion": "2026-01-10T08:00:00+08:00", "owner": "知识工程小组（示例）", "note": "全部数据为合成数据，仅用于演示方法，不代表任何真实企业。"}, "typeOrder": ["Department", "Employee", "Customer", "Product", "Supplier", "Material", "ProductionOrder", "Order", "Issue", "Document", "Policy", "Process", "Term"], "typeLabels": {"Department": "部门", "Employee": "员工", "Customer": "客户", "Product": "产品", "Supplier": "供应商", "Material": "物料", "ProductionOrder": "生产订单", "Order": "客户订单", "Issue": "风险事项", "Document": "知识文档", "Policy": "制度", "Process": "业务流程", "Term": "术语"}, "typeColors": {"Department": "#64748b", "Employee": "#0ea5e9", "Customer": "#22c55e", "Product": "#f59e0b", "Supplier": "#ef4444", "Material": "#a855f7", "ProductionOrder": "#14b8a6", "Order": "#3b82f6", "Issue": "#dc2626", "Document": "#eab308", "Policy": "#f97316", "Process": "#06b6d4", "Term": "#84cc16"}, "nodes": [{"id": "Department:D01", "type": "Department", "typeLabel": "部门", "label": "销售部", "props": {"id": "D01", "name": "销售部", "costCenter": "CC-SALES", "description": "客户与订单管理"}}, {"id": "Department:D02", "type": "Department", "typeLabel": "部门", "label": "供应链部", "props": {"id": "D02", "name": "供应链部", "costCenter": "CC-SCM", "description": "采购、库存与供应风险管理"}}, {"id": "Department:D03", "type": "Department", "typeLabel": "部门", "label": "生产部", "props": {"id": "D03", "name": "生产部", "costCenter": "CC-PROD", "description": "生产计划、制造与质量"}}, {"id": "Department:D04", "type": "Department", "typeLabel": "部门", "label": "财务部", "props": {"id": "D04", "name": "财务部", "costCenter": "CC-FIN", "description": "财务核算与成本分析"}}, {"id": "Department:D05", "type": "Department", "typeLabel": "部门", "label": "人力资源部", "props": {"id": "D05", "name": "人力资源部", "costCenter": "CC-HR", "description": "组织与人才管理"}}, {"id": "Department:D06", "type": "Department", "typeLabel": "部门", "label": "信息技术部", "props": {"id": "D06", "name": "信息技术部", "costCenter": "CC-IT", "description": "信息化与知识工程"}}, {"id": "Employee:E001", "type": "Employee", "typeLabel": "员工", "label": "张敏", "props": {"id": "E001", "name": "张敏", "title": "销售总监", "deptId": "D01", "managerId": null, "email": "zhangmin@example.com"}}, {"id": "Employee:E002", "type": "Employee", "typeLabel": "员工", "label": "李强", "props": {"id": "E002", "name": "李强", "title": "销售经理", "deptId": "D01", "managerId": "E001", "email": "liqiang@example.com"}}, {"id": "Employee:E003", "type": "Employee", "typeLabel": "员工", "label": "王芳", "props": {"id": "E003", "name": "王芳", "title": "供应链分析师", "deptId": "D02", "managerId": "E007", "email": "wangfang@example.com"}}, {"id": "Employee:E004", "type": "Employee", "typeLabel": "员工", "label": "赵磊", "props": {"id": "E004", "name": "赵磊", "title": "生产经理", "deptId": "D03", "managerId": "E008", "email": "zhaolei@example.com"}}, {"id": "Employee:E005", "type": "Employee", "typeLabel": "员工", "label": "陈静", "props": {"id": "E005", "name": "陈静", "title": "财务分析师", "deptId": "D04", "managerId": "E009", "email": "chenjing@example.com"}}, {"id": "Employee:E006", "type": "Employee", "typeLabel": "员工", "label": "刘洋", "props": {"id": "E006", "name": "刘洋", "title": "知识工程师", "deptId": "D06", "managerId": "E010", "email": "liuyang@example.com"}}, {"id": "Employee:E007", "type": "Employee", "typeLabel": "员工", "label": "孙涛", "props": {"id": "E007", "name": "孙涛", "title": "供应链总监", "deptId": "D02", "managerId": null, "email": "suntao@example.com"}}, {"id": "Employee:E008", "type": "Employee", "typeLabel": "员工", "label": "周伟", "props": {"id": "E008", "name": "周伟", "title": "生产总监", "deptId": "D03", "managerId": null, "email": "zhouwei@example.com"}}, {"id": "Employee:E009", "type": "Employee", "typeLabel": "员工", "label": "吴娜", "props": {"id": "E009", "name": "吴娜", "title": "财务总监", "deptId": "D04", "managerId": null, "email": "wuna@example.com"}}, {"id": "Employee:E010", "type": "Employee", "typeLabel": "员工", "label": "郑凯", "props": {"id": "E010", "name": "郑凯", "title": "IT 总监", "deptId": "D06", "managerId": null, "email": "zhengkai@example.com"}}, {"id": "Employee:E011", "type": "Employee", "typeLabel": "员工", "label": "何丽", "props": {"id": "E011", "name": "何丽", "title": "人力资源经理", "deptId": "D05", "managerId": null, "email": "heli@example.com"}}, {"id": "Employee:E012", "type": "Employee", "typeLabel": "员工", "label": "马超", "props": {"id": "E012", "name": "马超", "title": "质量负责人", "deptId": "D03", "managerId": "E008", "email": "machao@example.com"}}, {"id": "Customer:C01", "type": "Customer", "typeLabel": "客户", "label": "华东制造有限公司", "props": {"id": "C01", "name": "华东制造有限公司", "industry": "装备制造", "tier": "A", "contactName": "陈总", "contactPhone": "138-0000-1234", "ownerId": "E002"}}, {"id": "Customer:C02", "type": "Customer", "typeLabel": "客户", "label": "北辰能源集团", "props": {"id": "C02", "name": "北辰能源集团", "industry": "能源", "tier": "A", "contactName": "刘总", "contactPhone": "139-0000-5678", "ownerId": "E002"}}, {"id": "Customer:C03", "type": "Customer", "typeLabel": "客户", "label": "云启科技有限公司", "props": {"id": "C03", "name": "云启科技有限公司", "industry": "信息技术", "tier": "B", "contactName": "周总", "contactPhone": "137-0000-9012", "ownerId": "E002"}}, {"id": "Customer:C04", "type": "Customer", "typeLabel": "客户", "label": "恒泰建设集团", "props": {"id": "C04", "name": "恒泰建设集团", "industry": "建筑工程", "tier": "B", "contactName": "吴总", "contactPhone": "136-0000-3456", "ownerId": "E002"}}, {"id": "Product:P01", "type": "Product", "typeLabel": "产品", "label": "高压阀门 X100", "props": {"id": "P01", "name": "高压阀门 X100", "category": "阀门", "listPrice": 12000, "lifecycle": "在售", "description": "工业管道用高压阀门", "bom": [{"materialId": "M01", "qty": 1}, {"materialId": "M03", "qty": 1}]}}, {"id": "Product:P02", "type": "Product", "typeLabel": "产品", "label": "智能传感器 S200", "props": {"id": "P02", "name": "智能传感器 S200", "category": "传感器", "listPrice": 3500, "lifecycle": "在售", "description": "工业物联网智能传感器", "bom": [{"materialId": "M02", "qty": 1}]}}, {"id": "Product:P03", "type": "Product", "typeLabel": "产品", "label": "工业控制器 C300", "props": {"id": "P03", "name": "工业控制器 C300", "category": "控制器", "listPrice": 28000, "lifecycle": "在售", "description": "产线控制用工业控制器", "bom": [{"materialId": "M02", "qty": 2}, {"materialId": "M01", "qty": 1}]}}, {"id": "Product:P04", "type": "Product", "typeLabel": "产品", "label": "旧款执行器 A100", "props": {"id": "P04", "name": "旧款执行器 A100", "category": "执行器", "listPrice": 9000, "lifecycle": "停售", "description": "已停售的旧款执行器", "bom": [{"materialId": "M01", "qty": 1}]}}, {"id": "Supplier:S01", "type": "Supplier", "typeLabel": "供应商", "label": "华钢材料有限公司", "props": {"id": "S01", "name": "华钢材料有限公司", "status": "active", "riskLevel": "high", "contactName": "何经理"}}, {"id": "Supplier:S02", "type": "Supplier", "typeLabel": "供应商", "label": "芯科电子有限公司", "props": {"id": "S02", "name": "芯科电子有限公司", "status": "active", "riskLevel": "low", "contactName": "徐经理"}}, {"id": "Supplier:S03", "type": "Supplier", "typeLabel": "供应商", "label": "恒信密封件厂", "props": {"id": "S03", "name": "恒信密封件厂", "status": "active", "riskLevel": "medium", "contactName": "钱经理"}}, {"id": "Material:M01", "type": "Material", "typeLabel": "物料", "label": "特种合金钢", "props": {"id": "M01", "name": "特种合金钢", "unit": "吨", "stockQty": 120, "safetyStock": 200, "leadTimeDays": 30, "ownerId": "E003"}}, {"id": "Material:M02", "type": "Material", "typeLabel": "物料", "label": "芯片模组", "props": {"id": "M02", "name": "芯片模组", "unit": "片", "stockQty": 800, "safetyStock": 500, "leadTimeDays": 45, "ownerId": "E003"}}, {"id": "Material:M03", "type": "Material", "typeLabel": "物料", "label": "密封件", "props": {"id": "M03", "name": "密封件", "unit": "套", "stockQty": 50, "safetyStock": 150, "leadTimeDays": 15, "ownerId": "E003"}}, {"id": "ProductionOrder:PO01", "type": "ProductionOrder", "typeLabel": "生产订单", "label": "高压阀门第一批", "props": {"id": "PO01", "name": "高压阀门第一批", "productId": "P01", "qty": 100, "status": "in_progress", "dueDate": "2026-01-15", "ownerId": "E004", "materialRequirements": [{"materialId": "M01", "qty": 100, "allocated": 100}, {"materialId": "M03", "qty": 100, "allocated": 100}]}}, {"id": "ProductionOrder:PO02", "type": "ProductionOrder", "typeLabel": "生产订单", "label": "智能传感器第一批", "props": {"id": "PO02", "name": "智能传感器第一批", "productId": "P02", "qty": 500, "status": "in_progress", "dueDate": "2026-01-20", "ownerId": "E004", "materialRequirements": [{"materialId": "M02", "qty": 500, "allocated": 500}]}}, {"id": "ProductionOrder:PO03", "type": "ProductionOrder", "typeLabel": "生产订单", "label": "高压阀门第二批", "props": {"id": "PO03", "name": "高压阀门第二批", "productId": "P01", "qty": 60, "status": "planned", "dueDate": "2026-02-01", "ownerId": "E004", "materialRequirements": [{"materialId": "M01", "qty": 60, "allocated": 30}, {"materialId": "M03", "qty": 60, "allocated": 20}]}}, {"id": "ProductionOrder:PO04", "type": "ProductionOrder", "typeLabel": "生产订单", "label": "工业控制器第一批", "props": {"id": "PO04", "name": "工业控制器第一批", "productId": "P03", "qty": 10, "status": "planned", "dueDate": "2026-02-10", "ownerId": "E004", "materialRequirements": [{"materialId": "M02", "qty": 20, "allocated": 20}, {"materialId": "M01", "qty": 10, "allocated": 10}]}}, {"id": "ProductionOrder:PO05", "type": "ProductionOrder", "typeLabel": "生产订单", "label": "高压阀门加急批次", "props": {"id": "PO05", "name": "高压阀门加急批次", "productId": "P01", "qty": 20, "status": "planned", "dueDate": "2026-01-22", "ownerId": "E004", "materialRequirements": [{"materialId": "M01", "qty": 20, "allocated": 0}, {"materialId": "M03", "qty": 20, "allocated": 0}]}}, {"id": "Order:O1001", "type": "Order", "typeLabel": "客户订单", "label": "华东制造-高压阀门订单", "props": {"id": "O1001", "name": "华东制造-高压阀门订单", "customerId": "C01", "productId": "P01", "qty": 80, "amount": 960000, "status": "生产中", "promisedDate": "2026-01-18", "createdAt": "2025-12-20", "riskLevel": "中", "ownerId": "E002"}}, {"id": "Order:O1002", "type": "Order", "typeLabel": "客户订单", "label": "北辰能源-传感器订单", "props": {"id": "O1002", "name": "北辰能源-传感器订单", "customerId": "C02", "productId": "P02", "qty": 300, "amount": 1050000, "status": "生产中", "promisedDate": "2026-01-25", "createdAt": "2025-12-22", "riskLevel": "中", "ownerId": "E002"}}, {"id": "Order:O1003", "type": "Order", "typeLabel": "客户订单", "label": "云启科技-高压阀门订单", "props": {"id": "O1003", "name": "云启科技-高压阀门订单", "customerId": "C03", "productId": "P01", "qty": 40, "amount": 480000, "status": "待生产", "promisedDate": "2026-02-10", "createdAt": "2025-12-28", "riskLevel": "低", "ownerId": "E002"}}, {"id": "Order:O1004", "type": "Order", "typeLabel": "客户订单", "label": "恒泰建设-控制器订单", "props": {"id": "O1004", "name": "恒泰建设-控制器订单", "customerId": "C04", "productId": "P03", "qty": 10, "amount": 280000, "status": "待生产", "promisedDate": "2026-02-20", "createdAt": "2026-01-03", "riskLevel": "低", "ownerId": "E002"}}, {"id": "Order:O1005", "type": "Order", "typeLabel": "客户订单", "label": "华东制造-高压阀门加急订单", "props": {"id": "O1005", "name": "华东制造-高压阀门加急订单", "customerId": "C01", "productId": "P01", "qty": 20, "amount": 240000, "status": "待生产", "promisedDate": "2026-01-22", "createdAt": "2026-01-08", "riskLevel": "高", "ownerId": "E002"}}, {"id": "Document:DOC01", "type": "Document", "typeLabel": "知识文档", "label": "客户订单延期处理操作手册", "props": {"id": "DOC01", "title": "客户订单延期处理操作手册", "docType": "流程手册", "ownerId": "E002", "deptId": "D01", "updatedAt": "2025-11-15", "summary": "订单存在延期风险时的识别、评估、审批与通知步骤。", "content": "当订单存在延期风险时，销售负责人应在 24 小时内确认影响范围，评估客户等级与承诺日期，制定补救方案。涉及物料短缺的，转供应链部按物料重分配流程处理；涉及替代料的，按替代料评审规范提交质量评估。方案需按权限审批后执行，并通知客户。", "tags": ["订单", "延期", "处理", "客户", "审批"]}}, {"id": "Document:DOC02", "type": "Document", "typeLabel": "知识文档", "label": "物料重分配管理办法（2025版）", "props": {"id": "DOC02", "title": "物料重分配管理办法（2025版）", "docType": "制度", "ownerId": "E007", "deptId": "D02", "updatedAt": "2025-06-01", "summary": "物料重分配的原则、审批权限与系统写回要求。", "content": "物料重分配遵循客户优先级优先、承诺日期优先、风险等级优先的原则。重分配不得突破安全库存，重大调整需生产经理审批，并在 ERP 中写回分配结果，保留审批与执行记录。", "tags": ["物料", "重分配", "审批", "库存"]}}, {"id": "Document:DOC03", "type": "Document", "typeLabel": "知识文档", "label": "替代料评审规范", "props": {"id": "DOC03", "title": "替代料评审规范", "docType": "规范", "ownerId": "E012", "deptId": "D03", "updatedAt": "2025-09-10", "summary": "替代料使用前的质量评估、验证与批准流程。", "content": "替代料使用前须由质量负责人组织评估，包括性能、可靠性、客户认证要求。评估通过后小批量验证，再由生产经理批准，并更新产品物料清单。", "tags": ["替代料", "质量", "评审", "物料"]}}, {"id": "Document:DOC04", "type": "Document", "typeLabel": "知识文档", "label": "高压阀门 X100 产品手册", "props": {"id": "DOC04", "title": "高压阀门 X100 产品手册", "docType": "产品文档", "ownerId": "E006", "deptId": "D06", "updatedAt": "2025-08-20", "summary": "高压阀门 X100 的规格、物料构成与交付周期。", "content": "高压阀门 X100 适用于工业管道，额定压力 10MPa，主要物料为特种合金钢与密封件。交付周期通常为 30 天。", "tags": ["高压阀门", "X100", "产品", "物料"]}}, {"id": "Document:DOC05", "type": "Document", "typeLabel": "知识文档", "label": "供应链术语表", "props": {"id": "DOC05", "title": "供应链术语表", "docType": "术语表", "ownerId": "E003", "deptId": "D02", "updatedAt": "2025-10-01", "summary": "安全库存、承诺日期、替代料、停供、物料重分配等术语的统一口径。", "content": "安全库存：为应对需求波动和供应不确定性设置的最低库存。承诺日期：企业向客户承诺的交付日期。替代料：在性能与认证满足要求前提下可替换原物料的材料。停供：供应商因故停止供应某物料的状态。物料重分配：在多个生产订单之间调整已分配物料数量的行为。", "tags": ["术语", "安全库存", "承诺日期", "替代料", "停供"]}}, {"id": "Document:DOC06", "type": "Document", "typeLabel": "知识文档", "label": "供应商停供应急预案（2025版）", "props": {"id": "DOC06", "title": "供应商停供应急预案（2025版）", "docType": "预案", "ownerId": "E007", "deptId": "D02", "updatedAt": "2025-07-01", "summary": "供应商停供后的响应时限、影响分析与跨部门处置流程。", "content": "供应商停供时，供应链分析师应在 2 小时内确认受影响物料与生产订单，沿供应—消耗—生产—履约关系评估客户订单影响，调用库存分配与替代料规则形成候选方案，经生产经理与质量负责人审批后执行。", "tags": ["供应商", "停供", "应急", "影响分析"]}}, {"id": "Document:DOC07", "type": "Document", "typeLabel": "知识文档", "label": "订单优先级判定说明", "props": {"id": "DOC07", "title": "订单优先级判定说明", "docType": "规范", "ownerId": "E001", "deptId": "D01", "updatedAt": "2025-12-05", "summary": "客户等级、承诺日期与风险等级如何共同决定订单优先级。", "content": "订单优先级由客户等级（A/B/C）、承诺日期紧迫度、风险等级综合计算。A 级客户优先，距离承诺日期越近优先级越高，高风险订单适当上调。", "tags": ["订单", "优先级", "客户等级", "承诺日期"]}}, {"id": "Policy:POL01", "type": "Policy", "typeLabel": "制度", "label": "物料重分配管理办法", "props": {"id": "POL01", "title": "物料重分配管理办法", "ownerId": "E007", "deptId": "D02", "effectiveDate": "2025-06-01", "summary": "明确物料重分配的原则、审批权限与写回要求。", "content": "第三条 重分配原则：客户等级优先、承诺日期优先、风险等级优先。第五条 审批：重分配方案由供应链分析师提交，生产经理审批。第七条 执行：审批通过后由系统写回 ERP 分配结果，保留决策血缘。", "tags": ["物料", "重分配", "审批"]}}, {"id": "Policy:POL02", "type": "Policy", "typeLabel": "制度", "label": "替代料评审规范", "props": {"id": "POL02", "title": "替代料评审规范", "ownerId": "E012", "deptId": "D03", "effectiveDate": "2025-09-10", "summary": "替代料使用前必须经过质量评估与验证。", "content": "替代料须经质量负责人评估性能、可靠性与客户认证要求，小批量验证通过后由生产经理批准。", "tags": ["替代料", "质量", "评审"]}}, {"id": "Policy:POL03", "type": "Policy", "typeLabel": "制度", "label": "客户订单优先级规则", "props": {"id": "POL03", "title": "客户订单优先级规则", "ownerId": "E001", "deptId": "D01", "effectiveDate": "2025-12-01", "summary": "订单优先级判定口径。", "content": "A 级客户优先级最高；同等客户等级下，承诺日期越近优先级越高；高风险订单上调优先级。", "tags": ["订单", "优先级", "客户"]}}, {"id": "Policy:POL04", "type": "Policy", "typeLabel": "制度", "label": "供应商停供应急预案", "props": {"id": "POL04", "title": "供应商停供应急预案", "ownerId": "E007", "deptId": "D02", "effectiveDate": "2025-07-01", "summary": "供应商停供的响应时限与处置要求。", "content": "供应商状态变为停供后，供应链部应在 2 小时内启动影响分析，24 小时内形成处置方案并提交审批。", "tags": ["供应商", "停供", "应急"]}}, {"id": "Process:PR01", "type": "Process", "typeLabel": "业务流程", "label": "客户订单延期处理流程", "props": {"id": "PR01", "name": "客户订单延期处理流程", "ownerId": "E002", "deptId": "D01", "summary": "从识别延期风险到通知客户与复盘的标准流程。", "steps": ["识别延期风险", "评估影响订单与客户", "制定补救方案", "按权限审批", "执行并通知客户", "复盘记录"], "tags": ["订单", "延期", "处理", "客户"]}}, {"id": "Process:PR02", "type": "Process", "typeLabel": "业务流程", "label": "物料重分配流程", "props": {"id": "PR02", "name": "物料重分配流程", "ownerId": "E003", "deptId": "D02", "summary": "在多个生产订单之间调整物料分配的标准流程。", "steps": ["确认缺口", "评估候选订单", "生成重分配方案", "生产经理审批", "执行系统写回", "跟踪结果"], "tags": ["物料", "重分配", "审批"]}}, {"id": "Process:PR03", "type": "Process", "typeLabel": "业务流程", "label": "替代料审批流程", "props": {"id": "PR03", "name": "替代料审批流程", "ownerId": "E012", "deptId": "D03", "summary": "替代料从申请到批准的标准流程。", "steps": ["提出替代料申请", "质量评估", "小批量验证", "审批", "更新物料清单"], "tags": ["替代料", "质量", "审批"]}}, {"id": "Process:PR04", "type": "Process", "typeLabel": "业务流程", "label": "供应商停供应急流程", "props": {"id": "PR04", "name": "供应商停供应急流程", "ownerId": "E007", "deptId": "D02", "summary": "供应商停供后的应急响应流程。", "steps": ["确认停供", "影响分析", "启动应急预案", "跨部门决策", "执行与跟踪"], "tags": ["供应商", "停供", "应急"]}}, {"id": "Term:T01", "type": "Term", "typeLabel": "术语", "label": "安全库存", "props": {"id": "T01", "name": "安全库存", "definition": "为应对需求波动和供应不确定性设置的最低库存量。", "synonyms": ["Safety Stock"], "ownerId": "E003"}}, {"id": "Term:T02", "type": "Term", "typeLabel": "术语", "label": "承诺日期", "props": {"id": "T02", "name": "承诺日期", "definition": "企业向客户承诺的交付日期。", "synonyms": ["Promised Date"], "ownerId": "E002"}}, {"id": "Term:T03", "type": "Term", "typeLabel": "术语", "label": "替代料", "props": {"id": "T03", "name": "替代料", "definition": "在性能与认证满足要求前提下，可替换原物料的材料。", "synonyms": ["Alternate Material"], "ownerId": "E012"}}, {"id": "Term:T04", "type": "Term", "typeLabel": "术语", "label": "停供", "props": {"id": "T04", "name": "停供", "definition": "供应商因故停止供应某物料的状态。", "synonyms": ["Supply Stop"], "ownerId": "E003"}}, {"id": "Term:T05", "type": "Term", "typeLabel": "术语", "label": "物料重分配", "props": {"id": "T05", "name": "物料重分配", "definition": "在多个生产订单之间调整已分配物料数量的行为。", "synonyms": ["Material Reallocation"], "ownerId": "E003"}}], "links": [{"type": "worksIn", "label": "就职于", "from": "Employee:E001", "to": "Department:D01"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E002", "to": "Department:D01"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E003", "to": "Department:D02"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E004", "to": "Department:D03"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E005", "to": "Department:D04"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E006", "to": "Department:D06"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E007", "to": "Department:D02"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E008", "to": "Department:D03"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E009", "to": "Department:D04"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E010", "to": "Department:D06"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E011", "to": "Department:D05"}, {"type": "worksIn", "label": "就职于", "from": "Employee:E012", "to": "Department:D03"}, {"type": "reportsTo", "label": "汇报给", "from": "Employee:E002", "to": "Employee:E001"}, {"type": "reportsTo", "label": "汇报给", "from": "Employee:E003", "to": "Employee:E007"}, {"type": "reportsTo", "label": "汇报给", "from": "Employee:E004", "to": "Employee:E008"}, {"type": "reportsTo", "label": "汇报给", "from": "Employee:E005", "to": "Employee:E009"}, {"type": "reportsTo", "label": "汇报给", "from": "Employee:E006", "to": "Employee:E010"}, {"type": "reportsTo", "label": "汇报给", "from": "Employee:E012", "to": "Employee:E008"}, {"type": "customerOwner", "label": "客户负责人", "from": "Customer:C01", "to": "Employee:E002"}, {"type": "customerOwner", "label": "客户负责人", "from": "Customer:C02", "to": "Employee:E002"}, {"type": "customerOwner", "label": "客户负责人", "from": "Customer:C03", "to": "Employee:E002"}, {"type": "customerOwner", "label": "客户负责人", "from": "Customer:C04", "to": "Employee:E002"}, {"type": "placedBy", "label": "下单客户", "from": "Order:O1001", "to": "Customer:C01"}, {"type": "placedBy", "label": "下单客户", "from": "Order:O1002", "to": "Customer:C02"}, {"type": "placedBy", "label": "下单客户", "from": "Order:O1003", "to": "Customer:C03"}, {"type": "placedBy", "label": "下单客户", "from": "Order:O1004", "to": "Customer:C04"}, {"type": "placedBy", "label": "下单客户", "from": "Order:O1005", "to": "Customer:C01"}, {"type": "includes", "label": "包含产品", "from": "Order:O1001", "to": "Product:P01"}, {"type": "includes", "label": "包含产品", "from": "Order:O1002", "to": "Product:P02"}, {"type": "includes", "label": "包含产品", "from": "Order:O1003", "to": "Product:P01"}, {"type": "includes", "label": "包含产品", "from": "Order:O1004", "to": "Product:P03"}, {"type": "includes", "label": "包含产品", "from": "Order:O1005", "to": "Product:P01"}, {"type": "fulfilledBy", "label": "由生产订单履约", "from": "Order:O1001", "to": "ProductionOrder:PO01"}, {"type": "fulfilledBy", "label": "由生产订单履约", "from": "Order:O1002", "to": "ProductionOrder:PO02"}, {"type": "fulfilledBy", "label": "由生产订单履约", "from": "Order:O1003", "to": "ProductionOrder:PO03"}, {"type": "fulfilledBy", "label": "由生产订单履约", "from": "Order:O1004", "to": "ProductionOrder:PO04"}, {"type": "fulfilledBy", "label": "由生产订单履约", "from": "Order:O1005", "to": "ProductionOrder:PO05"}, {"type": "salesOwner", "label": "销售负责人", "from": "Order:O1001", "to": "Employee:E002"}, {"type": "salesOwner", "label": "销售负责人", "from": "Order:O1002", "to": "Employee:E002"}, {"type": "salesOwner", "label": "销售负责人", "from": "Order:O1003", "to": "Employee:E002"}, {"type": "salesOwner", "label": "销售负责人", "from": "Order:O1004", "to": "Employee:E002"}, {"type": "salesOwner", "label": "销售负责人", "from": "Order:O1005", "to": "Employee:E002"}, {"type": "orderProcess", "label": "适用流程", "from": "Order:O1001", "to": "Process:PR01"}, {"type": "orderProcess", "label": "适用流程", "from": "Order:O1002", "to": "Process:PR01"}, {"type": "orderProcess", "label": "适用流程", "from": "Order:O1003", "to": "Process:PR01"}, {"type": "orderProcess", "label": "适用流程", "from": "Order:O1004", "to": "Process:PR01"}, {"type": "orderProcess", "label": "适用流程", "from": "Order:O1005", "to": "Process:PR01"}, {"type": "produces", "label": "产出产品", "from": "ProductionOrder:PO01", "to": "Product:P01"}, {"type": "produces", "label": "产出产品", "from": "ProductionOrder:PO02", "to": "Product:P02"}, {"type": "produces", "label": "产出产品", "from": "ProductionOrder:PO03", "to": "Product:P01"}, {"type": "produces", "label": "产出产品", "from": "ProductionOrder:PO04", "to": "Product:P03"}, {"type": "produces", "label": "产出产品", "from": "ProductionOrder:PO05", "to": "Product:P01"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO01", "to": "Material:M01"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO01", "to": "Material:M03"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO02", "to": "Material:M02"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO03", "to": "Material:M01"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO03", "to": "Material:M03"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO04", "to": "Material:M02"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO04", "to": "Material:M01"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO05", "to": "Material:M01"}, {"type": "consumes", "label": "消耗物料", "from": "ProductionOrder:PO05", "to": "Material:M03"}, {"type": "requiresMaterial", "label": "BOM 需要物料", "from": "Product:P01", "to": "Material:M01"}, {"type": "requiresMaterial", "label": "BOM 需要物料", "from": "Product:P01", "to": "Material:M03"}, {"type": "requiresMaterial", "label": "BOM 需要物料", "from": "Product:P02", "to": "Material:M02"}, {"type": "requiresMaterial", "label": "BOM 需要物料", "from": "Product:P03", "to": "Material:M02"}, {"type": "requiresMaterial", "label": "BOM 需要物料", "from": "Product:P03", "to": "Material:M01"}, {"type": "requiresMaterial", "label": "BOM 需要物料", "from": "Product:P04", "to": "Material:M01"}, {"type": "supplies", "label": "供应物料", "from": "Supplier:S01", "to": "Material:M01"}, {"type": "supplies", "label": "供应物料", "from": "Supplier:S01", "to": "Material:M03"}, {"type": "supplies", "label": "供应物料", "from": "Supplier:S02", "to": "Material:M02"}, {"type": "supplies", "label": "供应物料", "from": "Supplier:S03", "to": "Material:M03"}, {"type": "materialOwner", "label": "物料负责人", "from": "Material:M01", "to": "Employee:E003"}, {"type": "materialOwner", "label": "物料负责人", "from": "Material:M02", "to": "Employee:E003"}, {"type": "materialOwner", "label": "物料负责人", "from": "Material:M03", "to": "Employee:E003"}, {"type": "docProcess", "label": "文档描述流程", "from": "Document:DOC01", "to": "Process:PR01"}, {"type": "docProcess", "label": "文档描述流程", "from": "Document:DOC02", "to": "Process:PR02"}, {"type": "docProcess", "label": "文档描述流程", "from": "Document:DOC03", "to": "Process:PR03"}, {"type": "docProcess", "label": "文档描述流程", "from": "Document:DOC06", "to": "Process:PR04"}, {"type": "docPolicy", "label": "文档描述制度", "from": "Document:DOC02", "to": "Policy:POL01"}, {"type": "docPolicy", "label": "文档描述制度", "from": "Document:DOC03", "to": "Policy:POL02"}, {"type": "docPolicy", "label": "文档描述制度", "from": "Document:DOC06", "to": "Policy:POL04"}, {"type": "docPolicy", "label": "文档描述制度", "from": "Document:DOC07", "to": "Policy:POL03"}, {"type": "docProduct", "label": "文档描述产品", "from": "Document:DOC04", "to": "Product:P01"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC05", "to": "Term:T01"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC05", "to": "Term:T02"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC05", "to": "Term:T03"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC05", "to": "Term:T04"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC05", "to": "Term:T05"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC01", "to": "Term:T02"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC02", "to": "Term:T05"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC02", "to": "Term:T01"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC03", "to": "Term:T03"}, {"type": "docTerm", "label": "文档定义术语", "from": "Document:DOC06", "to": "Term:T04"}, {"type": "processGovernedBy", "label": "流程受制度约束", "from": "Process:PR01", "to": "Policy:POL03"}, {"type": "processGovernedBy", "label": "流程受制度约束", "from": "Process:PR02", "to": "Policy:POL01"}, {"type": "processGovernedBy", "label": "流程受制度约束", "from": "Process:PR03", "to": "Policy:POL02"}, {"type": "processGovernedBy", "label": "流程受制度约束", "from": "Process:PR04", "to": "Policy:POL04"}, {"type": "processOwner", "label": "流程负责人", "from": "Process:PR01", "to": "Employee:E002"}, {"type": "processOwner", "label": "流程负责人", "from": "Process:PR02", "to": "Employee:E003"}, {"type": "processOwner", "label": "流程负责人", "from": "Process:PR03", "to": "Employee:E012"}, {"type": "processOwner", "label": "流程负责人", "from": "Process:PR04", "to": "Employee:E007"}, {"type": "policyOwner", "label": "制度负责人", "from": "Policy:POL01", "to": "Employee:E007"}, {"type": "policyOwner", "label": "制度负责人", "from": "Policy:POL02", "to": "Employee:E012"}, {"type": "policyOwner", "label": "制度负责人", "from": "Policy:POL03", "to": "Employee:E001"}, {"type": "policyOwner", "label": "制度负责人", "from": "Policy:POL04", "to": "Employee:E007"}, {"type": "docOwner", "label": "文档负责人", "from": "Document:DOC01", "to": "Employee:E002"}, {"type": "docOwner", "label": "文档负责人", "from": "Document:DOC02", "to": "Employee:E007"}, {"type": "docOwner", "label": "文档负责人", "from": "Document:DOC03", "to": "Employee:E012"}, {"type": "docOwner", "label": "文档负责人", "from": "Document:DOC04", "to": "Employee:E006"}, {"type": "docOwner", "label": "文档负责人", "from": "Document:DOC05", "to": "Employee:E003"}, {"type": "docOwner", "label": "文档负责人", "from": "Document:DOC06", "to": "Employee:E007"}, {"type": "docOwner", "label": "文档负责人", "from": "Document:DOC07", "to": "Employee:E001"}, {"type": "policyAppliesTo", "label": "制度适用于部门", "from": "Policy:POL01", "to": "Department:D02"}, {"type": "policyAppliesTo", "label": "制度适用于部门", "from": "Policy:POL01", "to": "Department:D03"}, {"type": "policyAppliesTo", "label": "制度适用于部门", "from": "Policy:POL02", "to": "Department:D03"}, {"type": "policyAppliesTo", "label": "制度适用于部门", "from": "Policy:POL03", "to": "Department:D01"}, {"type": "policyAppliesTo", "label": "制度适用于部门", "from": "Policy:POL04", "to": "Department:D02"}]};
+
+const canvas = document.getElementById('graph');
+const ctx = canvas.getContext('2d');
+const stage = document.getElementById('stage');
+const detailEl = document.getElementById('detail');
+const legendList = document.getElementById('legend-list');
+const statsEl = document.getElementById('stats');
+const searchEl = document.getElementById('search');
+
+const nodes = DATA.nodes.map((n, i) => ({ ...n, x: 0, y: 0, vx: 0, vy: 0, fx: null, fy: null, _i: i }));
+const nodeById = {};
+nodes.forEach(n => { nodeById[n.id] = n; });
+const links = DATA.links.filter(l => nodeById[l.from] && nodeById[l.to]);
+
+let W = 0, H = 0;
+const DPR = Math.max(1, window.devicePixelRatio || 1);
+const view = { x: 0, y: 0, k: 1 };
+const hiddenTypes = new Set();
+let selected = null;
+let dragging = null;      // {node, moved}
+let panning = null;       // {sx, sy, vx, vy}
+let alpha = 1;
+let anchors = {};
+let matchSet = new Set();
+let searchQuery = '';
+
+function visibleType(t) { return !hiddenTypes.has(t); }
+
+function resize() {
+  const r = stage.getBoundingClientRect();
+  W = Math.max(200, r.width);
+  H = Math.max(200, r.height);
+  canvas.width = Math.round(W * DPR);
+  canvas.height = Math.round(H * DPR);
+  canvas.style.width = W + 'px';
+  canvas.style.height = H + 'px';
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  computeAnchors();
+}
+
+function computeAnchors() {
+  const types = DATA.typeOrder;
+  anchors = {};
+  const rx = W * 0.36, ry = H * 0.34;
+  types.forEach((t, i) => {
+    const ang = -Math.PI / 2 + (i / types.length) * Math.PI * 2;
+    anchors[t] = { x: W / 2 + Math.cos(ang) * rx, y: H / 2 + Math.sin(ang) * ry };
+  });
+}
+
+function initPositions() {
+  const byType = {};
+  nodes.forEach(n => { (byType[n.type] = byType[n.type] || []).push(n); });
+  DATA.typeOrder.forEach(t => {
+    const a = anchors[t] || { x: W / 2, y: H / 2 };
+    (byType[t] || []).forEach((n, i) => {
+      const ang = i * 2.39996;
+      const rad = 18 + i * 9;
+      n.x = a.x + Math.cos(ang) * rad;
+      n.y = a.y + Math.sin(ang) * rad;
+      n.vx = 0; n.vy = 0; n.fx = null; n.fy = null;
+    });
+  });
+}
+
+function toWorld(sx, sy) { return [(sx - view.x) / view.k, (sy - view.y) / view.k]; }
+
+function simulate() {
+  if (alpha > 0.015) {
+    const ns = nodes.filter(n => visibleType(n.type));
+    for (let i = 0; i < ns.length; i++) {
+      const a = ns[i];
+      for (let j = i + 1; j < ns.length; j++) {
+        const b = ns[j];
+        let dx = b.x - a.x, dy = b.y - a.y;
+        let d2 = dx * dx + dy * dy;
+        if (d2 < 1) { d2 = 1; dx = (Math.random() - 0.5); dy = (Math.random() - 0.5); }
+        if (d2 > 90000) continue;
+        const d = Math.sqrt(d2);
+        const f = 2600 / d2;
+        const fx = dx / d * f, fy = dy / d * f;
+        if (a.fx == null) { a.vx -= fx; a.vy -= fy; }
+        if (b.fx == null) { b.vx += fx; b.vy += fy; }
+      }
+    }
+    for (const l of links) {
+      const a = nodeById[l.from], b = nodeById[l.to];
+      if (!visibleType(a.type) || !visibleType(b.type)) continue;
+      const dx = b.x - a.x, dy = b.y - a.y;
+      const d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+      const f = (d - 105) * 0.005;
+      const fx = dx / d * f, fy = dy / d * f;
+      if (a.fx == null) { a.vx += fx; a.vy += fy; }
+      if (b.fx == null) { b.vx -= fx; b.vy -= fy; }
+    }
+    for (const n of ns) {
+      const a = anchors[n.type];
+      if (n.fx != null) { n.x = n.fx; n.y = n.fy; n.vx = 0; n.vy = 0; continue; }
+      if (a) { n.vx += (a.x - n.x) * 0.0025; n.vy += (a.y - n.y) * 0.0025; }
+      n.vx *= 0.88; n.vy *= 0.88;
+      n.x += n.vx; n.y += n.vy;
+    }
+    alpha *= 0.992;
+  } else {
+    for (const n of nodes) {
+      if (n.fx != null) { n.x = n.fx; n.y = n.fy; }
+    }
+  }
+  draw();
+  requestAnimationFrame(simulate);
+}
+
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  ctx.save();
+  ctx.translate(view.x, view.y);
+  ctx.scale(view.k, view.k);
+
+  // links
+  ctx.lineWidth = 1 / view.k;
+  for (const l of links) {
+    const a = nodeById[l.from], b = nodeById[l.to];
+    if (!visibleType(a.type) || !visibleType(b.type)) continue;
+    const hot = selected && (l.from === selected.id || l.to === selected.id);
+    const dim = searchQuery && !(matchSet.has(a.id) && matchSet.has(b.id));
+    ctx.strokeStyle = hot ? 'rgba(96,165,250,0.9)' : 'rgba(148,163,184,0.16)';
+    if (dim) ctx.strokeStyle = 'rgba(148,163,184,0.05)';
+    ctx.beginPath();
+    ctx.moveTo(a.x, a.y);
+    ctx.lineTo(b.x, b.y);
+    ctx.stroke();
+  }
+
+  // nodes
+  const drawnLabels = [];
+  for (const n of nodes) {
+    if (!visibleType(n.type)) continue;
+    const isSel = selected && selected.id === n.id;
+    const isMatch = matchSet.has(n.id);
+    const dimmed = searchQuery && !isMatch;
+    const r = isSel ? 11 : (isMatch ? 9 : 7);
+    ctx.globalAlpha = dimmed ? 0.18 : 1;
+    ctx.beginPath();
+    ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+    ctx.fillStyle = DATA.typeColors[n.type] || '#94a3b8';
+    ctx.fill();
+    ctx.lineWidth = 2 / view.k;
+    ctx.strokeStyle = isSel ? '#ffffff' : 'rgba(15,23,42,0.95)';
+    ctx.stroke();
+
+    // label（带简单碰撞避让，选中/搜索命中优先）
+    if (!dimmed && (isSel || isMatch || view.k > 0.75)) {
+      const label = n.label.length > 12 ? n.label.slice(0, 12) + '…' : n.label;
+      ctx.font = (11 / view.k) + 'px "Microsoft YaHei", sans-serif';
+      const lw = ctx.measureText(label).width;
+      const lx = n.x - lw / 2;
+      const ly = n.y + r + 3 / view.k;
+      const rect = { x: lx, y: ly, w: lw, h: 13 / view.k };
+      let collide = false;
+      if (!isSel && !isMatch) {
+        for (const rr of drawnLabels) {
+          if (rect.x < rr.x + rr.w && rect.x + rect.w > rr.x && rect.y < rr.y + rr.h && rect.y + rect.h > rr.y) {
+            collide = true;
+            break;
+          }
+        }
+      }
+      if (!collide) {
+        drawnLabels.push(rect);
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+        ctx.lineWidth = 3 / view.k;
+        ctx.strokeStyle = 'rgba(11,18,32,0.9)';
+        ctx.strokeText(label, n.x, ly);
+        ctx.fillStyle = isSel ? '#ffffff' : '#cbd5e1';
+        ctx.fillText(label, n.x, ly);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+  ctx.restore();
+}
+
+function hitTest(mx, my) {
+  const [wx, wy] = toWorld(mx, my);
+  let best = null, bestD = 16 / view.k;
+  for (const n of nodes) {
+    if (!visibleType(n.type)) continue;
+    const dx = n.x - wx, dy = n.y - wy;
+    const d = Math.sqrt(dx * dx + dy * dy);
+    if (d < bestD) { bestD = d; best = n; }
+  }
+  return best;
+}
+
+function canvasPos(ev) {
+  const r = canvas.getBoundingClientRect();
+  return [ev.clientX - r.left, ev.clientY - r.top];
+}
+
+canvas.addEventListener('mousedown', ev => {
+  const [mx, my] = canvasPos(ev);
+  const n = hitTest(mx, my);
+  if (n) {
+    const [wx, wy] = toWorld(mx, my);
+    dragging = { node: n, moved: false, offX: wx - n.x, offY: wy - n.y };
+    n.fx = n.x; n.fy = n.y;
+    canvas.classList.add('dragging');
+  } else {
+    panning = { sx: mx, sy: my, vx: view.x, vy: view.y };
+    canvas.classList.add('dragging');
+  }
+});
+
+window.addEventListener('mousemove', ev => {
+  const [mx, my] = canvasPos(ev);
+  if (dragging) {
+    const [wx, wy] = toWorld(mx, my);
+    dragging.node.fx = wx - dragging.offX;
+    dragging.node.fy = wy - dragging.offY;
+    dragging.moved = true;
+    alpha = Math.max(alpha, 0.5);
+  } else if (panning) {
+    view.x = panning.vx + (mx - panning.sx);
+    view.y = panning.vy + (my - panning.sy);
+  }
+});
+
+window.addEventListener('mouseup', () => {
+  if (dragging) {
+    const { node, moved } = dragging;
+    node.fx = null; node.fy = null;
+    if (!moved) { selectNode(node); }
+    dragging = null;
+    canvas.classList.remove('dragging');
+  }
+  if (panning) { panning = null; canvas.classList.remove('dragging'); }
+});
+
+canvas.addEventListener('wheel', ev => {
+  ev.preventDefault();
+  const [mx, my] = canvasPos(ev);
+  const before = toWorld(mx, my);
+  const factor = ev.deltaY < 0 ? 1.12 : 0.9;
+  view.k = Math.max(0.25, Math.min(3, view.k * factor));
+  view.x = mx - before[0] * view.k;
+  view.y = my - before[1] * view.k;
+}, { passive: false });
+
+function selectNode(n) {
+  selected = n;
+  renderDetail(n);
+}
+
+function renderDetail(n) {
+  detailEl.innerHTML = '';
+  const title = document.createElement('div');
+  title.className = 'd-title';
+  title.textContent = n.label;
+  detailEl.appendChild(title);
+
+  const chip = document.createElement('span');
+  chip.className = 'chip';
+  chip.textContent = n.typeLabel;
+  chip.style.background = DATA.typeColors[n.type] || '#94a3b8';
+  detailEl.appendChild(chip);
+
+  const idLine = document.createElement('div');
+  idLine.className = 'prop';
+  const k0 = document.createElement('div'); k0.className = 'k'; k0.textContent = '对象引用';
+  const v0 = document.createElement('div'); v0.className = 'v'; v0.textContent = n.id;
+  idLine.appendChild(k0); idLine.appendChild(v0);
+  detailEl.appendChild(idLine);
+
+  const pt = document.createElement('div');
+  pt.className = 'section-title';
+  pt.textContent = '属性';
+  detailEl.appendChild(pt);
+
+  const skip = new Set(['id']);
+  Object.keys(n.props).forEach(key => {
+    if (skip.has(key)) return;
+    const row = document.createElement('div');
+    row.className = 'prop';
+    const k = document.createElement('div'); k.className = 'k'; k.textContent = key;
+    const v = document.createElement('div'); v.className = 'v';
+    const val = n.props[key];
+    v.textContent = (typeof val === 'object' && val !== null) ? JSON.stringify(val, null, 1) : String(val);
+    row.appendChild(k); row.appendChild(v);
+    detailEl.appendChild(row);
+  });
+
+  const rt = document.createElement('div');
+  rt.className = 'section-title';
+  rt.textContent = '关系（点击可跳转）';
+  detailEl.appendChild(rt);
+
+  const rels = links.filter(l => l.from === n.id || l.to === n.id);
+  if (!rels.length) {
+    const e = document.createElement('div');
+    e.className = 'empty';
+    e.textContent = '暂无关系';
+    detailEl.appendChild(e);
+  }
+  rels.forEach(l => {
+    const other = nodeById[l.from === n.id ? l.to : l.from];
+    if (!other) return;
+    const row = document.createElement('div');
+    row.className = 'rel';
+    const arrow = l.from === n.id ? '→' : '←';
+    row.innerHTML = '';
+    const s1 = document.createElement('span'); s1.className = 'arrow'; s1.textContent = arrow + ' ';
+    const s2 = document.createElement('span'); s2.className = 'rtype'; s2.textContent = l.label + ' ';
+    const s3 = document.createElement('span'); s3.textContent = other.label;
+    row.appendChild(s1); row.appendChild(s2); row.appendChild(s3);
+    row.addEventListener('click', () => {
+      selectNode(other);
+      view.k = Math.max(view.k, 1);
+      view.x = W / 2 - other.x * view.k;
+      view.y = H / 2 - other.y * view.k;
+    });
+    detailEl.appendChild(row);
+  });
+}
+
+// ---- legend ---------------------------------------------------------------
+function renderLegend() {
+  const counts = {};
+  nodes.forEach(n => { counts[n.type] = (counts[n.type] || 0) + 1; });
+  legendList.innerHTML = '';
+  DATA.typeOrder.forEach(t => {
+    if (!counts[t]) return;
+    const item = document.createElement('div');
+    item.className = 'legend-item' + (hiddenTypes.has(t) ? ' off' : '');
+    const dot = document.createElement('span');
+    dot.className = 'dot';
+    dot.style.background = DATA.typeColors[t] || '#94a3b8';
+    const name = document.createElement('span');
+    name.textContent = DATA.typeLabels[t] || t;
+    const cnt = document.createElement('span');
+    cnt.className = 'cnt';
+    cnt.textContent = counts[t];
+    item.appendChild(dot); item.appendChild(name); item.appendChild(cnt);
+    item.addEventListener('click', () => {
+      if (hiddenTypes.has(t)) hiddenTypes.delete(t); else hiddenTypes.add(t);
+      renderLegend();
+      alpha = Math.max(alpha, 0.4);
+    });
+    legendList.appendChild(item);
+  });
+}
+
+// ---- search ---------------------------------------------------------------
+searchEl.addEventListener('input', () => {
+  searchQuery = searchEl.value.trim().toLowerCase();
+  matchSet = new Set();
+  if (searchQuery) {
+    for (const n of nodes) {
+      const text = (n.label + ' ' + n.typeLabel + ' ' + n.id + ' ' + JSON.stringify(n.props)).toLowerCase();
+      if (text.includes(searchQuery)) matchSet.add(n.id);
+    }
+  }
+});
+
+// ---- buttons --------------------------------------------------------------
+document.getElementById('fit').addEventListener('click', () => {
+  const ns = nodes.filter(n => visibleType(n.type));
+  if (!ns.length) return;
+  let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+  ns.forEach(n => {
+    minX = Math.min(minX, n.x); minY = Math.min(minY, n.y);
+    maxX = Math.max(maxX, n.x); maxY = Math.max(maxY, n.y);
+  });
+  const pad = 60;
+  const k = Math.min(2, Math.max(0.25, Math.min((W - pad * 2) / (maxX - minX + 1), (H - pad * 2) / (maxY - minY + 1))));
+  view.k = k;
+  view.x = W / 2 - (minX + maxX) / 2 * k;
+  view.y = H / 2 - (minY + maxY) / 2 * k;
+});
+
+document.getElementById('reset').addEventListener('click', () => {
+  hiddenTypes.clear();
+  searchEl.value = '';
+  searchQuery = '';
+  matchSet = new Set();
+  selected = null;
+  detailEl.innerHTML = '<div class="empty">点击一个节点，查看它的属性、关系和它在知识网络中的位置。</div>';
+  renderLegend();
+  view.k = 1; view.x = 0; view.y = 0;
+  alpha = 0.8;
+});
+
+// ---- boot -----------------------------------------------------------------
+statsEl.textContent = nodes.length + ' 个对象 · ' + links.length + ' 条关系 · ' + DATA.typeOrder.length + ' 种类型';
+
+resize();
+initPositions();
+renderLegend();
+window.addEventListener('resize', () => {
+  resize();
+  alpha = Math.max(alpha, 0.4);
+});
+simulate();
+</script>
+</body>
+</html>

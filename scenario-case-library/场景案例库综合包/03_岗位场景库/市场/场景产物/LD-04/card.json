@@ -1,0 +1,21 @@
+{
+  "id": "LD-04",
+  "title": "SEM 否词建议清单",
+  "role": "ld",
+  "role_name": "线索与交接",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "搜索词报告",
+    "吸血词拦截",
+    "误杀预警",
+    "只建议不代操作"
+  ],
+  "hook": "账户搭建那天加过一次否词 · 两年了，搜索词报告再没人打开过",
+  "slug": "negword-list",
+  "has_case": true
+}

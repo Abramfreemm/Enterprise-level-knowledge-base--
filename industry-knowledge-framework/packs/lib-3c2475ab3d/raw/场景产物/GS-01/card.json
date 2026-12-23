@@ -1,0 +1,23 @@
+{
+  "id": "GS-01",
+  "title": "购销差月度归因 —— 把输差拆到气源、表具、片区和每一方放散气",
+  "role": "gs",
+  "role_name": "气源购销与保供调度",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "跨源取数",
+    "分项归因",
+    "经营指标",
+    "月度台账"
+  ],
+  "hook": "报表上输差就是一个总数 3.2% · 拆开是 2,847 方施工放散加一块超差皮膜表加一户绕表私接",
+  "slug": "gas-loss-attribution",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

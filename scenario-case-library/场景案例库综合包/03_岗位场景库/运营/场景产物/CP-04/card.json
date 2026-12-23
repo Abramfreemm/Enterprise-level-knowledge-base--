@@ -1,0 +1,21 @@
+{
+  "id": "CP-04",
+  "title": "违禁词与 AI 标注合规自查",
+  "role": "cp",
+  "role_name": "活动与优惠风控",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "极限词",
+    "功效宣称",
+    "AI 标注义务",
+    "三级处罚"
+  ],
+  "hook": "详情页写着「最强去油污」· 2026 年的新规里这三个字值一次限流",
+  "slug": "compliance-check",
+  "has_case": true
+}

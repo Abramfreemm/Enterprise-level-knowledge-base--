@@ -1,0 +1,26 @@
+{
+  "syncedAt": "2026-12-22T18:28:03+08:00",
+  "source": "Ontology Action: EscalateOrderRisk",
+  "requestId": "REQ-0002",
+  "allocations": {
+    "PO01": {
+      "M01": 100,
+      "M03": 100
+    },
+    "PO02": {
+      "M02": 500
+    },
+    "PO03": {
+      "M01": 10,
+      "M03": 20
+    },
+    "PO04": {
+      "M02": 20,
+      "M01": 10
+    },
+    "PO05": {
+      "M01": 20,
+      "M03": 0
+    }
+  }
+}

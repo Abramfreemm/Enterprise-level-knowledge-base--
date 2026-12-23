@@ -1,0 +1,23 @@
+{
+  "id": "FA-03",
+  "title": "电费账单核对与需量异常检测 —— 占成本六成的电费，多数中心从没逐月核过账",
+  "role": "fa",
+  "role_name": "机房值守运维（动环与基础设施）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "账单核对",
+    "峰谷分析",
+    "需量预警",
+    "节费测算"
+  ],
+  "hook": "电费占运营成本近六成 · 财务只核总额，运维只抄总表，分项差异没人对",
+  "slug": "power-bill-audit",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

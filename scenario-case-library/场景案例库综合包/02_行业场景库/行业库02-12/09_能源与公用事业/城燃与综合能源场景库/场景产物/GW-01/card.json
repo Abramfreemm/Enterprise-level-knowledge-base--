@@ -1,0 +1,23 @@
+{
+  "id": "GW-01",
+  "title": "第三方施工工地比对 —— 会签缺项、监护排班与动土令到期预警",
+  "role": "gw",
+  "role_name": "管网运行与工程管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨源比对",
+    "会签核验",
+    "排班联动",
+    "事故防范"
+  ],
+  "hook": "监管框架六个百分之百早就齐了 · 挖断管道的每一起都是「没通知燃气公司就开挖」",
+  "slug": "third-party-construction-watch",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

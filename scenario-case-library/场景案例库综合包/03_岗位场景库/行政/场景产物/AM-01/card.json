@@ -1,0 +1,21 @@
+{
+  "id": "AM-01",
+  "title": "资产台账清洗与幽灵资产识别",
+  "role": "am",
+  "role_name": "资产与空间管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "幽灵资产",
+    "重复建档",
+    "该费用化",
+    "责任人已离职"
+  ],
+  "hook": "台账越来越长 · 虚挂资产越来越多 · 盘点时全是找不到的东西",
+  "slug": "asset-ledger-cleanup",
+  "has_case": true
+}

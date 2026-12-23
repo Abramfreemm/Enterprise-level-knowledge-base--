@@ -1,0 +1,23 @@
+{
+  "id": "MR-01",
+  "title": "医保拒付申诉证据包 —— 现凑三天的佐证材料，变成半天交得上的初稿",
+  "role": "mr",
+  "role_name": "编码与医保结算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源取证",
+    "条款引用",
+    "材料汇编",
+    "盈亏测算"
+  ],
+  "hook": "拒付发生在上个月 · 能不能要回来取决于这个月 11 到 21 号",
+  "slug": "drg-appeal-evidence-pack",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

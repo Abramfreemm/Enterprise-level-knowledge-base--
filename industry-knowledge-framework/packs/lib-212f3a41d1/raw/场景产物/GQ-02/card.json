@@ -1,0 +1,23 @@
+{
+  "id": "GQ-02",
+  "title": "集采标书合规检查 —— 37% 的废标出在签章，不出在文笔",
+  "role": "gq",
+  "role_name": "政企客户与集采投标",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "红线拦截",
+    "清单核对",
+    "证据链校验",
+    "留证归档"
+  ],
+  "hook": "评审席上已经坐了 AI · 投标席上还在人眼盯小签",
+  "slug": "bid-compliance-check",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

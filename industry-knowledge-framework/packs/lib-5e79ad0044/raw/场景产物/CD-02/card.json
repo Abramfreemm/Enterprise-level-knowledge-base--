@@ -1,0 +1,24 @@
+{
+  "id": "CD-02",
+  "title": "追溯码上传成功确认台账",
+  "role": "cd",
+  "role_name": "外包赋码岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "上传确认",
+    "XML 关联",
+    "零盒零箱",
+    "十五天窗口",
+    "医保扫码"
+  ],
+  "hook": "导出成功不等于上传成功 · 而「上传是否成功」这件事，厂里没有任何人被指定负责",
+  "slug": "upload-confirm",
+  "has_case": true,
+  "library": "混合制造",
+  "source_url": "https://www.workbuddy.cn/space/d/w9bxj1OLC5UDizLRiku2l8"
+}

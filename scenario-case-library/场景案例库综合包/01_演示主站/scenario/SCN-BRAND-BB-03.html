@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宣称合规逐句核对 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-BRAND.html">品牌与快消</a><span>›</span><a href="../role/BRAND-BRAND-content.html">品牌市场与内容</a>宣称合规逐句核对</div><div class="wrap"><div class="detail-hd">
+<div class="id" style="font-family:monospace;color:#0052D9;font-size:12px">SCN-BRAND-BB-03 · BB-03</div>
+<h1>宣称合规逐句核对</h1>
+<div class="hook">详情页改版、直播脚本送审、达人图文挂车——每天产出对外文案的高峰时段都要过一道宣称核对；漏一道，平台驳回还算小事，举报函才是真的。</div>
+<div><span class="tag">品牌与快消</span><span class="tag">品牌市场与内容</span><span class="tag">F旗舰</span><span class="tag">宣称比对</span><span class="tag">违禁词</span><span class="tag">直播口播</span></div>
+<div class="kv"><span>级别 <b>旗舰</b></span><span>自述评分 <b>15.0</b></span><span>角色 <b>品牌市场与内容</b></span><span>工具形态 <b>checklist</b></span></div>
+</div>
+
+<div class="panel" style="border:2px solid #0052D9;padding:18px 22px">
+<h2 style="margin-bottom:8px">▶ 现在就演示：宣称合规逐句核对器</h2>
+<div style="font-size:12px;color:#4E5969;margin-bottom:10px">每一句对外宣称都要过一遍：备案边界、绝对化用语、医疗暗示、历史驳回。</div>
+<div style="background:#FFF7E6;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400E;margin-bottom:12px">
+演示数据已预填，点「开始计算 / 判定」即可看结果 · 交互工具为我方设计 · 非腾讯原文 · 全部为虚构演示设定</div>
+<iframe class="tool-embed" src="../tools/SCN-BRAND-BB-03.html" loading="eager" scrolling="yes" style="height:720px;margin-top:6px"></iframe>
+<div style="margin-top:10px"><a class="btn" href="../tools/SCN-BRAND-BB-03.html" target="_blank">在新窗口打开完整工具 →</a></div>
+</div>
+
+<div class="panel"><h2>一、这件事现在什么样（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 场景引入页</div>
+<div style="font-size:13px;line-height:1.8;margin-bottom:14px">详情页改版、直播脚本送审、达人图文挂车——每天产出对外文案的高峰时段都要过一道宣称核对；漏一道，平台驳回还算小事，举报函才是真的。</div>
+<div class="sec-title" style="font-size:14px;margin:18px 0 8px">痛点 · 每条都有出处</div><div class="pain">唐山丰南真实处罚：商品参数中功效宣称超出备案（备案仅保湿、宣称修复紧致提亮），成交 4148 单后被认定虚假宣传<div class="ev">依据：唐山丰南案：商品参数中功效宣称超出备案（备案仅保湿、宣称修复紧致提亮），成交 4148 单后被认定虚假宣传立案</div></div><div class="pain">「适用敏感性皮肤」一句详情页文案就构成特定功效宣称，须人体功效评价或消费者测试支撑，否则即虚假宣传<div class="ev">依据：六安霍山案：详情页标「适用敏感性皮肤」构成特定功效宣称，无人体功效评价或消费者测试支撑即虚假宣传</div></div><div class="pain">微信群转发的话术也算宣传：京山案靠朋友圈与群发内容认定虚假功效宣传，罚 198 万<div class="ev">依据：京山案：微信群与朋友圈转发的祛斑美白抗衰话术被认定虚假功效宣传，罚 198 万元——日常转发的话术也是宣传</div></div><div class="pain">虚假广告罚广告费 3-5 倍、费用无法计算时 20 万-100 万元——罚则区间写在那里<div class="ev">依据：广告法第五十五条：虚假广告罚广告费 3-5 倍，费用无法计算时 20 万-100 万元</div></div><div class="pain">直播品控每月经手 1200-1600 件审核、最多一天 162 个——人工审到后面就是走形式<div class="ev">依据：中新网：直播电商品控每月经手 1200-1600 件试吃审核，最多一天 162 个——人工审到后面就是走形式</div></div><div class="pain">功效宣称有依据摘要制度：新注册备案产品必须在指定网站上传摘要，免予评价的仅限感官可直接识别等少数类别——「说什么」处处有档可查<div class="ev">依据：江西药监局功效宣称专刊：新注册备案产品必须在指定网站上传功效宣称依据摘要，免予评价的仅限感官可直接识别等少数类别</div></div></div>
+
+<div class="panel"><h2>二、执行闭环 5 步（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 每一步产出都是下一步输入</div>
+<div class="steps"><div class="step"><b>宣称语句抽取 · 把每句对外的话拎出来</b><div class="d">详情页、口播稿、图文里的功效表述、绝对化用语、医疗暗示逐句编号抽取，一句一行</div></div><div class="step"><b>备案边界比对 · 逐句对上功效库</b><div class="d">每句宣称比对对应产品的备案功效：在边界内的标绿、超出的标红并注违反条款；无依据的感官类表述标黄提示</div></div><div class="step"><b>绝对化与医疗暗示扫描 · 硬红线过一遍</b><div class="d">「第一、最、顶级」与「治疗、修复、药用」两类词表全量扫描，命中医疗暗示的不允许改写直接标红</div></div><div class="step"><b>历史驳回比对 · 平台限流记录交叉</b><div class="d">与历史驳回词库比对，命中高风险表述的附上当时被驳回的记录链接</div></div><div class="step"><b>核对意见与放行留痕 · 生成逐句意见表</b><div class="d">绿/黄/红三级意见落在原句，红项给边界内替代表述建议，放行签字栏留空</div></div></div></div>
+
+<div class="panel"><h2>三、要准备什么（页面原文）</h2><div class="pain">· 待发文案合集（详情页 HTML/口播稿 docx/图文截图）（当天要发的全部对外内容，格式混杂）</div><div class="pain">· 备案功效库（Excel）（全部在售产品的备案功效与依据摘要编号——「能说什么」的法律边界）</div><div class="pain">· 违禁词与历史驳回记录（Excel）（广告法绝对化用语表 + 平台历次驳回与限流记录）</div></div>
+
+<div class="panel"><h2>四、会产出什么（页面原文）</h2><div class="deliver"><div class="d"><div class="kind">正式件本体</div><b>宣称核对意见表.xlsx</b><div style="font-size:12px;color:#4E5969">正式件本体 · 逐句三级意见 · 含放行签批栏</div></div><div class="d"><div class="kind">可派发清单</div><b>拦截与改写清单.xlsx</b><div style="font-size:12px;color:#4E5969">可派发 · 红项边界内替代表述与依据条款</div></div><div class="d"><div class="kind">可派发清单</div><b>存量话术风险清单.xlsx</b><div style="font-size:12px;color:#4E5969">老话术库全量排查 · 逐条标注处置建议</div></div></div>
+<div style="margin-top:16px;font-size:12px;color:#4E5969">不承诺：不做「能不能发」的最终判定——核对意见逐条给依据，发布决定由市场负责人与法规共同签字；医疗暗示类表述直接标红，不允许改写后使用。</div></div>
+
+<div class="panel"><h2>五、可以直接复制的提示词（页面原文）</h2>
+<div class="prompt-box">今天要发的东西都在这：详情页、直播稿、达人图文。把里面每句功效话都提出来，对着备案功效和违禁词表过一遍。 红的不许发，黄的给个替换写法。 能不能上我签字，你把每句的依据列清楚。 备案库、违禁词表、历史驳回记录都在能力包里。现场只需要把当天要发的内容扔进来说「过一遍」。</div>
+<button class="btn" onclick="copyPrompt(this)">复制提示词</button></div>
+
+<div class="panel"><h2>六、人工审批边界</h2>
+<div class="approval"><b>AI 做：</b>跨源读取、逐项核对、生成结论与清单（页面原文闭环步骤）<br><b>人决定：</b>最终准入、改价、停播、赔付与对外承诺（页面原文不承诺清单）<br><b>审批点：</b>正式件签批栏留空，由责任人签署（页面原文）<br><b>工具边界（我方设计）：</b>放行签字栏留空，由合规负责人签署（页面原文）。</div></div>
+
+<div class="panel"><h2>七、现场可能被问到的问题（页面原文）</h2><div class="pain"><b>它能保证不被举报吗？</b><div class="ev">不能。职业打假盯的是全链路。它保证的是每一句都过过边界、留了痕——这是应对举报的底气，不是护身符。</div></div><div class="pain"><b>改写建议能直接用吗？</b><div class="ev">可以，但都属于备案内保守表述；要更激进的卖点，得先补功效依据。</div></div><div class="pain"><b>直播实时口播管得住吗？</b><div class="ev">管不住即兴发挥。管的是脚本与提词；即兴部分建议另做录播复盘抽查。</div></div><div class="pain"><b>想回顾完整案例？</b><div class="ev">返回场景引入页，可查看完整案例背景、演示步骤与提示词</div></div></div>
+
+<div class="panel"><h2>来源核对</h2>
+<div style="font-size:12px;line-height:2">
+<div>· 场景引入原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/claims-check.html" target="_blank">点开核对</a></div>
+<div>· Live Demo 原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/live-demos/claims-check.html" target="_blank">点开核对</a></div>
+<div>· 最大差异点（页面原文）：</div>
+</div></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

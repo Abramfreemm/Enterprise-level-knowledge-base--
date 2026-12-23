@@ -1,0 +1,21 @@
+{
+  "id": "PC-01",
+  "title": "多供应商报价逐项拆解比价",
+  "role": "pc",
+  "role_name": "行政采购与供应商管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "口径归一",
+    "综合单价",
+    "漏报项预警",
+    "留证"
+  ],
+  "hook": "三家报价单价看着差几分钱 · 折算到到厂价之后最便宜那家反而最贵",
+  "slug": "quote-comparison",
+  "has_case": true
+}

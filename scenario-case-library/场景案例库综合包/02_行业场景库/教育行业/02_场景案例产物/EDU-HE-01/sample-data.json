@@ -1,0 +1,31 @@
+{
+  "card_id": "EDU-HE-01",
+  "inputs": {
+    "cos": {
+      "label": "课程目标数",
+      "type": "number",
+      "demo_value": 4
+    },
+    "fail": {
+      "label": "未达标目标数",
+      "type": "number",
+      "demo_value": 1
+    },
+    "val": {
+      "label": "达成度值(CO-2)",
+      "type": "number",
+      "demo_value": 0.61
+    },
+    "disc": {
+      "label": "支撑题区分度",
+      "type": "number",
+      "demo_value": 0.24
+    },
+    "fb": {
+      "label": "评教聚类条数",
+      "type": "number",
+      "demo_value": 67
+    }
+  },
+  "note": "演示数据均为虚构设定；数字以本单位试点实测为准。"
+}

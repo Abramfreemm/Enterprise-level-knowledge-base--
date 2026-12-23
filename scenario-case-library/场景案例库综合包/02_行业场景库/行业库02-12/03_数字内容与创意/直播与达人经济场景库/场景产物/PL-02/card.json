@@ -1,0 +1,23 @@
+{
+  "id": "PL-02",
+  "title": "商品卖点提炼与合规转化 —— brief 里一半的卖点不能直说，翻译成能播的版本",
+  "role": "pl",
+  "role_name": "直播策划与话术（内容侧）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "卖点提炼",
+    "FABE 拆解",
+    "功效边界",
+    "话术转化"
+  ],
+  "hook": "brief 里的卖点文案一句比一句猛 · 拿到直播间一半不能说——能在直播间说的版本没人写",
+  "slug": "selling-point-compliance",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

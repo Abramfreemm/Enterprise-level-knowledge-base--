@@ -1,0 +1,21 @@
+{
+  "id": "PC-04",
+  "title": "微信询价截图归档为结构化记录",
+  "role": "pc",
+  "role_name": "价格与降本",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "截图转正",
+    "OCR提取",
+    "比价留档联动",
+    "零录入负担"
+  ],
+  "hook": "供应商群里的报价截图存了几百张 · 想找三个月前那一家的报价比翻相册还难",
+  "slug": "inquiry-screenshot-archive",
+  "has_case": true
+}

@@ -1,0 +1,21 @@
+{
+  "id": "SV-03",
+  "title": "供应商资质证书台账与到期监控",
+  "role": "sv",
+  "role_name": "供应商风险",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "证书OCR",
+    "效期台账",
+    "37%事故率",
+    "客户审厂联动"
+  ],
+  "hook": "客户审厂前一天才发现核心供应商的 ISO 证上个月就过期了 —— 补办要 20 天",
+  "slug": "supplier-certificate",
+  "has_case": true
+}

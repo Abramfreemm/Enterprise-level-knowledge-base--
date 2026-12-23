@@ -1,0 +1,21 @@
+{
+  "id": "PS-04",
+  "title": "方案初稿组装（带出处）",
+  "role": "ps",
+  "role_name": "售前与方案",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.0",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "案例库注入",
+    "参数带出处",
+    "评分点响应",
+    "AI 只组装不发明"
+  ],
+  "hook": "AI 写的方案漂亮极了 · 直到客户技术总监问「这个参数哪来的」，全场安静",
+  "slug": "proposal-assembly",
+  "has_case": true
+}

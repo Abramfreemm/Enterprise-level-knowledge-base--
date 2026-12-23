@@ -1,0 +1,12 @@
+{
+  "_note": "虚构案例 · 演示设定。真实试点以客户导出的文件为准。",
+  "tool": "检验报告结构化器",
+  "customer": "金域医学",
+  "fields": {
+    "items": 28,
+    "abnormal": 4,
+    "critical": 1,
+    "missing": 2,
+    "version": "v2"
+  }
+}

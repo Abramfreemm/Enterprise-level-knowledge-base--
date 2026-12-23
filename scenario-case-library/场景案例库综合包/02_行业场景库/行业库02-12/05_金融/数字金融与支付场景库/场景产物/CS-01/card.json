@@ -1,0 +1,23 @@
+{
+  "id": "CS-01",
+  "title": "日终对账差异归因说明 —— 每一笔对不平的钱都讲得出去向",
+  "role": "cs",
+  "role_name": "清结算与对账",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "三方对账",
+    "差异归因",
+    "错误码口径",
+    "追偿留证"
+  ],
+  "hook": "对账引擎早就告诉你差异是多少 · 它从来不说这些差异为什么产生、该谁去追",
+  "slug": "recon-diff-attribution",
+  "has_case": true,
+  "library": "数字金融与支付场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/uqFh3tA2k7P4493D19I1FK"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "PT-02",
+  "title": "新版条款与报备版差异比对 —— 一次升级牵出多少渠道物料要改",
+  "role": "pt",
+  "role_name": "产品与条款",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "语义比对",
+    "影响面分析",
+    "版本管理",
+    "跨源联动"
+  ],
+  "hook": "条款改了一个词，渠道物料改了三轮 · 未按规定使用备案条款，罚的就是这半个月的时间差",
+  "slug": "clause-diff-impact",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

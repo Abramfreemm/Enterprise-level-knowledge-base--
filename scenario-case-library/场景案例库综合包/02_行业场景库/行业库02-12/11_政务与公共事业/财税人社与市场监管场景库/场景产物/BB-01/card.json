@@ -1,0 +1,23 @@
+{
+  "id": "BB-01",
+  "title": "涉企信息归集对账与经营异常名录管理 —— 列入、届满、修复每一步都有期限可查",
+  "role": "bb",
+  "role_name": "信用归集与风险监测岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "归集对账",
+    "异常名录",
+    "黑名单对照",
+    "信用修复"
+  ],
+  "hook": "名录管理是链条最长的台账 · 列入满一年才能修复、满三年进黑名单，中间没人盯就是程序瑕疵",
+  "slug": "credit-reconcile-abnormal-list",
+  "has_case": true,
+  "library": "财税人社与市场监管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/tfxuLxg4WwHP7XqiRoMo8V"
+}

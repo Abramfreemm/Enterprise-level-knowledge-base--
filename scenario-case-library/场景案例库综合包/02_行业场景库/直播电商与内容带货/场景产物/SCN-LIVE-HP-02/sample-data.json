@@ -1,0 +1,17 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-LIVE-HP-02",
+  "tool": "达人履约证据包核对器",
+  "inputs": {
+    "creator": "DEMO-CREATOR-01",
+    "sample": true,
+    "oral": false,
+    "cart": true,
+    "auth": false,
+    "callback": false
+  },
+  "expected_outputs": [
+    "履约证据矩阵",
+    "缺失证据数"
+  ]
+}

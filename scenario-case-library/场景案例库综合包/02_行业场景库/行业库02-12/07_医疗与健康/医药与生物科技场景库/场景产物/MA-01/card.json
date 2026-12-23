@@ -1,0 +1,23 @@
+{
+  "id": "MA-01",
+  "title": "竞品管线周监测与影响判定",
+  "role": "ma",
+  "role_name": "医学事务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "竞争情报",
+    "状态迁移",
+    "周报初稿",
+    "口径归一"
+  ],
+  "hook": "每个源都查了 · 拼到一起才发现同一个试验在三个地方叫三个名字",
+  "slug": "pipeline-watch",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

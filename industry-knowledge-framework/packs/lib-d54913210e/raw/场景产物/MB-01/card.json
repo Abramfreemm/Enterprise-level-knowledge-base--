@@ -1,0 +1,23 @@
+{
+  "id": "MB-01",
+  "title": "沉睡会员唤醒名单与企微话术",
+  "role": "mb",
+  "role_name": "会员与社群运营（企划/会员运营）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "RFM分层",
+    "唤醒名单",
+    "触达话术",
+    "人工发送"
+  ],
+  "hook": "会员系统里躺着几万个注册会员 · 老板想唤醒也不知道从何下手",
+  "slug": "member-wakeup-list",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

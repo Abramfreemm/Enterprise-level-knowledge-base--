@@ -1,0 +1,18 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-CROSS-FC-01",
+  "tool": "多平台多币种回款利润还原器",
+  "inputs": {
+    "gross": 18000,
+    "received": 10000,
+    "storage": 2700,
+    "returns": 2100,
+    "ads": 1600,
+    "fx": 120
+  },
+  "expected_outputs": [
+    "总差额（美元）",
+    "差额拆解表",
+    "未解释差额"
+  ]
+}

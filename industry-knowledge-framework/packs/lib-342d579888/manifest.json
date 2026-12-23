@@ -1,0 +1,18 @@
+{
+  "id": "lib-342d579888",
+  "name": "高等教育场景库",
+  "group": "教育与科研",
+  "version": "1.0.0",
+  "sceneCount": 11,
+  "roles": [
+    "教学运行与考务",
+    "毕业与就业出口",
+    "评估认证与申报",
+    "课堂质量与建设"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/08_教育与科研/高等教育场景库",
+  "digest": "ec994173f9e986753330a36750e14d7546fad9e5fc813399cce735e04d4cd8ec",
+  "workbench": "工作台.html",
+  "sig": "26jjfwPyEq1P9rp7F87T98FAewyzQOh6a9Z_NX5Strac0C1JSJpoDGQnLXiKow_hV5u0QJi-ex3oU5dVu7icAg"
+}

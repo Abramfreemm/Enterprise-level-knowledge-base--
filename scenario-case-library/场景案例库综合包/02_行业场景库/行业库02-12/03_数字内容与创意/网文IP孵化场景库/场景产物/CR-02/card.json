@@ -1,0 +1,22 @@
+{
+  "id": "CR-02",
+  "title": "授权条款冲突自查 —— 同一IP多平台多渠道授权的重叠排查",
+  "role": "cr",
+  "role_name": "版权授权与合同管理岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 4,
+  "tags": [
+    "条款冲突比对",
+    "独家排他检测",
+    "律师复核前置"
+  ],
+  "hook": "表面看是版权链条审核该做的事 · 实际上版权链条审核是律师工作，日常台账维护的缺失才是问题，AI先做初筛降低律师复核工作量",
+  "slug": "license-conflict-check",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

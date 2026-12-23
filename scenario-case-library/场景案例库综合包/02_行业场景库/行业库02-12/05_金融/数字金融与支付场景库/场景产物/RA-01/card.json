@@ -1,0 +1,23 @@
+{
+  "id": "RA-01",
+  "title": "可疑交易预警甄别底稿 —— 报多了被说质量差，报少了被说不履职",
+  "role": "ra",
+  "role_name": "风控与反洗钱",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "跨源取证",
+    "甄别底稿",
+    "证据链",
+    "人审人报"
+  ],
+  "hook": "风控系统每天弹出几十条预警 · 每一条都要你在「报送」和「排除」之间写出理由",
+  "slug": "aml-alert-triage",
+  "has_case": true,
+  "library": "数字金融与支付场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/uqFh3tA2k7P4493D19I1FK"
+}

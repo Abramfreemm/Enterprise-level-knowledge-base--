@@ -1,0 +1,23 @@
+{
+  "id": "ZL-01",
+  "title": "承诺达标合格证开具：出货前自查三件事",
+  "role": "zl",
+  "role_name": "质量溯源",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "合格证",
+    "承诺达标",
+    "出货",
+    "担责"
+  ],
+  "hook": "合格证就是一张纸 · 但它是产地准出的法定凭证，开错了要担责",
+  "slug": "conformity-cert",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

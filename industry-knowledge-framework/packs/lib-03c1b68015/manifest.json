@@ -1,0 +1,18 @@
+{
+  "id": "lib-03c1b68015",
+  "name": "健康消费与医药流通场景库",
+  "group": "医疗与健康",
+  "version": "1.0.0",
+  "sceneCount": 9,
+  "roles": [
+    "仓储养护与效期",
+    "商品准入与采购",
+    "线上运营与内容合规",
+    "药学服务与质量合规"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/07_医疗与健康/健康消费与医药流通场景库",
+  "digest": "59f04e25420ca29f029d07d633df2ddc8c94a05c3091210ae5b947944ced11f7",
+  "workbench": "工作台.html",
+  "sig": "NkeqvSwhcaDM-u9LuJfGymyM5zAB2_-BMzf0v60zGUVM0vGbVmwQ4sOxNRYpkT_RslRKjkB_5D9nNjYrsMSvBQ"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "PM-01",
+  "title": "需求池多源收口与语义去重 —— 「深色主题」从三个渠道进来就是三条记录",
+  "role": "pm",
+  "role_name": "产品管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "多源收口",
+    "语义去重",
+    "证据链",
+    "需求治理"
+  ],
+  "hook": "PM 每周 12+ 小时收集管理反馈 · 同一个需求换个说法就是三条记录",
+  "slug": "feedback-intake-and-semantic-dedup",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

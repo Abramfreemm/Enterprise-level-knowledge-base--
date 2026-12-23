@@ -1,0 +1,23 @@
+{
+  "id": "FC-02",
+  "title": "海外合规到期与下架风险体检",
+  "role": "fc",
+  "role_name": "财务对账与合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "EPR 续费",
+    "GPSR 责任人",
+    "专利预警",
+    "下架风险"
+  ],
+  "hook": "德国站卖得好好的 · 一封 EPR 失效通知过来，电器类目全被下架、资金冻结",
+  "slug": "compliance-expiry-delisting-check",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "IN-01",
+  "title": "月度市场报表五指标一页纸",
+  "role": "in",
+  "role_name": "情报与汇报",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "5 个后台",
+    "90 秒注意力",
+    "异常而非流水",
+    "五指标封顶"
+  ],
+  "hook": "月报做了 12 页 PPT · 沈总翻到第三页就问「所以线索到底多少条」—— 他只有 90 秒",
+  "slug": "monthly-onepager",
+  "has_case": true
+}

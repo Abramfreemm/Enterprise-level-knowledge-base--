@@ -1,0 +1,23 @@
+{
+  "id": "WB-01",
+  "title": "公文初稿起草 —— 用本单位的历史存档与口径写，不是用「全国平均水平」写",
+  "role": "wb",
+  "role_name": "党政办综合文字岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "公文起草",
+    "口径对齐",
+    "格式自查",
+    "数字溯源"
+  ],
+  "hook": "通用大模型写的方案连村头老李的果园数据都对不上 · 改起来比重写还累",
+  "slug": "document-drafting",
+  "has_case": true,
+  "library": "政府与政务服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/oMdo4EEPzzkHh38Gqu6hff"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "MD-02",
+  "title": "差评与退款原因聚类分析",
+  "role": "md",
+  "role_name": "商品与投放诊断",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "TOP5 聚类",
+    "退款归因",
+    "整改清单",
+    "客服金矿"
+  ],
+  "hook": "退款率冲到 63% 的那个商家 · 症状看了三个月，病因没人查过一次",
+  "slug": "review-refund-cluster",
+  "has_case": true
+}

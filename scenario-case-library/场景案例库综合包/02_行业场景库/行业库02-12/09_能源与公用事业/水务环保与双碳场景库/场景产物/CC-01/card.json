@@ -1,0 +1,23 @@
+{
+  "id": "CC-01",
+  "title": "迎检资料一键组卷 —— 按检查清单把台账记录照片监测汇成卷",
+  "role": "cc",
+  "role_name": "环保合规与督察应对",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "迎检组卷",
+    "一企一档",
+    "跨部门凑料",
+    "卷内目录"
+  ],
+  "hook": "检查组说明天到 · 资料今晚就要——台账在安环、照片在运行、监测在平台、联单在处置单位",
+  "slug": "inspection-pack",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

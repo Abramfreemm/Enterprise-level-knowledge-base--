@@ -1,0 +1,23 @@
+{
+  "id": "BT-02",
+  "title": "生产记录合规自查：应对检查与处罚风险",
+  "role": "bt",
+  "role_name": "合规补贴",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "生产记录",
+    "合规",
+    "检查",
+    "留证"
+  ],
+  "hook": "检查来了才翻本子 · 法定三件事从来没按条理补全过",
+  "slug": "record-compliance",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

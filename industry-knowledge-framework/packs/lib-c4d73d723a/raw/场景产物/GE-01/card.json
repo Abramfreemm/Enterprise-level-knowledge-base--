@@ -1,0 +1,23 @@
+{
+  "id": "GE-01",
+  "title": "钻井班报表汇编与同区块时效日报 —— 每天两张班表合一份日报，还要经得起甲方问一句「纯钻进怎么才 5 小时」",
+  "role": "ge",
+  "role_name": "地质与钻探技术",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "非结构化读取",
+    "跨源核对",
+    "时效分析",
+    "结构化生成"
+  ],
+  "hook": "班报表一式三份交上去就进了档案柜 · 三年后同一构造带再卡钻，没人记得当年那口井是怎么处理的",
+  "slug": "drilling-daily-report",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "CC-01",
+  "title": "证据化直播脚本",
+  "role": "cc",
+  "role_name": "内容与合规负责人",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "脚本生成",
+    "主张证据",
+    "版本管理",
+    "人工审核"
+  ],
+  "hook": "供应商给了 27 条卖点 · 能被现有证据直接支持的只有 19 条",
+  "slug": "claim-evidence-script",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

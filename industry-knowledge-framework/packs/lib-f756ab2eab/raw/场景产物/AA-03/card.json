@@ -1,0 +1,23 @@
+{
+  "id": "AA-03",
+  "title": "双热源异常夜的事件复盘报告",
+  "role": "aa",
+  "role_name": "生产运行值班",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "事件复盘",
+    "时间轴还原",
+    "跨源归并",
+    "月度安全分析"
+  ],
+  "hook": "那晚两套系统同时出异常，值班员凭经验扛过去了 · 三周后写复盘，谁也说不清当时参数到底怎么走的",
+  "slug": "incident-replay",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

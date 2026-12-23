@@ -1,0 +1,22 @@
+{
+  "id": "CR-03",
+  "title": "版权链条审核证据收集 —— 按时间顺序整理授权文件，供律师签署最终意见",
+  "role": "cr",
+  "role_name": "版权授权与合同管理岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "权利流转链条",
+    "证据整理",
+    "律师前置材料"
+  ],
+  "hook": "表面看是法务该做的审核工作 · 实际上律师最耗时的不是判断，是把授权方提供的所有文件按时间顺序整理成一张权利流转链条图，这一步AI可以先做",
+  "slug": "rights-chain-evidence",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

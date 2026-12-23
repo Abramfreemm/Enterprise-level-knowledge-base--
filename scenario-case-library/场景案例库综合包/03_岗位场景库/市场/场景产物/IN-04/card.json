@@ -1,0 +1,21 @@
+{
+  "id": "IN-04",
+  "title": "KOL 与媒体资源库结构化",
+  "role": "in",
+  "role_name": "情报与汇报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "报价差 5 倍",
+    "历史成交价",
+    "谈判筹码",
+    "离职不失传"
+  ],
+  "hook": "同一个行业 KOL，上次合作 8 千、这次开口 2 万 · 没有记录的企业在谈判桌上是裸奔的",
+  "slug": "kol-registry",
+  "has_case": true
+}

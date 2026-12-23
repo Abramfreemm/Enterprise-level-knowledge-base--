@@ -1,0 +1,18 @@
+{
+  "id": "lib-1df23ee18b",
+  "name": "医疗服务机构场景库",
+  "group": "医疗与健康",
+  "version": "1.0.0",
+  "sceneCount": 9,
+  "roles": [
+    "客诉与医患关系",
+    "检验外送与体检协同",
+    "编码与医保结算",
+    "随访与患者服务"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/07_医疗与健康/医疗服务机构场景库",
+  "digest": "2e5d09a3b15d60d11a26de66966aa0482a82d8708084688e10768b63747ac4e2",
+  "workbench": "工作台.html",
+  "sig": "lnB5WDSnu2axZ8Pdxl2TWvErmF3pCzhx7tU7LwswwA6ObVJJlQzT9NBCUJzczblhrBo-vXX4FiLA-WGGaXpNAw"
+}

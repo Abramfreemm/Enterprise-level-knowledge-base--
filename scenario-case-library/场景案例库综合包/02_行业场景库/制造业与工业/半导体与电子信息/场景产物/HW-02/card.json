@@ -1,0 +1,23 @@
+{
+  "id": "HW-02",
+  "title": "替代料验证计划与风险台账 —— 五层验证排下去，失败原因留下来",
+  "role": "hw",
+  "role_name": "硬件研发与物料工程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "结构化成文",
+    "历史案例检索",
+    "排期倒排",
+    "资产沉淀"
+  ],
+  "hook": "替代料天天在找 · 但「这颗上次验过、栽在哪」的记忆，存在离职同事的电脑里",
+  "slug": "alt-part-validation",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

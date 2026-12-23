@@ -1,0 +1,23 @@
+{
+  "id": "OP-01",
+  "title": "玩家之声聚类简报 —— 差评不是在骂产品，是在按游戏系统排队提需求",
+  "role": "op",
+  "role_name": "运营与玩家之声",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "舆情聚类",
+    "黑话理解",
+    "需求归口",
+    "玩家反馈"
+  ],
+  "hook": "通用舆情工具把「策划总算当人了」标成负面 · 而这条其实是全周最正面的一条反馈",
+  "slug": "player-voice-clustering-brief",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

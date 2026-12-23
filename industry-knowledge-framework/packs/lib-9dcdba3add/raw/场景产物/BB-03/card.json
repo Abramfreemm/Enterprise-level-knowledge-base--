@@ -1,0 +1,23 @@
+{
+  "id": "BB-03",
+  "title": "输电通道外破隐患与护线台账比对",
+  "role": "bb",
+  "role_name": "变电运维与线路护线",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "外力破坏",
+    "通道隐患",
+    "作业申请",
+    "追偿证据"
+  ],
+  "hook": "施工外破占了全市跳闸的七成 · 保护区作业申请登记簿上，今年只记了 3 页",
+  "slug": "line-encroachment",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

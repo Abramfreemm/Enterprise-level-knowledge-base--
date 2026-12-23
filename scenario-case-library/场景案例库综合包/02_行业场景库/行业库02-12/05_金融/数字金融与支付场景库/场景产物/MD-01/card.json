@@ -1,0 +1,23 @@
+{
+  "id": "MD-01",
+  "title": "进件材料预审 —— 把不合格商户挡在入网这一关",
+  "role": "md",
+  "role_name": "商户准入与尽调",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "跨源核对",
+    "证照一致性",
+    "齐全性校验",
+    "留证免责"
+  ],
+  "hook": "每份进件都「看起来齐全」 · 检查组翻的是你退件时的理由有没有留痕",
+  "slug": "merchant-onboarding-precheck",
+  "has_case": true,
+  "library": "数字金融与支付场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/uqFh3tA2k7P4493D19I1FK"
+}

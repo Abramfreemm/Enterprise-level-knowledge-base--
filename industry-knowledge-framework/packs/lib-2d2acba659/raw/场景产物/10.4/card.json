@@ -1,0 +1,23 @@
+{
+  "id": "10.4",
+  "title": "对账差异核对",
+  "role": "discrete",
+  "role_name": "财务（财务）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "字段映射",
+    "单号归一",
+    "五类差异",
+    "对客回函"
+  ],
+  "hook": "对账差异核对· 7笔差异 5 分钟归口",
+  "slug": "10.4-reconciliation",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

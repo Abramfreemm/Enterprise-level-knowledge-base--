@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三平台账单逐单对清器 · 三平台账单逐单对清 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../scenario/SCN-BRAND-CC-01.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_天猫_202701_结算账单.xlsx</td><td>天猫平台 1 月结算账单 —— 含类目佣金、跨月结算与退款冲减明细</td><td>平台后台导出 · 2027-02-02 生成</td></tr><tr><td>02_抖音_202701_结算账单.xlsx</td><td>抖音平台 1 月结算账单 —— 扣点与达人分佣拆两笔列示</td><td>平台后台导出 · 2027-02-02 生成</td></tr><tr><td>03_京东_202701_结算账单.xlsx</td><td>京东平台 1 月结算账单 —— 含运费险与跨月口径</td><td>平台后台导出 · 2027-02-03 生成</td></tr><tr><td>04_ERP_订单与售后明细_202701.xlsx</td><td>ERP 侧 1 月订单、发货与售后单明细 —— 对账的中间基准</td><td>ERP 导出 · 2027-02-04 生成</td></tr><tr><td>05_银行回单_202701.xlsx</td><td>三平台 1 月货款到账回单 —— 第三方基准</td><td>网银导出 · 2027-02-04 生成</td></tr><tr><td>06_历史挂账台账.xlsx</td><td>财务「历史挂账」台账 —— 往年查不清、挂起来待处理的差异</td><td>财务维护 · 2024 年起累计</td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>三平台结算账单（CSV，各自格式）（天猫、抖音、京东后台每月下载的结算明细）</li><li>ERP 销售与退款导出（Excel）（品牌方自己系统的订单级记录——对账的主基准）</li><li>银行回单与费用台账（PDF+Excel）（收款流水与已登记的渠道费用——躺在财务手里那份平时不参与对账）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">三平台账单逐单对清器</h1>
+  <div class="meta">CC-01 · 标准 · 自述评分 6.7 · 渠道费用与销售运营</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">平台</label><input type="text" data-k="platform" value="DEMO-平台A"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">应收金额（元）</label><input type="number" data-k="expected" value="100000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">实收金额（元）</label><input type="number" data-k="actual" value="96500" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">差异分项（每行：原因 金额）</label><textarea data-k="items" rows="4" placeholder="演示设定">退款 2000
+手续费 1500
+优惠券 1000</textarea><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：逐行解析差异分项求和；未解释差额 = 总差额 − 已解释分项之和；未解释 &gt;0 标红。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 口径归一 · 三平台账单对齐到订单号级</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">平台各自的结算口径（佣金、扣点、运费险、跨月结算）逐项映射到统一字段</span></div><div class="item"><span class="k">第2步 三方比对 · 账单×ERP×银行</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">订单号级三方匹配；金额一致的过，不一致的逐笔进差异池并标差异类型</span></div><div class="item"><span class="k">第3步 差异判因 · 每笔差异找到原因和责任人</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">按漏单、退款未录、佣金口径、跨月结算、运费险五类判因模板归因，每笔写明「找谁、补什么」</span></div><div class="item"><span class="k">第4步 费用勾稽 · 平台扣费与费用台账对齐</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">平台账单里扣掉的推广费、佣金与费用台账逐笔勾稽，未登记的标「台账缺登记」</span></div><div class="item"><span class="k">第5步 差异清单与核销底稿 · 出可派发的清单</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">差异清单给运营（带补单指引），核销底稿给财务（带证据链索引），责任认定栏留空</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">每月 5 号前要出上月对账：天猫、抖音、京东三个平台的结算账单对着 ERP 与银行流水，差异不清账就不敢结，财务与运营互相等。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>运营做完退款忘记在系统录入售后单据，财务排查出来反复催补单——「每月多笔漏单反复出现，直接拖垮对账进度」<div class="hint">依据：电商多平台对账五大痛点：运营退款后忘记录入售后单据、财务反复催补单，每月多笔漏单直接拖垮对账进度；传统工具只标记差异、不解释差异</div></li><li>超七成电商财务每周在数据搬运与核对上超过 20 小时，复杂多平台场景人工差错率可达 8%<div class="hint">依据：超七成电商财务每周在重复性数据搬运与核对上超过 20 小时，复杂多平台场景人工差错率可达 8%</div></li><li>传统对账工具只标记差异、不解释差异——真正卡住月结的是「这笔差在哪、找谁补」这个判断<div class="hint">依据：电商多平台对账五大痛点：运营退款后忘记录入售后单据、财务反复催补单，每月多笔漏单直接拖垮对账进度；传统工具只标记差异、不解释差异</div></li><li>依赖渠道端录数据的系统全失败了：业务员照旧微信群报销量，「系统在、流程在、人不在」——对账只能吃品牌方自己手里的文件<div class="hint">依据：勤策回访：系统在、流程在、人不在——业务员照旧微信群报销量，经销商月底手写对账单，核销单据堆在财务桌上等人翻</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>核销与对外结算由财务负责人签批（页面原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/bill-recon.html" target="_blank">腾讯场景库 · CC-01 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var gap=num('expected')-num('actual');
+  var lines=String(val('items')||'').split('\n').filter(Boolean);
+  var sum=0,rows=[];
+  lines.forEach(function(l){var m=l.match(/(\S+)\s+([\d.]+)/);if(m){var v=parseFloat(m[2]);sum+=v;rows.push({cells:[m[1],money(v)]})}else{rows.push({cells:[l,'未解析']})}});
+  var un=gap-sum;
+  $('#result').innerHTML=row('总差额（元）',money(gap))+table(['差异原因','金额'],rows)+row('未解释差额',money(un),un>0?'v-red':'v-green');
+}
+
+
+function doExport(){
+  var name='SCN-BRAND-CC-01_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

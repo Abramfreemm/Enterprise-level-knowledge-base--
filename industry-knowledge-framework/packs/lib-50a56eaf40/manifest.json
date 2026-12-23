@@ -1,0 +1,18 @@
+{
+  "id": "lib-50a56eaf40",
+  "name": "数字金融与支付场景库",
+  "group": "金融",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "商户准入与尽调",
+    "客诉与监管合规",
+    "清结算与对账",
+    "风控与反洗钱"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/05_金融/数字金融与支付场景库",
+  "digest": "faaed937f12408b782e323ceca4417acf16539fa6794101f02c620d407407e19",
+  "workbench": "工作台.html",
+  "sig": "7Z1KDkQz4yFjBfEztpPPL9hQ56vn8pAOcsHsTpuTm8ML0UKuAoiYp8bzVweN_PJsilAe1nBC_j66GAFUJTjECA"
+}

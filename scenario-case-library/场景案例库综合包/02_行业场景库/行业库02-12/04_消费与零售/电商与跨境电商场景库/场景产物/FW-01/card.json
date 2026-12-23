@@ -1,0 +1,23 @@
+{
+  "id": "FW-01",
+  "title": "询盘分级与客户背景调查",
+  "role": "fw",
+  "role_name": "外贸 B2B 业务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "询盘分级",
+    "客户背调",
+    "受限方筛查",
+    "回复优先级"
+  ],
+  "hook": "看到询盘就激动、连夜做报价 · 对方可能是同行来套价的",
+  "slug": "inquiry-triage-due-diligence",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

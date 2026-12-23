@@ -1,0 +1,23 @@
+{
+  "id": "DD-02",
+  "title": "差评信号当天处置 —— 慢信号也要抓得住",
+  "role": "dd",
+  "role_name": "消费者服务与质量协同",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "差评监测",
+    "信号分级",
+    "早期预警",
+    "处置留痕"
+  ],
+  "hook": "差评聚集三周才被看见 · 那个信号第一周就在评论区里了",
+  "slug": "review-alert",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

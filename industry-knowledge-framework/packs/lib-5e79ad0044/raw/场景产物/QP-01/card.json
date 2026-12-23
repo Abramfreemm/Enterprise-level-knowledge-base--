@@ -1,0 +1,24 @@
+{
+  "id": "QP-01",
+  "title": "放行前法定十项齐套性与缺口清单",
+  "role": "qp",
+  "role_name": "质量受权人 QP",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "QP放行",
+    "法定十项",
+    "证据位置表",
+    "缺口清单",
+    "签字担责"
+  ],
+  "hook": "法律要求逐项确认十项 · 而这十项的证据散在 47 页手写批记录和四个部门手里",
+  "slug": "release-checklist",
+  "has_case": true,
+  "library": "混合制造",
+  "source_url": "https://www.workbuddy.cn/space/d/w9bxj1OLC5UDizLRiku2l8"
+}

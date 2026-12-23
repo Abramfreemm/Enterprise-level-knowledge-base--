@@ -1,0 +1,22 @@
+{
+  "id": "lib-2d2acba659",
+  "name": "离散制造",
+  "group": "制造业与工业",
+  "version": "1.0.0",
+  "sceneCount": 21,
+  "roles": [
+    "PMC / 生产计划（计划）",
+    "品质工程（品质）",
+    "工程技术（工程）",
+    "工艺工程（工艺）",
+    "经营管理（经营）",
+    "财务（财务）",
+    "采购 / 物控（采购）",
+    "销售/商务（销售）"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/制造业与工业/离散制造",
+  "digest": "9231f8d3039e2c1d0bf20d5c64be4e75c9717878d0303e88e2dc93c9e3eea192",
+  "workbench": "工作台.html",
+  "sig": "dqQYKlQdbtFKr0-JjxgHpicnsH3kqjAzZgAaKNjAdlNCzKXFCnLvQH8viiUrNUiBlEDD39o3MycbcHG3P_0mDA"
+}

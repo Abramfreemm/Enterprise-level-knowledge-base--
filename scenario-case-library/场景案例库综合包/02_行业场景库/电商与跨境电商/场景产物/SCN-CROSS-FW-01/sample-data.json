@@ -1,0 +1,15 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-CROSS-FW-01",
+  "tool": "询盘分级与客户背景调查器",
+  "inputs": {
+    "inquiry": "DEMO-INQ-01",
+    "company": "DEMO-海外买家A",
+    "signals": "官网完整,有采购历史,邮箱为企业域",
+    "flags": "只用免费邮箱,索要全报价单"
+  },
+  "expected_outputs": [
+    "询盘等级",
+    "回复优先级"
+  ]
+}

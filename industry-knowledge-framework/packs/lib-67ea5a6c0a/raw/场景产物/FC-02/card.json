@@ -1,0 +1,23 @@
+{
+  "id": "FC-02",
+  "title": "引用来源与数据交叉验证",
+  "role": "fc",
+  "role_name": "事实核查专员",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "引用溯源",
+    "数据验证",
+    "来源可靠性评估",
+    "学术规范"
+  ],
+  "hook": "稿件里引用了 8 个来源，其中 3 个是二手转引、2 个已经失效、1 个根本不存在 · 但这些在签发前没人系统性查过",
+  "slug": "source-data-cross-validation",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}

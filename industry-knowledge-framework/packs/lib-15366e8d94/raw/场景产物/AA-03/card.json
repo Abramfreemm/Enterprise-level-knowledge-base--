@@ -1,0 +1,23 @@
+{
+  "id": "AA-03",
+  "title": "法规变更只推相关 —— 与本产品无关的不打扰",
+  "role": "aa",
+  "role_name": "产品法规与标签合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "法规跟踪",
+    "影响面筛查",
+    "解读简报",
+    "台账联动"
+  ],
+  "hook": "法规专员最怕的不是新规本身 · 是新规已经在路上三个月了自己还不知道",
+  "slug": "reg-radar",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

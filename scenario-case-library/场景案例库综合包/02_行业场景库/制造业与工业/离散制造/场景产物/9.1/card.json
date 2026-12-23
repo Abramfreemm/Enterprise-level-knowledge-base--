@@ -1,0 +1,24 @@
+{
+  "id": "9.1",
+  "title": "品质异常分析",
+  "role": "discrete",
+  "role_name": "品质工程（品质）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "批次履历还原",
+    "参数硬比对",
+    "重复性问题识别",
+    "发生原因 + 流出原因",
+    "措施按性质分类"
+  ],
+  "hook": "客户投诉进来了 · 三天内要交一份客户不会退回的 8D",
+  "slug": "9.1-quality-analysis",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

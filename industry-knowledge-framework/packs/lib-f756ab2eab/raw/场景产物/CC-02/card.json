@@ -1,0 +1,23 @@
+{
+  "id": "CC-02",
+  "title": "入户安检隐患清单与整改闭环",
+  "role": "cc",
+  "role_name": "管网运行与安检",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "入户安检",
+    "到访不遇",
+    "隐患通知单",
+    "法定义务"
+  ],
+  "hook": "安检覆盖率报的是 92% · 那 8% 的「到访不遇」里，有没有下一张爆管单——没人答得上来",
+  "slug": "indoor-inspection",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

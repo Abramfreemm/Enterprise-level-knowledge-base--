@@ -1,0 +1,12 @@
+{
+  "_note": "虚构案例 · 演示设定。真实试点以客户导出的文件为准。",
+  "tool": "VOC 聚类预警器",
+  "customer": "北京容联七陌",
+  "fields": {
+    "sessions": 12000,
+    "sampled": 600,
+    "neg": 430,
+    "topic": 7,
+    "cycle": 8
+  }
+}

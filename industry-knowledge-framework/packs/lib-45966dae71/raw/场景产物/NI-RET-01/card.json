@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-RET-01",
+  "title": "商品详情素材生成器",
+  "industry": "零售 / 电商 / 快消",
+  "customer": "唯品会",
+  "customer_industry": "互联网零售",
+  "scene_original": "商品详情素材生成",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "generator",
+  "tool_logic": "按卖点数与渠道数生成素材清单结构；宣称用语合规留空待核，不写绝对化承诺",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "素材清单结构",
+    "文案框架",
+    "合规待核项"
+  ]
+}

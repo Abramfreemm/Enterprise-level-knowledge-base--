@@ -1,0 +1,23 @@
+{
+  "id": "CT-01",
+  "title": "工程变更与签证留证：从洽商到签批",
+  "role": "ct",
+  "role_name": "造价/成本",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "工程变更",
+    "现场签证",
+    "洽商闭环",
+    "结算留证"
+  ],
+  "hook": "现场天天有变更 · 签证单却常在结算前才想起来补签",
+  "slug": "change-order-visa",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

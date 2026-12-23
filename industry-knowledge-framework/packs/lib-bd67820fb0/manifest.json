@@ -1,0 +1,18 @@
+{
+  "id": "lib-bd67820fb0",
+  "name": "城市治理与园区场景库",
+  "group": "政务与公共事业",
+  "version": "1.0.0",
+  "sceneCount": 10,
+  "roles": [
+    "12345 话务员 · 受理与分派",
+    "园区招商与企业服务员 · 经济侧",
+    "城运研判员 · 受理立案与督办",
+    "网格员 · 事件采集与巡查"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/11_政务与公共事业/城市治理与园区场景库",
+  "digest": "7163073f03dababa7e36938fc00c7fa0e9c20ab0415647958cab8dab0ad0af76",
+  "workbench": "工作台.html",
+  "sig": "xWkUF5eUPQLFpuBh72jnjdJlNEKu8D7BL_qAy2J4BNXNRJPhPopB-_bmlHcEjOkNtYitgZawh-MCyqQjqTkNCQ"
+}

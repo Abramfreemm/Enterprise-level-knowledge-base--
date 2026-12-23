@@ -1,0 +1,21 @@
+{
+  "id": "PC-02",
+  "title": "历史采购价价格曲线",
+  "role": "pc",
+  "role_name": "价格与降本",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "价格曲线",
+    "涨幅标注",
+    "随取随用",
+    "谈判底稿"
+  ],
+  "hook": "「你们家涨得也太狠了」· 说完自己也不知道去年到底是多少",
+  "slug": "price-history-curve",
+  "has_case": true
+}

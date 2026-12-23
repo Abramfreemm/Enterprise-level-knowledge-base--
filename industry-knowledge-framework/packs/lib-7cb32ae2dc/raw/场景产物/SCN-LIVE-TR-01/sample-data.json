@@ -1,0 +1,17 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-LIVE-TR-01",
+  "tool": "退款承诺归因器",
+  "inputs": {
+    "session": "DEMO-SESSION-01",
+    "refunds": 126,
+    "category": "质量/不喜欢",
+    "cluster": 43,
+    "quote": " Switching 后仍显示杀菌率 99%（演示设定）"
+  },
+  "expected_outputs": [
+    "退款聚类表",
+    "集中占比",
+    "止损清单"
+  ]
+}

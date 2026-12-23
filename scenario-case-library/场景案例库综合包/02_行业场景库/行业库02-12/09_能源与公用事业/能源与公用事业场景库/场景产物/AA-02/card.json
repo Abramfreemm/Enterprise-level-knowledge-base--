@@ -1,0 +1,23 @@
+{
+  "id": "AA-02",
+  "title": "水质化验日报与末梢余氯异常归因",
+  "role": "aa",
+  "role_name": "生产运行值班",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "水质日报",
+    "标准限值比对",
+    "排除性结论",
+    "跨班组取数"
+  ],
+  "hook": "日报每天发、每天合格 · 直到末梢监测点余氯跌到限值边上的那天，才发现没人知道该找谁",
+  "slug": "water-quality-daily",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

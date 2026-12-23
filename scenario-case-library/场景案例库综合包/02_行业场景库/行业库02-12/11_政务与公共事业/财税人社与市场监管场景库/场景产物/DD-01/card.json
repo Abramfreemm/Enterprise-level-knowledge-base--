@@ -1,0 +1,23 @@
+{
+  "id": "DD-01",
+  "title": "行政处罚案卷证据链梳理与要素提取 —— 每份证据有出处、每个日期对得上、移送的线索不丢",
+  "role": "dd",
+  "role_name": "执法办案与法制审核岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "证据链",
+    "案卷要素",
+    "跨部门移送",
+    "程序合规"
+  ],
+  "hook": "案卷是给三年后的复议法官看的 · 但它是三十天里被催着拼出来的",
+  "slug": "case-evidence-chain",
+  "has_case": true,
+  "library": "财税人社与市场监管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/tfxuLxg4WwHP7XqiRoMo8V"
+}

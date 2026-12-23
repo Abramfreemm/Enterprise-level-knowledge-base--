@@ -1,0 +1,18 @@
+{
+  "id": "lib-74e4e98e10",
+  "name": "医药与生物科技场景库",
+  "group": "医疗与健康",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "医学事务",
+    "注册事务",
+    "研发立项情报",
+    "药物警戒"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/07_医疗与健康/医药与生物科技场景库",
+  "digest": "9ce76319b162b57f3fff769e81665bd2a5d74811d8615cf5dd2e4b95c98d4e6a",
+  "workbench": "工作台.html",
+  "sig": "u0GAqk8NokKpKoveZHiFXVfiRwUAWbJUdtM59fI7OCFRw3QH1mIjRCrgqh6dDNIUhQZ9I7rPYBay8FwymYdwCg"
+}

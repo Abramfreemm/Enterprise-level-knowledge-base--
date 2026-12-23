@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宣称合规逐句核对器 · 宣称合规逐句核对 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../01_演示主站/scenario/SCN-BRAND-BB-03.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_详情页文案_v3.2.xlsx</td><td>11 月 5 日详情页定稿版本，共 18 句对外话术</td><td></td></tr><tr><td>02_直播脚本_v1.4.docx</td><td>双 11 当晚主播话术 v1.4，共 24 句</td><td></td></tr><tr><td>03_功效宣称合规对照表.xlsx</td><td>化妆品广告法 + 功效宣称评价规范（G/T 29680）的宣称-备案对照表</td><td>法规岗 · 季度更新</td></tr><tr><td>04_存量话术库_澄研.xlsx</td><td>澄研过去 24 个月在用的话术库，共 248 句</td><td>品牌市场部 · 历史归档</td></tr><tr><td>05_历史违规处罚案例_澄研及同行.xlsx</td><td>过去 18 个月化妆品行业 3 起典型宣称违规处罚</td><td>法规岗 · 月度维护</td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>待发文案合集（详情页 HTML/口播稿 docx/图文截图）（当天要发的全部对外内容，格式混杂）</li><li>备案功效库（Excel）（全部在售产品的备案功效与依据摘要编号——「能说什么」的法律边界）</li><li>违禁词与历史驳回记录（Excel）（广告法绝对化用语表 + 平台历次驳回与限流记录）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">宣称合规逐句核对器</h1>
+  <div class="meta">BB-03 · 旗舰 · 自述评分 15.0 · 品牌市场与内容</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">产品 SKU</label><input type="text" data-k="product" value="DEMO-SKU-C"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">宣称语句（每行一条）</label><textarea data-k="claims" rows="4" placeholder="演示设定">修复紧致
+补水保湿
+适用敏感肌</textarea><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">备案功效范围</label><input type="text" data-k="filing" value="保湿"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="absolute_scan" checked><span>绝对化用语扫描完成</span></label></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="medical_scan"><span>医疗暗示扫描完成</span></label></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：宣称超出备案范围 = 红；命中绝对化/医疗暗示 = 红；无依据的感官表述 = 黄；其余 = 绿。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 宣称语句抽取 · 把每句对外的话拎出来</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">详情页、口播稿、图文里的功效表述、绝对化用语、医疗暗示逐句编号抽取，一句一行</span></div><div class="item"><span class="k">第2步 备案边界比对 · 逐句对上功效库</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">每句宣称比对对应产品的备案功效：在边界内的标绿、超出的标红并注违反条款；无依据的感官类表述标黄提示</span></div><div class="item"><span class="k">第3步 绝对化与医疗暗示扫描 · 硬红线过一遍</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">「第一、最、顶级」与「治疗、修复、药用」两类词表全量扫描，命中医疗暗示的不允许改写直接标红</span></div><div class="item"><span class="k">第4步 历史驳回比对 · 平台限流记录交叉</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">与历史驳回词库比对，命中高风险表述的附上当时被驳回的记录链接</span></div><div class="item"><span class="k">第5步 核对意见与放行留痕 · 生成逐句意见表</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">绿/黄/红三级意见落在原句，红项给边界内替代表述建议，放行签字栏留空</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">详情页改版、直播脚本送审、达人图文挂车——每天产出对外文案的高峰时段都要过一道宣称核对；漏一道，平台驳回还算小事，举报函才是真的。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>唐山丰南真实处罚：商品参数中功效宣称超出备案（备案仅保湿、宣称修复紧致提亮），成交 4148 单后被认定虚假宣传<div class="hint">依据：唐山丰南案：商品参数中功效宣称超出备案（备案仅保湿、宣称修复紧致提亮），成交 4148 单后被认定虚假宣传立案</div></li><li>「适用敏感性皮肤」一句详情页文案就构成特定功效宣称，须人体功效评价或消费者测试支撑，否则即虚假宣传<div class="hint">依据：六安霍山案：详情页标「适用敏感性皮肤」构成特定功效宣称，无人体功效评价或消费者测试支撑即虚假宣传</div></li><li>微信群转发的话术也算宣传：京山案靠朋友圈与群发内容认定虚假功效宣传，罚 198 万<div class="hint">依据：京山案：微信群与朋友圈转发的祛斑美白抗衰话术被认定虚假功效宣传，罚 198 万元——日常转发的话术也是宣传</div></li><li>虚假广告罚广告费 3-5 倍、费用无法计算时 20 万-100 万元——罚则区间写在那里<div class="hint">依据：广告法第五十五条：虚假广告罚广告费 3-5 倍，费用无法计算时 20 万-100 万元</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>放行签字栏留空，由合规负责人签署（页面原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/claims-check.html" target="_blank">腾讯场景库 · BB-03 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+var CHECKS=[{"key": "absolute_scan", "label": "绝对化用语扫描完成"}, {"key": "medical_scan", "label": "医疗暗示扫描完成"}];
+function run(){
+  var rows=[], go=0, nogo=0;
+  var items = CHECKS;
+  items.forEach(function(f){
+    var ok = val(f.key)===true || val(f.key)==='true';
+    var v = val(f.key);
+    rows.push({cells:[f.label, (typeof v==='boolean'?(v?'已确认':'未确认'):v), ok?'Go':'No-Go'], cls:ok?'green':'red'});
+    if(ok) go++; else nogo++;
+  });
+  var rate = items.length? go/items.length*100:0;
+  LAST = table(['检查项','当前值','判定'],rows)
+    + row('可播项',go,'v-green') + row('不可播项',nogo,'v-red') + row('可播率',pct(rate));
+  $('#result').innerHTML=LAST;
+}
+
+
+function doExport(){
+  var name='SCN-BRAND-BB-03_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

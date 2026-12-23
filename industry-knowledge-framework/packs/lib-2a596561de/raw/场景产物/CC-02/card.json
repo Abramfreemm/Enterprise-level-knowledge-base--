@@ -1,0 +1,23 @@
+{
+  "id": "CC-02",
+  "title": "直播口误纠错与证据包",
+  "role": "cc",
+  "role_name": "内容与合规负责人",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "逐字稿核对",
+    "现场纠错",
+    "回放定位",
+    "三年留存"
+  ],
+  "hook": "标准脚本审核通过 · 真正出风险的是主播临场加的 3 句话和一张旧贴片",
+  "slug": "live-correction-evidence",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

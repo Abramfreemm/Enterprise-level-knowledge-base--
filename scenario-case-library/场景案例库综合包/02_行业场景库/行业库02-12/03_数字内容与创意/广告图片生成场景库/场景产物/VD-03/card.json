@@ -1,0 +1,24 @@
+{
+  "id": "VD-03",
+  "title": "对话式广告图直出（售前概念图）",
+  "role": "vd",
+  "role_name": "视觉制作",
+  "tier": "S标准",
+  "truth": "T1+T2",
+  "score": "12.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "对话式直出",
+    "ImageGen",
+    "文案候选",
+    "售前概念图",
+    "比稿隔离"
+  ],
+  "hook": "客户那句「用 AI 不是几分钟就出图了吗」· 在售前概念图这件事上，答案真的是几分钟 —— 前提是文案、工具、出图在同一条对话里",
+  "slug": "ad-quickgen",
+  "has_case": true,
+  "library": "广告图片生成场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6UwmVsY30xrXGRzCw8CCFI"
+}

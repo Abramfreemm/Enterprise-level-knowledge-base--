@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MFG-02",
+  "title": "PCB 物料多维评价器",
+  "industry": "制造业 / 工业",
+  "customer": "广州视声智能",
+  "customer_industry": "建筑智能化 / PCB 制造 · 北交所 920976",
+  "scene_original": "PCB 物料多维度评价、动态库存与采购联合决策",
+  "value_original": "PCB 单轮评价 2 天→半小时（≈96 倍）；库存决策 3 天→2 小时（≈36 倍）；覆盖上万种材料",
+  "scale_original": "营收 3.02 亿 · 上千种 PCB 物料 · 上万种材料",
+  "quote_original": "「拿到任何事情，任何工作要先让 AI 做，要相信它。」—— 李利苹",
+  "tool_type": "calculator",
+  "tool_logic": "加权总分=价格×0.3+交期×0.2+质量×0.3+供应×0.2；≥80 推荐，60-79 备选，<60 淘汰",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "加权总分",
+    "推荐等级",
+    "分项贡献表"
+  ]
+}

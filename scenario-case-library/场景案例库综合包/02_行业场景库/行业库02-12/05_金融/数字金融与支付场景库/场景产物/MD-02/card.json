@@ -1,0 +1,23 @@
+{
+  "id": "MD-02",
+  "title": "存量商户年检复审 —— 把「知道该做排不进日程」的欠账批量补掉",
+  "role": "md",
+  "role_name": "商户准入与尽调",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "存量重检",
+    "工商变更比对",
+    "经营异常",
+    "批量清单"
+  ],
+  "hook": "新商户天天在进 · 老商户的档案从入网那天起就没人再翻过",
+  "slug": "merchant-annual-review",
+  "has_case": true,
+  "library": "数字金融与支付场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/uqFh3tA2k7P4493D19I1FK"
+}

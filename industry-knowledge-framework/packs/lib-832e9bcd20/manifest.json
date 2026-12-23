@@ -1,0 +1,18 @@
+{
+  "id": "lib-832e9bcd20",
+  "name": "保险场景库",
+  "group": "金融",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "产品与条款",
+    "代理人与销售支持",
+    "核保",
+    "理赔与纠纷应对"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/05_金融/保险场景库",
+  "digest": "b8ed5fff93c8c35153e0b6813abc1724b3675d2ddc31a02cd866001ce7024f7c",
+  "workbench": "工作台.html",
+  "sig": "VNCfLNBlJCwctrmftvas4tTeHgq1YTCZsTg6rlOWHt4WW_T9Tp-iQtqR5lbCT8G9rIvZdBTHwmB_rfwHa54zCQ"
+}

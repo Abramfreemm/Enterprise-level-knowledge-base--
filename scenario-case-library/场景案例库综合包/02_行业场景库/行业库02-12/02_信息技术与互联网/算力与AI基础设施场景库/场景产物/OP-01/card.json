@@ -1,0 +1,23 @@
+{
+  "id": "OP-01",
+  "title": "客户 SLA 月报与赔付预警 —— 月报是续约与赔付的依据，不是形象工程",
+  "role": "op",
+  "role_name": "算力运营与客户服务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "SLA 核算",
+    "赔付预警",
+    "四源凑数",
+    "客户确认"
+  ],
+  "hook": "月报要凑四套系统的数 · 凑完还要跟客户谈「这段算不算免责」",
+  "slug": "sla-monthly-report",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

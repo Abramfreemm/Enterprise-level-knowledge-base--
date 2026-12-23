@@ -1,0 +1,23 @@
+{
+  "id": "YE-03",
+  "title": "良率周报与措施闭环 —— 上周的改善动作，这周良率给不给面子",
+  "role": "ye",
+  "role_name": "良率与测试工程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "措施效果验证",
+    "跨源取数",
+    "客户稽核件",
+    "趋势外推"
+  ],
+  "hook": "周报里措施列得整整齐齐 · 但没有一份周报回答过「上上周那条措施到底有没有用」",
+  "slug": "yield-weekly-review",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "MG-03",
+  "title": "预算编制数据收集",
+  "role": "mg",
+  "role_name": "经营与预算",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "5.0",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "跨部门收表",
+    "口径对齐",
+    "拍脑袋",
+    "动因测算"
+  ],
+  "hook": "预算到最后都是拍脑袋 · 因为各部门交来的表格式五花八门，根本对不齐",
+  "slug": "budget-collection",
+  "has_case": true
+}

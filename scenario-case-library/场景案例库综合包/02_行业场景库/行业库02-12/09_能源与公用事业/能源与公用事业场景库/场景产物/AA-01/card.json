@@ -1,0 +1,23 @@
+{
+  "id": "AA-01",
+  "title": "交接班记录缺项盘点与缺陷单派生",
+  "role": "aa",
+  "role_name": "生产运行值班",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "运行记录",
+    "跨班组交接",
+    "缺陷闭环",
+    "留证"
+  ],
+  "hook": "每个班的记录都写满了 · 但该交的七项内容缺了哪项，从来没人逐项点过",
+  "slug": "handover-gap-check",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

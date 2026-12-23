@@ -1,0 +1,24 @@
+{
+  "id": "AA-02",
+  "title": "剧本红线预审",
+  "role": "aa",
+  "role_name": "剧本开发（编剧与剧本总监）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "红线扫描",
+    "平台审核",
+    "驳回预防",
+    "特定画面",
+    "逐集定位"
+  ],
+  "hook": "剧本第 47 集的问题，平台审核驳回那天才有人发现 · 而驳回意见只有一句「内容不合规」",
+  "slug": "script-redline-precheck",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

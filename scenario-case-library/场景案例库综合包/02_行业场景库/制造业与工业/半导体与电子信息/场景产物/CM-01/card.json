@@ -1,0 +1,23 @@
+{
+  "id": "CM-01",
+  "title": "客户资料完整性预检 —— Gerber/钻孔/叠构/阻抗逐项点名，缺什么当天问",
+  "role": "cam",
+  "role_name": "CAM 工程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.2",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "要素校验",
+    "结构化成文",
+    "EQ 起草",
+    "当日响应"
+  ],
+  "hook": "资料人人都在收 · 但「缺文件」是 CAM hold 的首因，缺的那件永远在客户那边",
+  "slug": "gerber-completeness-check",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

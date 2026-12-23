@@ -1,0 +1,21 @@
+{
+  "id": "UC-01",
+  "title": "RFM 分层与沉睡唤醒名单",
+  "role": "uc",
+  "role_name": "用户与私域运营",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "RFM 分层",
+    "沉睡高价值",
+    "唤醒话术",
+    "名单即资产"
+  ],
+  "hook": "微信里躺着八千个买过的人 · 两千四百个 90 天没动静，他们在通讯录里吃灰",
+  "slug": "rfm-wakeup",
+  "has_case": true
+}

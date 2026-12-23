@@ -1,0 +1,16 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-CROSS-FS-02",
+  "tool": "头程入仓核对与丢件索赔器",
+  "inputs": {
+    "shipment": "DEMO-SHIP-01",
+    "packed": 500,
+    "received": 480,
+    "unit_value": 12
+  },
+  "expected_outputs": [
+    "短少件数",
+    "索赔金额（美元）",
+    "索赔建议"
+  ]
+}

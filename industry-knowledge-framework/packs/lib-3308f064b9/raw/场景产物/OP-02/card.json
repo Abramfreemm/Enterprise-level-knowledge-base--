@@ -1,0 +1,23 @@
+{
+  "id": "OP-02",
+  "title": "版本客服预警联动 —— 海外服先踩的坑，国服上线前就该知道",
+  "role": "op",
+  "role_name": "运营与玩家之声",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "预判式客服",
+    "口径生成",
+    "知识库更新",
+    "版本联动"
+  ],
+  "hook": "大更新当天全公司连夜帮客服回邮件 · 不是客服不努力，是没有任何人在上线前告诉过客服这版改了什么",
+  "slug": "version-support-pre-alert",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RA-02",
+  "title": "竞品注册证监测月报 —— 每月批准公告里筛出本品类与参数重叠",
+  "role": "ra",
+  "role_name": "注册与合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "20.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 1,
+  "tags": [
+    "竞品监测",
+    "定时报告",
+    "公开数据",
+    "参数重叠度"
+  ],
+  "hook": "NMPA 每月的批准公告人人都能看 · 只有极少数企业坚持逐月整理成对比",
+  "slug": "competitor-registration-monitor",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

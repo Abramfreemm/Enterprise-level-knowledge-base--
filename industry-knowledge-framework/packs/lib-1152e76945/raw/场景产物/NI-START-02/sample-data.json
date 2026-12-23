@@ -1,0 +1,12 @@
+{
+  "_note": "虚构案例 · 演示设定。真实试点以客户导出的文件为准。",
+  "tool": "财务对账串联器",
+  "customer": "XXX 液压科技（济南）",
+  "fields": {
+    "orders": 360,
+    "delivered": 344,
+    "invoiced": 582,
+    "received": 546,
+    "gap": 9
+  }
+}

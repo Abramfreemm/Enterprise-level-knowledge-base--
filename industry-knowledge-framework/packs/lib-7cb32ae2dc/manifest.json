@@ -1,0 +1,18 @@
+{
+  "id": "lib-7cb32ae2dc",
+  "name": "直播电商与内容带货",
+  "group": "消费与零售",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "交易履约与经营复盘负责人",
+    "内容与合规负责人",
+    "场次与流量运营负责人",
+    "货品与商务履约负责人"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/直播电商与内容带货",
+  "digest": "2e638a31c7c1e50a72098774c7e90899a17710153d8223d0c3b739e4f5ebef19",
+  "workbench": null,
+  "sig": "KSljha_XHKVJ7bzG47TMrJlBIipHvnS471LbTSuSYdMDPqVa7MAUUD26NDIzRE4CGSCoYiDvnexu0_bmckDxBQ"
+}

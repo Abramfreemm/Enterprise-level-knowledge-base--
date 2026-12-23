@@ -1,0 +1,23 @@
+{
+  "id": "XS-01",
+  "title": "订单履约：发货清单与损耗核对",
+  "role": "xs",
+  "role_name": "销售订单",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "订单履约",
+    "损耗",
+    "发货",
+    "高频"
+  ],
+  "hook": "货发出去了就算履约 · 损耗烂在哪一段从来没人算清过",
+  "slug": "order-fulfill",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

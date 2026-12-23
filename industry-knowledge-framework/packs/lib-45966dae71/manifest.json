@@ -1,0 +1,15 @@
+{
+  "id": "lib-45966dae71",
+  "name": "零售_电商_快消",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 3,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/零售_电商_快消",
+  "digest": "321b695ac2c95380798e4b75a8bc8e37f63614027dd2e8e3e72f4dfd173bc65d",
+  "workbench": null,
+  "sig": "yvDIeiBT52mW1FUsob0NYfNABoo2d6_XfIjVgi-RFi-QVdaJGf188noSDwJ76ysVUUR61gtXUg6KINaT1HSNCQ"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lib-a2cffeea45",
+  "name": "物流快递与供应链场景库",
+  "group": "交通物流与出行",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "仓储履约",
+    "快递网点",
+    "货代关务",
+    "零担干线"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/10_交通物流与出行/物流快递与供应链场景库",
+  "digest": "25e354c0e0985455dc4f7dd99c0586fa6c0f3505ffc40e3cece7f3de3e2d40a6",
+  "workbench": "工作台.html",
+  "sig": "Hupq0DiJAvPRwMWxY4vUZBWuCHMvMufCTBRbFnt9cnUG3g50XI1XX3dfAZk8IfUE1Nfbbui4Dlfr8qQe2lR2AQ"
+}

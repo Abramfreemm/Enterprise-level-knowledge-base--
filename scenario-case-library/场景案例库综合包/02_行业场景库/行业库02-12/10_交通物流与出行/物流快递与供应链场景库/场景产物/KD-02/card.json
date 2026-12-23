@@ -1,0 +1,23 @@
+{
+  "id": "KD-02",
+  "title": "网点经营日报",
+  "role": "kd",
+  "role_name": "快递网点",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "经营日报",
+    "收支台账",
+    "毛利",
+    "签收率"
+  ],
+  "hook": "网点今天赚没赚，老板自己都说不清 · 收支、罚款、毛利散在微信和脑子里",
+  "slug": "outlet-daily-report",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

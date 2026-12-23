@@ -1,0 +1,21 @@
+{
+  "id": "RQ-01",
+  "title": "银行余额调节表自动编制",
+  "role": "rq",
+  "role_name": "资金与收付",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "逐笔勾对",
+    "未达账项",
+    "左右闭合",
+    "内控防线"
+  ],
+  "hook": "制度要求每月做、实际从没做过 · 长期不做等于把 50 万的窟窿藏在未达账项里",
+  "slug": "bank-reconciliation",
+  "has_case": true
+}

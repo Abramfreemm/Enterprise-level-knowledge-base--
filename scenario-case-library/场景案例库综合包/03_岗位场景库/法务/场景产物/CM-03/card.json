@@ -1,0 +1,21 @@
+{
+  "id": "CM-03",
+  "title": "诉讼节点倒计时跟踪",
+  "role": "cm",
+  "role_name": "合规与风险防守",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "上诉期",
+    "送达日锚点",
+    "执行窗口",
+    "节点日历"
+  ],
+  "hook": "一审赢了 33.6 万 · 但判决书哪天送达的记不清了 —— 上诉期、生效日、执行窗口全悬在一个记不准的日期上",
+  "slug": "litigation-deadline-tracker",
+  "has_case": true
+}

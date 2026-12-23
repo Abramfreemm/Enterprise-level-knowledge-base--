@@ -1,0 +1,23 @@
+{
+  "id": "MB-03",
+  "title": "本店社群营销文案",
+  "role": "mb",
+  "role_name": "会员与社群运营（企划/会员运营）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "14.4",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "私有数据生成",
+    "真实钩子",
+    "发送人审",
+    "防打扰"
+  ],
+  "hook": "员工用通用 AI 写的文案很流畅 · 但它不知道今天店里到了什么货、什么在打折",
+  "slug": "community-copy",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

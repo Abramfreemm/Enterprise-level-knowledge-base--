@@ -1,0 +1,21 @@
+{
+  "id": "MT-03",
+  "title": "行政月报与量化口径生成",
+  "role": "mt",
+  "role_name": "会议与文书管理",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "6.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "五表结构",
+    "成果量化",
+    "根因分析",
+    "工作被看见"
+  ],
+  "hook": "做好了没人夸 · 出事了全是锅 —— 月报是行政唯一能让工作被看见的东西",
+  "slug": "admin-monthly-report",
+  "has_case": true
+}

@@ -1,0 +1,21 @@
+{
+  "id": "UC-02",
+  "title": "私域 SOP 执行留痕周报",
+  "role": "uc",
+  "role_name": "用户与私域运营",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "执行率",
+    "谁发谁没发",
+    "逾期升级",
+    "周报形态"
+  ],
+  "hook": "SOP 写在飞书文档里三十七页 · 谁执行了谁没执行，只有天知道",
+  "slug": "sop-traceability",
+  "has_case": true
+}

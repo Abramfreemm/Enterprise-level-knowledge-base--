@@ -1,0 +1,23 @@
+{
+  "id": "AA-01",
+  "title": "成分合规三库查证 —— 三个库查完才算查完一次",
+  "role": "aa",
+  "role_name": "产品法规与标签合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "法规查证",
+    "多源检索",
+    "依据汇编",
+    "红线辅助"
+  ],
+  "hook": "一个原料查三个库才算查完 · 实际上多数品牌只看了供应商给的一页纸",
+  "slug": "ingredient-compliance",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

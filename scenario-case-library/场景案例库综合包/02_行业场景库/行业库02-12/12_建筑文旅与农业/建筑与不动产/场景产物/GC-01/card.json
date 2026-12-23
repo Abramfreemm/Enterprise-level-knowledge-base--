@@ -1,0 +1,23 @@
+{
+  "id": "GC-01",
+  "title": "施工组织设计与危大工程专项方案编制",
+  "role": "gc",
+  "role_name": "工程/现场",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "施工组织设计",
+    "危大工程",
+    "专项方案",
+    "专家论证"
+  ],
+  "hook": "施工组织设计年年抄 · 危大专项方案却常拖到开工前才赶",
+  "slug": "construction-method-statement",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

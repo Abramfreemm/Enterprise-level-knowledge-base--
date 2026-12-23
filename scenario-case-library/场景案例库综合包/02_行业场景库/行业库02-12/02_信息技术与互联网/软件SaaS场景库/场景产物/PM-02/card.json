@@ -1,0 +1,23 @@
+{
+  "id": "PM-02",
+  "title": "基于自有需求库的 PRD 初稿 —— 评审会 3 小时，八成时间耗在信息对齐",
+  "role": "pm",
+  "role_name": "产品管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "PRD 初稿",
+    "知识复用",
+    "评审提效",
+    "结构化生成"
+  ],
+  "hook": "每场需求评审会 3 小时以上，其中八成时间在补背景、对数据、讲竞品 · 决策反而没时间",
+  "slug": "prd-draft-from-own-demand-pool",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

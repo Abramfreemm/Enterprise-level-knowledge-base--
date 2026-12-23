@@ -1,0 +1,23 @@
+{
+  "id": "EC-01",
+  "title": "O2O 商品详情批量生成与合规预审 —— 上新 32 个 SKU，先把词审一遍再上架",
+  "role": "ec",
+  "role_name": "线上运营与内容合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "商详生成",
+    "广告合规",
+    "违禁词",
+    "资质类型"
+  ],
+  "hook": "文案写得越漂亮罚得越重 · 写「降血脂」三个字值一万五",
+  "slug": "o2o-listing-compliance",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

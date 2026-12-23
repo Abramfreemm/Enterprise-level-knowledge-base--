@@ -1,0 +1,21 @@
+{
+  "id": "TX-01",
+  "title": "税收优惠体检与漏享扫描",
+  "role": "tx",
+  "role_name": "税务与合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "优惠对照",
+    "漏享金额",
+    "小微边界",
+    "白捡的钱"
+  ],
+  "hook": "本该少交的税一分没少交 · 五项优惠一项没享，一年白交 83 万",
+  "slug": "tax-benefit-scan",
+  "has_case": true
+}

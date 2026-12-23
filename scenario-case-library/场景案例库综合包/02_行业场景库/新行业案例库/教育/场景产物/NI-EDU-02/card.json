@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-EDU-02",
+  "title": "招投标验标器",
+  "industry": "教育",
+  "customer": "广东轩辕网络",
+  "customer_industry": "AI+产教融合服务商 · 830891",
+  "scene_original": "战略制定与产品创新、招投标分析验标、教育实训（机械臂）",
+  "value_original": "战略设计月→周、招投标 2-3 天→半天（提效约 8 倍）",
+  "scale_original": "120+ 教育 Skill · 1→6 所一下午覆盖",
+  "quote_original": "",
+  "tool_type": "checklist",
+  "tool_logic": "任一选“否”即列为废标风险项；全部“是”给出通过建议，但最终由人签署",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "验标结论",
+    "风险项清单",
+    "签批栏"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "YH-01",
+  "title": "到访不遇与拒检户证据链 —— 贴条留痕、时限核对与依法停气的报备底稿",
+  "role": "yh",
+  "role_name": "营业安检与用户服务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "证据链",
+    "法定时限",
+    "台账汇总",
+    "监管报备"
+  ],
+  "hook": "安检员一半时间吃闭门羹 · 真正的坑是出了事故「该户超期未检」就是公司的直接责任证据",
+  "slug": "missed-visit-evidence-chain",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

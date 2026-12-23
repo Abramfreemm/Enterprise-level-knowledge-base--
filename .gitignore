@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime state & logs
+**/state/
+*.log
+
+# Secrets (demo private key must never be committed)
+.env
+**/admin/keys/admin_private.pem
+
+# Build outputs (client release zip is produced by build_release.py)
+**/dist/

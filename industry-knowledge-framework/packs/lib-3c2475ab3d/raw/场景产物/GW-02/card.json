@@ -1,0 +1,23 @@
+{
+  "id": "GW-02",
+  "title": "竣工验收一户一档核验 —— 12 类归档清单与通气前置条件检查",
+  "role": "gw",
+  "role_name": "管网运行与工程管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "清单核验",
+    "归档完整性",
+    "通气前置",
+    "跨口凑料"
+  ],
+  "hook": "「资料不全不予通气」写在政府文件里 · 缺的偏偏散在市场、工程、监理、客服四个口",
+  "slug": "household-archive-verify",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

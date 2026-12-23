@@ -1,0 +1,23 @@
+{
+  "id": "HW-03",
+  "title": "物料风险周快报 —— 涨价、缺货、停产三类事件，扫一遍 BOM 汇成一张表",
+  "role": "hw",
+  "role_name": "硬件研发与物料工程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨源取数",
+    "风险汇总",
+    "BOM 命中扫描",
+    "管理层快报"
+  ],
+  "hook": "风险消息人人都在传 · 但「这条涨价到底砸在我们哪颗料上」没人逐条对过",
+  "slug": "material-risk-brief",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

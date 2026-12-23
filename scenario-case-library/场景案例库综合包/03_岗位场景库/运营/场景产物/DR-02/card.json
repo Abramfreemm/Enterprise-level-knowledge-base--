@@ -1,0 +1,21 @@
+{
+  "id": "DR-02",
+  "title": "GMV 对账器（82% 告警线）",
+  "role": "dr",
+  "role_name": "经营数据与口径治理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "支付宝对账",
+    "实收验证",
+    "口径拆解",
+    "信任修复"
+  ],
+  "hook": "运营说卖了 92 万 · 财务说到账 71 万 · 两个人拿着各自的表谁也说服不了谁",
+  "slug": "gmv-reconciliation",
+  "has_case": true
+}

@@ -1,0 +1,21 @@
+{
+  "id": "BD-04",
+  "title": "关联方串标风险自查",
+  "role": "bd",
+  "role_name": "投标操作与合规自查",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "关联痕迹",
+    "IP 共现",
+    "编制人信息",
+    "自查留证"
+  ],
+  "hook": "认定串标的依据已经技术化到 IP 共现率 · 而几乎没有企业在投标前自查过",
+  "slug": "bid-collusion-selfcheck",
+  "has_case": true
+}

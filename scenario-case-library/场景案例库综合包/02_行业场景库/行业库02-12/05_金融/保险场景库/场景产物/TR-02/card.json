@@ -1,0 +1,23 @@
+{
+  "id": "TR-02",
+  "title": "话术包合规预审 —— 教唆隐瞒告知的那句话必须死在发布之前",
+  "role": "tr",
+  "role_name": "代理人与销售支持",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "红线检测",
+    "条款锚定",
+    "版本留痕",
+    "处罚防御"
+  ],
+  "hook": "「结节不用告知，两年后都能赔」这句话值多少钱 · 一张罚单 12-27.5 万，一单纠纷 30 万保额",
+  "slug": "pitch-compliance",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

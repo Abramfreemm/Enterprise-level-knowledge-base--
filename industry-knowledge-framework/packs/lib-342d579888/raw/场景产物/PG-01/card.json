@@ -1,0 +1,23 @@
+{
+  "id": "PG-01",
+  "title": "专业认证自评材料引擎 —— 三年试卷、成绩、大纲、教研台账跨部门归集，自评报告七大块逐章出初稿与佐证索引",
+  "role": "pg",
+  "role_name": "评估认证与申报",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.1",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "跨部门归集",
+    "材料链核对",
+    "报告初稿",
+    "佐证索引"
+  ],
+  "hook": "工程认证的实录是「吃住办公室一个月、210 页报告、两尺高佐证材料」 · 认证要的恰恰是前三个场景的日常沉淀",
+  "slug": "accreditation-material-engine",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

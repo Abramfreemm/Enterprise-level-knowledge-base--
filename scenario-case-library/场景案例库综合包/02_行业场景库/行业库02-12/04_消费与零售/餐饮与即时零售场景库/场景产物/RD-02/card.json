@@ -1,0 +1,23 @@
+{
+  "id": "RD-02",
+  "title": "索证索票到期预警",
+  "role": "rd",
+  "role_name": "产品研发与供应链",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.5",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "索证索票",
+    "资质台账",
+    "到期预警",
+    "合规留证"
+  ],
+  "hook": "采购说「这家供应商合作很久了没问题」 · 真被查时，许可证过期半年、检验合格证一张都没有",
+  "slug": "supplier-certificate",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

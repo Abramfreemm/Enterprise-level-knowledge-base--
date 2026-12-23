@@ -1,0 +1,23 @@
+{
+  "id": "DM-02",
+  "title": "判责辅助决策 —— 细则几十条没人背得下，终审永远是人",
+  "role": "dm",
+  "role_name": "客诉与判责",
+  "tier": "S标准",
+  "truth": "T1+T2",
+  "score": "8.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "判责辅助",
+    "证据链",
+    "规则匹配",
+    "人工终审"
+  ],
+  "hook": "美团赔付规范细则数十条（接单 10 分钟内取消赔 50%、以上赔 100%） · Meta 教训：AI 终审 + AI 复审 = 死循环",
+  "slug": "judgment-assist-with-evidence",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

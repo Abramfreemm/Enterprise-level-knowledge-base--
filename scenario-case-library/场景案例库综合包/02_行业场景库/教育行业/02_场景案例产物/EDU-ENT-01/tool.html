@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>续费作战卡：谈钱之前，先把这一个孩子的情况凑齐 · EDU-ENT-01 · 教育行业场景案例</title><style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:9px 14px;font-size:12px;color:#92400E;margin-bottom:14px;line-height:1.7}
+.banner a{float:right;color:#0052D9;font-weight:600;margin-left:14px}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.header h1{font-size:20px;font-weight:600;margin-bottom:4px}
+.header .meta{font-size:12px;opacity:.9}
+.card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.card h2{font-size:15px;color:#0052D9;margin-bottom:12px;font-weight:600}
+.card h2 .n{display:inline-block;background:#0052D9;color:#fff;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;font-size:12px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.f label{font-size:12px;color:#4E5969;display:block;margin-bottom:4px}
+.f input,.f select{width:100%;padding:8px 10px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;color:#1D2129;background:#fff}
+.actions{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:#0052D9;color:#fff;border:none;border-radius:7px;padding:9px 18px;font-size:13px;cursor:pointer}
+.btn.g{background:#fff;color:#0052D9;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border:1px solid #D6E4FF;border-radius:8px;padding:16px;font-size:13px;min-height:60px;line-height:1.9}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}
+.result th,.result td{border:1px solid #D6E4FF;padding:6px 8px;text-align:left}
+.result th{background:#E8F0FE;color:#003CAB}
+.hint{font-size:12px;color:#4E5969;margin-top:10px;line-height:1.8}
+.item{padding:9px 0;border-bottom:1px solid #D6E4FF;font-size:13px}
+.item:last-child{border-bottom:none}
+.item .k{color:#0052D9;font-weight:600}
+.item .v{color:#4E5969;font-size:12px;margin-left:8px}
+.src{font-size:12px;color:#4E5969;line-height:1.9}
+.src a{color:#0052D9}
+.warn{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;font-size:12px;color:#92400E;line-height:1.8}
+.good{background:#E8F0FE;border-left:3px solid #0052D9;padding:12px 14px;font-size:12px;color:#003CAB;line-height:1.8}
+ul{padding-left:20px;font-size:13px;line-height:2}
+@media(max-width:640px){.wrap{padding:12px}.banner a{float:none;display:block;margin:6px 0 0}}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>来源场景：</b>WorkBuddy 教育企业场景库 DD-01（链接内）+ 行业续费漏斗数据。<b>我方设计 · 非原文：</b>判定逻辑与工具实现。演示数据均为虚构设定。
+<a href="../index.html">← 返回场景库</a></div>
+<div class="header"><h1>续费作战卡：谈钱之前，先把这一个孩子的情况凑齐</h1>
+<div class="meta">EDU-ENT-01 · 班主任 / 学管 · 教育企业 · 中小机构（素质/职教） · decision</div></div>
+<div class="card" style="border:2px solid #0052D9">
+<h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+<div class="grid"><div class="f"><label>学员数</label><input data-k="n" data-t="number" data-d="6" value="6"></div>
+<div class="f"><label>平均课时进度(%)</label><input data-k="prog" data-t="number" data-d="55" value="55"></div>
+<div class="f"><label>剩余课时</label><input data-k="left" data-t="number" data-d="8" value="8"></div>
+<div class="f"><label>距上次沟通(天)</label><input data-k="gap" data-t="number" data-d="21" value="21"></div>
+<div class="f"><label>未兑现承诺数</label><input data-k="promise" data-t="number" data-d="1" value="1"></div></div>
+<div class="actions"><button class="btn" onclick="run()">开始计算 / 判定</button><button class="btn g" onclick="resetAll()">重置</button><button class="btn g" onclick="exportCSV()">导出 CSV</button></div>
+</div>
+<div class="card"><h2><span class="n">2</span>输出结果</h2><div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+<div class="hint">判定逻辑（我方设计 · 非原文）：见本页脚本 calc() 函数；所有计算在浏览器本地完成，不上传任何数据。</div></div>
+<div class="card"><h2><span class="n">3</span>真实业务场景与价值</h2>
+<div class="src"><b>角色：</b>班主任 / 学管　|　<b>行业：</b>教育企业 · 中小机构（素质/职教）<br>
+<b>触发：</b>月底续费窗口期，班主任拿到 23 人到期名单，两周内逐个约谈；校长晨会每天问进度，谈崩一单要复盘「为什么没提前发现」——而「提前发现」需要的五类数据分散在五个人手里。<br><b>痛点：</b>课时台账在教务、签到表是纸质照片、沟通记录在顾问个人微信、课堂记录在老师脑子里、缴费在财务 Excel——没人说得清哪个学员快流失了。<br>
+<b>价值：</b>100 个到期学员仅 32 个被真正提醒到；群发续费率&lt;1%，1对1外呼 30%-45%（厂商口径，打折看）<br><b>规模：</b>到期学员名单 20-30 人/月，五类数据分散在五个人手里</div>
+<div class="src" style="margin-top:10px">来源：<a href="https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2" target="_blank">WorkBuddy 教育企业场景库 DD-01（链接内）+ 行业续费漏斗数据</a></div></div>
+<div class="card"><h2><span class="n">4</span>输入项说明（我方设计 · 非原文）</h2><div class="item"><span class="k">学员数</span><span class="v">键：n · 演示值 6 · 到期名单人数</span></div>
+<div class="item"><span class="k">平均课时进度(%)</span><span class="v">键：prog · 演示值 55 · 已消/总课时，60% 为预警线</span></div>
+<div class="item"><span class="k">剩余课时</span><span class="v">键：left · 演示值 8 · 低于阈值触发红色</span></div>
+<div class="item"><span class="k">距上次沟通(天)</span><span class="v">键：gap · 演示值 21 · 超过阈值升级风险</span></div>
+<div class="item"><span class="k">未兑现承诺数</span><span class="v">键：promise · 演示值 1 · 谈钱前必须先对账</span></div></div>
+<div class="card"><h2><span class="n">5</span>星标素材</h2><div class="good">家长沟通记录（个人微信导出，脱敏）——平时从没人把它当台账看，却是最值钱的承诺打捞现场。</div></div>
+<div class="card"><h2><span class="n">6</span>正式件产出与成效</h2>
+<b>正式件产出：</b><ul><li>续费作战卡（每生一页）</li><li>课时账差异清单</li><li>续费触达排期表</li></ul><b>成效（来源口径）：</b><ul><li>续费谈话从「凭印象」变成「每生一页」，校长晨会上「为什么没提前发现」有了答案</li><li>课时差异在谈钱之前暴露，退费纠纷的引信被提前拆掉</li><li>触达排期按 60% 进度线而非到期日排——该谈的时候谈</li></ul>
+<div class="warn" style="margin-top:12px"><b>人机边界：</b>AI 做：五源数据折算、风险分级、排期生成、差异标注与出处；人决定：定价、折扣、对外承诺、是否上报。正式件签批栏留空，由班主任与校长签署。<br><b>场景红线：</b>推荐方案栏留空（涉及定价与担责，由班主任与校长定）；课时账有差异的学员先对账再谈钱，硬性拦截报价；对外承诺只建议不执行，兑现走校长审批。</div></div>
+</div><script>
+var ID='EDU-ENT-01';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fmt(t,v){if(t==='number'){var n=Number(v);return isNaN(n)?'—':(Math.round(n*100)/100).toLocaleString('zh-CN')}return esc(v)}
+function table(headers,rows){var h='<table><thead><tr>';headers.forEach(function(x){h+='<th>'+esc(x)+'</th>'});h+='</tr></thead><tbody>';rows.forEach(function(r){h+='<tr>';r.forEach(function(c){h+='<td>'+esc(c)+'</td>'});h+='</tr>'});return h+'</tbody></table>'}
+function exportCSV(){var lines=LAST.split('\n').filter(Boolean);var s='\ufeff'+['结果'].join(',')+'\n';lines.forEach(function(l){s+='"'+l.replace(/<[^>]+>/g,'').replace(/"/g,'""')+'"\n'});var b=new Blob([s],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=ID+'_结果.csv';a.click()}
+function resetAll(){$$('.f input').forEach(function(e){e.value=e.dataset.d});$('#result').innerHTML='填写输入项后点击「开始计算 / 判定」';LAST=''}
+function run(){var V={};$$('[data-k]').forEach(function(e){var v=e.value;V[e.dataset.k]=(e.dataset.t==='number')?parseFloat(v)||0:v});var o=calc(V);$('#result').innerHTML=o.html;LAST=o.text}
+var LAST='';
+
+
+function calc(V){
+  var prog=V.prog||0, left=V.left||0, gap=V.gap||0, promise=V.promise||0, n=V.n||1;
+  var level = (prog>=60 && left<=4) ? '红色·紧急' : (gap>14 || promise>0 || left<=8) ? '黄色·重点' : '绿色·常规';
+  var block = (promise>0) ? '有未兑现承诺 → 先对账，禁止报价' : (prog<60 ? '进度未到 60%，按节奏先聊过程' : '可进入续费谈话');
+  var pri = Math.round(gap*1.5 + (100-prog)*0.6 + promise*10 + (left<=4?15:0));
+  var wave = prog<40 ? '第1-2周：聊进度与习惯' : prog<60 ? '第2-3周：聊效果与变化' : prog<80 ? '第3-4周：聊机会与规划' : '本周：直接谈续费';
+  var h='<b>判定结论：</b>'+level+'<br>'+table(['判定项','结果'],[
+    ['风险等级',level],['课时进度',prog+'%（60% 预警线）'],['剩余课时',left+' 节'],
+    ['距上次沟通',gap+' 天（>14 天升级）'],['未兑现承诺',promise+' 项'],
+    ['触达优先级分',pri+' 分（越高越急）'],['报价前置校验',block]
+  ]);
+  h+='<p style="margin-top:10px"><b>建议触达节奏：</b>'+wave+'</p>';
+  h+='<p style="color:#92400E;font-size:12px">签批栏（留空）：班主任 ______ 校长 ______ 日期 ______</p>';
+  return {html:h,text:level+' 优先级'+pri};
+}
+run();</script></body></html>

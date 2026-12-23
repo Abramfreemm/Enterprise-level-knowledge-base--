@@ -1,0 +1,23 @@
+{
+  "id": "YE-01",
+  "title": "CP/FT 良率日报 —— 与自家历史基线对比，异常 bin 当天点名",
+  "role": "ye",
+  "role_name": "良率与测试工程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "非结构化读取",
+    "基线对比",
+    "bin 帕累托"
+  ],
+  "hook": "日报天天都在出 · 但从来只报今天的数，没人对得上三周前的自己",
+  "slug": "yield-daily-report",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

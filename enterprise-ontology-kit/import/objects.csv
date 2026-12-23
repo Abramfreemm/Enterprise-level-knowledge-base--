@@ -1,0 +1,5 @@
+type,id,name,properties
+Department,D99,示例部门,"{""costCenter"":""CC-DEMO"",""description"":""导入模板示例部门""}"
+Employee,E99,示例员工,"{""title"":""业务分析师"",""deptId"":""D99"",""email"":""demo@example.com""}"
+Supplier,S99,示例供应商,"{""status"":""active"",""riskLevel"":""low"",""contactName"":""示例联系人""}"
+Material,M99,示例物料,"{""unit"":""件"",""stockQty"":100,""safetyStock"":80,""leadTimeDays"":20,""ownerId"":""E99""}"

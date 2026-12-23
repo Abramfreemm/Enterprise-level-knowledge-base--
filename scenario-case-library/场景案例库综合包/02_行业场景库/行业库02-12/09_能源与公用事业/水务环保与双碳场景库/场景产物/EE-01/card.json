@@ -1,0 +1,23 @@
+{
+  "id": "EE-01",
+  "title": "环保招标与商机监控简报 —— 盯标、筛资质、评匹配，一条不漏",
+  "role": "ee",
+  "role_name": "环保工程与管家服务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "14.4",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "商机监控",
+    "资质匹配",
+    "盯标",
+    "滚动简报"
+  ],
+  "hook": "标讯每天在网上挂着 · 但没有专职盯标的人——漏一条，就是漏掉一个七位数的年度合同",
+  "slug": "tender-radar",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

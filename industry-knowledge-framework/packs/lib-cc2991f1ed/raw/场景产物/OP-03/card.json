@@ -1,0 +1,23 @@
+{
+  "id": "OP-03",
+  "title": "客户工单回复与进度通知 —— 客户半夜问「机器怎么了」，值班的人不该一个人扛",
+  "role": "op",
+  "role_name": "算力运营与客户服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.2",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "工单结构化",
+    "进度通知",
+    "承诺口径",
+    "留痕归档"
+  ],
+  "hook": "客户问的是「我的任务怎么了」· 值班工程师手上是一堆看不懂彼此的监控截图",
+  "slug": "customer-ticket-reply",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

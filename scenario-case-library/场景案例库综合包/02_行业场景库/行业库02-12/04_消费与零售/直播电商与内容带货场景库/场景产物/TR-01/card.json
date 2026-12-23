@@ -1,0 +1,23 @@
+{
+  "id": "TR-01",
+  "title": "退款原因与主播承诺归因",
+  "role": "tr",
+  "role_name": "交易履约与经营复盘负责人",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "退款聚类",
+    "逐字稿关联",
+    "证据链",
+    "止损清单"
+  ],
+  "hook": "平台把 126 笔退款归成质量与不喜欢 · 逐字稿显示其中 43 笔集中在同一句承诺之后",
+  "slug": "refund-promise-trace",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ST-01",
+  "title": "门店经营日报与晨会一页纸",
+  "role": "st",
+  "role_name": "门店经营（店长）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "归因叙述",
+    "动作建议",
+    "日报格式"
+  ],
+  "hook": "POS 系统里什么数都有 · 但店长每天早上还是对着屏幕发呆十五分钟不知道明天进什么货",
+  "slug": "store-daily-report",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

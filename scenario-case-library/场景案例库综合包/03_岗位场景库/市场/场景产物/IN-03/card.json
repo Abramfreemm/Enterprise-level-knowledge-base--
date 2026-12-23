@@ -1,0 +1,21 @@
+{
+  "id": "IN-03",
+  "title": "竞品分析报告（突击版）",
+  "role": "in",
+  "role_name": "情报与汇报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "2 小时限时",
+    "带来源初稿",
+    "SWOT",
+    "突击任务"
+  ],
+  "hook": "沈总晚上 9 点发消息：「明天见华数的人，你 2 小时内给我一份竞品分析」· 方蕾手里只有几张截图",
+  "slug": "competitor-deepdive",
+  "has_case": true
+}

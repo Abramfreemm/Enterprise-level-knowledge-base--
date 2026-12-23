@@ -1,0 +1,23 @@
+{
+  "id": "CM-01",
+  "title": "开播前内容合规预审与违规话术拦截 —— 该拦的在开播前拦完，留痕即免责",
+  "role": "cm",
+  "role_name": "内容合规与风控（守门侧）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "合规预审",
+    "违禁词拦截",
+    "功效边界",
+    "处罚梯度"
+  ],
+  "hook": "主播说错一句「全网最低」罚单上限 100 万 · 运营就坐在旁边，手里没有任何工具",
+  "slug": "pre-air-compliance",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

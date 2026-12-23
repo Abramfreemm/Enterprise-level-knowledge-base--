@@ -1,0 +1,18 @@
+{
+  "id": "lib-f756ab2eab",
+  "name": "能源与公用事业场景库",
+  "group": "能源与公用事业",
+  "version": "1.0.0",
+  "sceneCount": 10,
+  "roles": [
+    "检修与设备管理",
+    "生产运行值班",
+    "管网运行与安检",
+    "营业客服与合规申报"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/09_能源与公用事业/能源与公用事业场景库",
+  "digest": "6ea5c3a73cff346a9fd93270853a947343c63cadb4470ddada9fde5634a5f362",
+  "workbench": "工作台.html",
+  "sig": "YipQIaU-TlPeHXh05ITuMTusAlERz7uIvuYVC20YQtIVuFnAlMEDXxg7fuOUBhs3_HAQJo7HXwzfAyRdy9vVBw"
+}

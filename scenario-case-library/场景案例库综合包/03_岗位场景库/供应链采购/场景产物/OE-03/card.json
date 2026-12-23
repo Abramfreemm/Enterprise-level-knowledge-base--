@@ -1,0 +1,21 @@
+{
+  "id": "OE-03",
+  "title": "采购订单跟踪表自动更新",
+  "role": "oe",
+  "role_name": "订单执行与跟单",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "状态列刷新",
+    "微信提取",
+    "保留原文件",
+    "交互成本归零"
+  ],
+  "hook": "ERP 里改一条订单要十分钟 · Excel 加微信批量处理五十条只要二十分钟 —— 然后状态列三个月没更新过",
+  "slug": "po-tracking-update",
+  "has_case": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AA-02",
+  "title": "试听课定制备课 —— 同一节体验课，对不同孩子用不同上法",
+  "role": "aa",
+  "role_name": "教研与课程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "试听转化",
+    "个性化生成",
+    "教研复用",
+    "分层预案"
+  ],
+  "hook": "试听是整个招生漏斗里最贵的一环 · 大多数机构对所有孩子上同一节模板课",
+  "slug": "trial-lesson-prep",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

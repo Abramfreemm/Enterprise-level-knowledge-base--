@@ -1,0 +1,15 @@
+{
+  "id": "lib-cae55b7265",
+  "name": "政务_公共_港航",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 3,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/政务_公共_港航",
+  "digest": "fe2dfceed3b9e7be94deebd906548f091ba5c69da93e721cd7715314bcaa79ff",
+  "workbench": null,
+  "sig": "cqXPlvLk9J1ah7Gl_2Tjr98SZOfsdSmmEVzTpazHC2b4rLmCPOcMJ6HKoRQ6bPvlc_m795InRqrlAPbN70SqCg"
+}

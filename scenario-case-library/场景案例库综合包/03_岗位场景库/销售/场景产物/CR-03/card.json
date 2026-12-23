@@ -1,0 +1,21 @@
+{
+  "id": "CR-03",
+  "title": "客户对账差异逐笔排查",
+  "role": "cr",
+  "role_name": "回款、额度与应收风险",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "逐笔归因",
+    "口径差异",
+    "退货折让",
+    "对账确认"
+  ],
+  "hook": "客户对账单跟我方台账差 17 万 · 两边都说自己的账没错",
+  "slug": "ar-reconciliation-gap",
+  "has_case": true
+}

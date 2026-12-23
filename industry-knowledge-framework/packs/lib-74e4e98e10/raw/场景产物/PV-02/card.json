@@ -1,0 +1,23 @@
+{
+  "id": "PV-02",
+  "title": "文献个例挖掘与分诊底稿",
+  "role": "pv",
+  "role_name": "药物警戒",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "文献监测",
+    "个例识别",
+    "分诊底稿",
+    "检索连续性"
+  ],
+  "hook": "每周检索都在做 · 命中里哪些是「本持有人产品的个例」这一步从来没轻松过",
+  "slug": "lit-case-mining",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

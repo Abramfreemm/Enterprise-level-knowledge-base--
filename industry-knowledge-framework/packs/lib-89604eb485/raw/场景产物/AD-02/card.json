@@ -1,0 +1,23 @@
+{
+  "id": "AD-02",
+  "title": "TikTok 素材衰退预警与上新排期",
+  "role": "ad",
+  "role_name": "流量与广告投放",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "素材衰退",
+    "前置指标",
+    "上新排期",
+    "创意疲劳"
+  ],
+  "hook": "ROAS 昨天还好好的 · 今天跳崖，回头一看素材已经连播了七天",
+  "slug": "tiktok-creative-fatigue",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

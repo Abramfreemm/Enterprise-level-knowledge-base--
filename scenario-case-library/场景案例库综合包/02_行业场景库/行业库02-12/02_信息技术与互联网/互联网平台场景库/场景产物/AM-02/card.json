@@ -1,0 +1,23 @@
+{
+  "id": "AM-02",
+  "title": "证照临期三级复审工单 —— 「忙、烦、忘了」占监管查处的六成",
+  "role": "am",
+  "role_name": "商家准入与资质合规",
+  "tier": "S标准",
+  "truth": "T1+T2",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "效期治理",
+    "工单分级",
+    "监管应对",
+    "台账自动化"
+  ],
+  "hook": "新疆某平台两家店「许可证均已过期仍在公示营业」被查 · 证照过期当天限售、次日流量掉 60%",
+  "slug": "credential-expiry-recheck-orders",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

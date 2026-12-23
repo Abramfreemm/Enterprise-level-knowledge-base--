@@ -1,0 +1,21 @@
+{
+  "id": "DR-04",
+  "title": "大促复盘报告（补断链版）",
+  "role": "dr",
+  "role_name": "经营数据与口径治理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "目标 vs 实际",
+    "归因链",
+    "行动清单",
+    "退款结构"
+  ],
+  "hook": "818 大促 GMV 超了目标 15% · 退款潮 12 天后才来，复盘会开成了庆功会",
+  "slug": "campaign-review",
+  "has_case": true
+}

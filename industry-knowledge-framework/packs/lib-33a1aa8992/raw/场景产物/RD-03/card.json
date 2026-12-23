@@ -1,0 +1,23 @@
+{
+  "id": "RD-03",
+  "title": "可溯源研究底稿 —— 每个数字带出处的初稿，不是成品研报",
+  "role": "rd",
+  "role_name": "研究与信息岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "可溯源",
+    "数据出处",
+    "预测留档",
+    "RAG"
+  ],
+  "hook": "通用大模型写研报很快 · 财通用它写的研报被监管点名的速度也很快",
+  "slug": "traceable-research-draft",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

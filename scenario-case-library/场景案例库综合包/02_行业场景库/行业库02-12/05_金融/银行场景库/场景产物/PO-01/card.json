@@ -1,0 +1,22 @@
+{
+  "id": "PO-01",
+  "title": "批复条件落实核查 —— 已落实/形式资料/缺实质证据，三色核到底",
+  "role": "po",
+  "role_name": "放款与贷后管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2.5,
+  "tags": [
+    "条款拆解",
+    "凭证比对",
+    "放款闸门"
+  ],
+  "hook": "批复条件全部打勾完成 · 不等于条件全部落实完成",
+  "slug": "condition-fulfillment-check",
+  "has_case": true,
+  "library": "银行场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZmFMYgh6tOecWzRaXE48qZ"
+}

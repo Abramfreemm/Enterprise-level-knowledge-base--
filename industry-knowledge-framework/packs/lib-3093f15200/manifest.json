@@ -1,0 +1,18 @@
+{
+  "id": "lib-3093f15200",
+  "name": "建筑与不动产",
+  "group": "建筑文旅与农业",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "工程/现场",
+    "招投标/商务",
+    "证照/合规",
+    "造价/成本"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/12_建筑文旅与农业/建筑与不动产",
+  "digest": "0d06d1b5e8facb992b5615d595a9c754728744c36b9ec1085cd5be92310231c3",
+  "workbench": "工作台.html",
+  "sig": "S8O64gtMm3QzQhAh1fWFR-_P_Wu3XHGMds5TEa5h0M5zq0Tudfjfl-_wly21jKqSs2Wrzzmvptln5fGg6AKGAg"
+}

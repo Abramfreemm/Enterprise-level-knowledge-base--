@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MED-01",
+  "title": "检验报告结构化器",
+  "industry": "医药健康",
+  "customer": "金域医学",
+  "customer_industry": "医药检验",
+  "scene_original": "检验报告结构化",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "diagnostic",
+  "tool_logic": "危急值>0 立即标记优先；缺项>0 列为待补；输出结构化字段清单",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "危急值提示",
+    "结构化字段",
+    "待补项"
+  ]
+}

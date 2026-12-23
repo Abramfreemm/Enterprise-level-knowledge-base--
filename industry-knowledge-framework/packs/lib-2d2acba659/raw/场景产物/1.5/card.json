@@ -1,0 +1,24 @@
+{
+  "id": "1.5",
+  "title": "合同条款确认",
+  "role": "discrete",
+  "role_name": "销售/商务（销售）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "无模板也能比",
+    "13 条通用红线",
+    "历史合同做基线",
+    "建议修改文本",
+    "不构成法律意见"
+  ],
+  "hook": "合同看着都是常规条款 · 四处埋着真金白银",
+  "slug": "1.5-contract-review",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

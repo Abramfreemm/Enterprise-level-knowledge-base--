@@ -1,0 +1,37 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  ontology-kit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: enterprise-ontology-kit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Smoke tests (stdlib only)
+        run: python -m unittest discover -s tests -v
+
+  industry-knowledge-framework:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: industry-knowledge-framework
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependency
+        run: pip install cryptography
+      - name: Unit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+      # live_check.py 依赖未提交的演示私钥 admin/keys/admin_private.pem，
+      # 在 CI 中不运行；本地有演示密钥时可执行 python tests/live_check.py。

@@ -1,0 +1,18 @@
+{
+  "id": "lib-e55afe13b5",
+  "name": "时尚服饰场景库",
+  "group": "消费与零售",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "商品企划与买手",
+    "生产跟单",
+    "电商运营",
+    "零售督导"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/04_消费与零售/时尚服饰场景库",
+  "digest": "000d20037b2333bdb85aacff14fbcb76fef06c223357ae4ee3cef772127e403a",
+  "workbench": "工作台.html",
+  "sig": "EtxJNPo--RNTwk02IxvLPjdK7UhGY9dqO9vYRK8jIoSaVXfhrpc1vLSonqp9QHOkjIjZEhVcUng1dm-vUGgtCg"
+}

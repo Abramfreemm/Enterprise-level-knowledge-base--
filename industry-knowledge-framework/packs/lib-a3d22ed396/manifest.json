@@ -1,0 +1,18 @@
+{
+  "id": "lib-a3d22ed396",
+  "name": "汽车流通与出行服务场景库",
+  "group": "交通物流与出行",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "售后服务",
+    "经营与库存",
+    "网销获客",
+    "销售成交"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/10_交通物流与出行/汽车流通与出行服务场景库",
+  "digest": "ec7a3380300e102dab947d87cbdefe83a5d789f6f0888223bff0677fc67777b7",
+  "workbench": "工作台.html",
+  "sig": "QHqwI7nNih8ZIXTGh4okkjciMTAoO-OIv9FuBWcd0CsnQ_9XmkIpWsh0lG_0uqvLOtsbof_5Os9-yekwAWB0Aw"
+}

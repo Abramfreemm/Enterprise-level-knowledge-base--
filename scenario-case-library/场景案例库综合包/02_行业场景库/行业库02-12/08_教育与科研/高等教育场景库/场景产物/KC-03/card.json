@@ -1,0 +1,22 @@
+{
+  "id": "KC-03",
+  "title": "学生评教开放意见归纳 —— 412 条没人读完的评语，按主题聚类，再和试卷达成度对一次",
+  "role": "kc",
+  "role_name": "课堂质量与建设",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.2",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "文本聚类",
+    "三角互证",
+    "反馈闭环"
+  ],
+  "hook": "每学期数千条评教开放意见 · 生成报告后躺在教务处导出文件里没人读",
+  "slug": "student-feedback-synthesis",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

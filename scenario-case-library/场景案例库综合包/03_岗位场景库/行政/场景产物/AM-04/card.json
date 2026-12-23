@@ -1,0 +1,21 @@
+{
+  "id": "AM-04",
+  "title": "续租与换租决策包",
+  "role": "am",
+  "role_name": "资产与空间管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "条款体检",
+    "三年全成本",
+    "让步优先级",
+    "议价窗口"
+  ],
+  "hook": "租金看着降了 · 但把装修摊销、复原义务、空调加班费算进去，可能比现在更贵",
+  "slug": "lease-decision-pack",
+  "has_case": true
+}

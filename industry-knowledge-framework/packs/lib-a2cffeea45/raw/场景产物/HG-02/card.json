@@ -1,0 +1,23 @@
+{
+  "id": "HG-02",
+  "title": "申报前差错拦截与 HS 归类建议",
+  "role": "hg",
+  "role_name": "货代关务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "申报预审",
+    "差错拦截",
+    "HS归类",
+    "罚款预警"
+  ],
+  "hook": "一个 HS 码错一位，税率天差地别 · AI 直接归类只有三成多对，必须人终审",
+  "slug": "customs-precheck-hs",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

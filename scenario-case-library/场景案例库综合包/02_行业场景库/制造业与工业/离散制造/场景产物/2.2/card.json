@@ -1,0 +1,24 @@
+{
+  "id": "2.2",
+  "title": "异常分级与升级归口",
+  "role": "discrete",
+  "role_name": "经营管理（经营）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "三入口一套引擎",
+    "P1/P2/P3 三级",
+    "重复性反向检索",
+    "归口建议 + 排除理由",
+    "可贴群协调稿"
+  ],
+  "hook": "群里六条异常都说很急 · 真正该找老板的只有三条",
+  "slug": "2.2-incident-triage",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

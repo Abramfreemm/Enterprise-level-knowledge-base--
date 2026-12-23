@@ -1,0 +1,23 @@
+{
+  "id": "PM-01",
+  "title": "投诉与疑似不良事件初筛 —— 微信里的原话变成台账里批号齐全的记录",
+  "role": "pm",
+  "role_name": "上市后监测与售后",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "不良事件",
+    "时限管理",
+    "引用式输出",
+    "红线切口"
+  ],
+  "hook": "投诉里明明写着患者受了伤 · 台账里记的还是「售后服务问题」",
+  "slug": "complaint-adverse-event-screening",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

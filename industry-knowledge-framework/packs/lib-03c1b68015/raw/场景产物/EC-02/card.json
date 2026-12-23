@@ -1,0 +1,23 @@
+{
+  "id": "EC-02",
+  "title": "平台差评回复与归因周报 —— 每周 47 条差评，回复之外更要归因",
+  "role": "ec",
+  "role_name": "线上运营与内容合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "19.2",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "差评回复",
+    "归因分析",
+    "平台处罚",
+    "服务改进"
+  ],
+  "hook": "差评回复写满了「给您带来不便深表歉意」 · 下周同样的差评再来一遍",
+  "slug": "review-reply-weekly-report",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

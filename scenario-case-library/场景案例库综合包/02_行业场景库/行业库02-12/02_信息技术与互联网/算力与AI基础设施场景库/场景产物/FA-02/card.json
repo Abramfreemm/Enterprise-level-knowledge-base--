@@ -1,0 +1,23 @@
+{
+  "id": "FA-02",
+  "title": "值班交接班日志 —— 夜班 3 点处理的事，不该在交接本上只剩一行字",
+  "role": "fa",
+  "role_name": "机房值守运维（动环与基础设施）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.0",
+  "pain_v": 3,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "流水汇总",
+    "未闭环追踪",
+    "责任留痕",
+    "双签归档"
+  ],
+  "hook": "交接班记录本平时没人翻 · 出了事故追责时所有人都想翻它",
+  "slug": "shift-handover-log",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

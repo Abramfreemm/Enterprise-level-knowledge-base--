@@ -1,0 +1,22 @@
+{
+  "id": "PG-02",
+  "title": "一流课程申报附件清单核对 —— 十项附件各有不同的盖章方与签字方，缺哪项、找谁盖、什么时候截止，逐项对",
+  "role": "pg",
+  "role_name": "评估认证与申报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "清单核对",
+    "签批链",
+    "申报材料"
+  ],
+  "hook": "申报书正文明写两小时能写完 · 真正压垮人的是十项附件——每项一个不同的盖章方",
+  "slug": "firstclass-course-attachment-check",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "CH-01",
+  "title": "经销商返利兑现核对",
+  "role": "ch",
+  "role_name": "渠道政策与返利核算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "政策口径",
+    "达成率",
+    "扣款依据",
+    "争议敞口"
+  ],
+  "hook": "返利纠纷的争点全部是账对不上 · 不是算不对",
+  "slug": "rebate-reconciliation",
+  "has_case": true
+}

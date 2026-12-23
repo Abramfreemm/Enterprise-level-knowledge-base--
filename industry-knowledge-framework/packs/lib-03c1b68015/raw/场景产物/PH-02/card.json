@@ -1,0 +1,23 @@
+{
+  "id": "PH-02",
+  "title": "慢病会员复购提醒 —— 降压药 28 天一盒，第 25 天该有人记得",
+  "role": "ph",
+  "role_name": "药学服务与质量合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "17.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "慢病管理",
+    "用药周期",
+    "分层触达",
+    "会员激活"
+  ],
+  "hook": "会员系统里躺着四万个会员 · 七成是从来不会来的那种",
+  "slug": "chronic-member-repurchase",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

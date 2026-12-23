@@ -1,0 +1,23 @@
+{
+  "id": "BA-01",
+  "title": "治安与刑事案件执法文书初稿 —— 用本局三年同类案件的口径，出一份能过法制审核的呈请报告",
+  "role": "ba",
+  "role_name": "调查取证与文书制作",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "文书初稿",
+    "法条校验",
+    "裁量对照",
+    "本地样本"
+  ],
+  "hook": "办案最累的不是审讯是材料 · 一个错字重做一份文书，几个小时就没了",
+  "slug": "case-document-draft",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

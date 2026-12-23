@@ -1,0 +1,23 @@
+{
+  "id": "RA-03",
+  "title": "证照到期与影响链预警 —— 不是日历提醒，是「这张证到期会拖垮什么」",
+  "role": "ra",
+  "role_name": "注册与合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "16.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "证照台账",
+    "影响链分析",
+    "期限倒计时",
+    "联动预警"
+  ],
+  "hook": "纯到期提醒日历不值钱 · 值钱的是这张证连着哪些投标和批次",
+  "slug": "license-expiry-impact-chain",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

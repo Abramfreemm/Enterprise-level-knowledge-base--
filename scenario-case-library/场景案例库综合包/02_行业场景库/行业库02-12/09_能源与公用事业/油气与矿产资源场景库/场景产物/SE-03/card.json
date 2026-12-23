@@ -1,0 +1,23 @@
+{
+  "id": "SE-03",
+  "title": "隐患台账屡改屡犯分析 —— 同一地点同一隐患第四次整改，销号记录每次都写「已闭环」",
+  "role": "se",
+  "role_name": "安全与环保管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "历史分析",
+    "聚类识别",
+    "根因初判",
+    "台账稽核"
+  ],
+  "hook": "隐患台账整改完成率 98% · 中段运输巷的电缆护罩三年修了四次，每次都验收销号",
+  "slug": "recurring-hazard-analysis",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

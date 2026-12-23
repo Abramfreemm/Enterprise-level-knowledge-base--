@@ -1,0 +1,24 @@
+{
+  "id": "AE-01",
+  "title": "Brief 结构化与创意需求单生成",
+  "role": "ae",
+  "role_name": "客户统筹",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "语音brief",
+    "需求单",
+    "交付物清单",
+    "改稿循环",
+    "留痕"
+  ],
+  "hook": "brief 是 60 秒语音加 3 张参考图 · 设计师改到第 5 版才知道这张图是发朋友圈的",
+  "slug": "brief-structure",
+  "has_case": true,
+  "library": "广告图片生成场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6UwmVsY30xrXGRzCw8CCFI"
+}

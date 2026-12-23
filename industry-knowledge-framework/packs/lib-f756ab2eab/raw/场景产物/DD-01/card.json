@@ -1,0 +1,23 @@
+{
+  "id": "DD-01",
+  "title": "客服工单分类复核与漏派排查",
+  "role": "dd",
+  "role_name": "营业客服与合规申报",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "工单分类",
+    "漏派排查",
+    "时限口径",
+    "12345 转办"
+  ],
+  "hook": "工单系统里「气味咨询」和「疑似泄漏」是两个按钮 · 抢修班的到场时限，取决于接线员点了哪一个",
+  "slug": "ticket-triage",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

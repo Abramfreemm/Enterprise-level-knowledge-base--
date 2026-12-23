@@ -1,0 +1,23 @@
+{
+  "id": "ZL-02",
+  "title": "农残检测报告比对：抽检不合格倒查到地块",
+  "role": "zl",
+  "role_name": "质量溯源",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "农残检测",
+    "溯源",
+    "CMA/CATL",
+    "倒查"
+  ],
+  "hook": "检测报告拿到手就归档了 · 从来没和自家的用药记录并排比对过",
+  "slug": "residue-trace",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

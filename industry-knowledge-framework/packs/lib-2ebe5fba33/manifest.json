@@ -1,0 +1,19 @@
+{
+  "id": "lib-2ebe5fba33",
+  "name": "新能源与储能装备",
+  "group": "制造业与工业",
+  "version": "1.0.0",
+  "sceneCount": 11,
+  "roles": [
+    "投标与方案工程师",
+    "来料与出货质量工程师",
+    "认证与合规工程师",
+    "运维与质保工程师",
+    "项目交付经理"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/制造业与工业/新能源与储能装备",
+  "digest": "c94f5274ca54e3ffb23cf438b6754c28733dca334bbffd8b233fa653f8ae1cd5",
+  "workbench": "工作台.html",
+  "sig": "2JAbrK7rIQEbwUCyZM9gu9ilrY-Tr4igfppUXfHwvsLzA3HcaNJacN9uk3tBlC3hSI4Ju77wupI6BPLKN3wtDg"
+}

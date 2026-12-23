@@ -1,0 +1,23 @@
+{
+  "id": "GP-01",
+  "title": "GPU 故障换卡台账 —— 换了 14 张卡，哪些真坏哪些误换，不该没有人说得清",
+  "role": "gp",
+  "role_name": "智算集群运维（GPU 与高速网络）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "故障台账",
+    "Xid 判读",
+    "误换复核",
+    "维修比价"
+  ],
+  "hook": "GPU 故障率是 CPU 的 120 倍 · 换卡记录却散在工程师个人电脑的 Excel 里",
+  "slug": "gpu-replace-ledger",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

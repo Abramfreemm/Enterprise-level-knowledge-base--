@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-TAX-01",
+  "title": "税务单据汇总器",
+  "industry": "税务服务",
+  "customer": "某税务师事务所",
+  "customer_industry": "税务服务 · 10-20 人团队",
+  "scene_original": "单据拍照识别、数据自动汇总、报表分析、咨询文档生成",
+  "value_original": "录单时间−85%、3 类场景税务全流程覆盖",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "diagnostic",
+  "tool_logic": "识别率=已识别/单据数；错误率=错误/已识别；错误率>3% 需人工复核；输出汇总口径",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "识别率",
+    "错误率",
+    "复核提示"
+  ]
+}

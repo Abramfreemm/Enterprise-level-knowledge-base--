@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-PROP-03",
+  "title": "招投标材料核对器",
+  "industry": "物业 / 文旅 / 地产",
+  "customer": "龙湖集团",
+  "customer_industry": "地产",
+  "scene_original": "招投标材料核对",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "checklist",
+  "tool_logic": "任一“否”列为缺件；全部“是”给出提交建议，最终由人复核签署",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "缺件清单",
+    "提交建议",
+    "复核栏"
+  ]
+}

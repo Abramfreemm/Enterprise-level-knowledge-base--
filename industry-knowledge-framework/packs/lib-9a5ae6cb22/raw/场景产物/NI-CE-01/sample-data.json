@@ -1,0 +1,12 @@
+{
+  "_note": "虚构案例 · 演示设定。真实试点以客户导出的文件为准。",
+  "tool": "规格书需求比对器",
+  "customer": "TCL",
+  "fields": {
+    "spec": 86,
+    "req": 74,
+    "gap": 6,
+    "conflict": 2,
+    "version": 1
+  }
+}

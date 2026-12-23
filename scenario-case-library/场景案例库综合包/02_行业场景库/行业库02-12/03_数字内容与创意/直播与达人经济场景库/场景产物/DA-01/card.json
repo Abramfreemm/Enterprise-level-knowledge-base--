@@ -1,0 +1,23 @@
+{
+  "id": "DA-01",
+  "title": "场次复盘报告与转化漏斗逐层归因 —— 环比自家三十场，断层定位到具体分钟",
+  "role": "da",
+  "role_name": "场次复盘与数据（交付侧）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "复盘报告",
+    "转化漏斗",
+    "逐层归因",
+    "合同交付"
+  ],
+  "hook": "复盘报告年年喊要做 · 90% 的直播间不做复盘，做的 10% 只看 GMV 一个数",
+  "slug": "session-review-funnel",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

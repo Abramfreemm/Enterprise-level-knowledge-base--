@@ -1,0 +1,21 @@
+{
+  "id": "MD-04",
+  "title": "竞品价格与促销监控",
+  "role": "md",
+  "role_name": "商品与投放诊断",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "对标比价",
+    "券后到手价",
+    "异动摘要",
+    "决策滞后期"
+  ],
+  "hook": "竞品降价两周后才发现 · 流量已经掉了一半，比价这件事「真没时间」",
+  "slug": "competitor-watch",
+  "has_case": true
+}

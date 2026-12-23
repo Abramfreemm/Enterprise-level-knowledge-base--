@@ -1,0 +1,24 @@
+{
+  "id": "CY-03",
+  "title": "跨部门事件处置复盘报告 —— 一事件一份时间线",
+  "role": "cy",
+  "role_name": "城运研判员 · 受理立案与督办",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "事件复盘",
+    "跨部门",
+    "时间线还原",
+    "东西湖巡察",
+    "气象管网工单视频"
+  ],
+  "hook": "一次内涝牵 6 个部门 · 复盘报告靠人拼数据",
+  "slug": "cross-dept-incident-review",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "DL-01",
+  "title": "并网收资清单缺项核查",
+  "role": "dl",
+  "role_name": "项目交付经理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "地方口径归一",
+    "并网前置核查",
+    "阻塞项定位",
+    "延期损失量化"
+  ],
+  "hook": "十一份资料交上去十份，电网的答复是「缺一份，回去等通知」 · 而等的那一天，按合同总价累进",
+  "slug": "grid-connection-doc-check",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

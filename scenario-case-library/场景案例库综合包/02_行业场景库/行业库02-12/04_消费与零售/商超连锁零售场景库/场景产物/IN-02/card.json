@@ -1,0 +1,23 @@
+{
+  "id": "IN-02",
+  "title": "巡店报告与整改闭环追踪",
+  "role": "in",
+  "role_name": "区域督导（巡店）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "整改闭环",
+    "问题台账",
+    "复查留痕",
+    "评分口径"
+  ],
+  "hook": "发现问题从来不是瓶颈 · 超六成连锁「巡而未改、改而未验、验而未固」",
+  "slug": "patrol-loop-track",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "CS-01",
+  "title": "客诉台账月度归因报告 —— 42 件投诉，答得出哪个月哪个科室高发吗",
+  "role": "cs",
+  "role_name": "客诉与医患关系",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "台账归因",
+    "趋势分析",
+    "TOP3 定位",
+    "整改留痕"
+  ],
+  "hook": "台账每天在记 · 但「哪类科室、哪个环节、哪个月高发」没人答得出",
+  "slug": "complaint-monthly-attribution",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

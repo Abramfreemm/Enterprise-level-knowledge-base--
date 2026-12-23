@@ -1,0 +1,21 @@
+{
+  "id": "CP-02",
+  "title": "年度合规日历与到期预警台账构建",
+  "role": "cp",
+  "role_name": "证照合规与制度治理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "台账重建",
+    "罚则金额",
+    "应启动日",
+    "低频高危"
+  ],
+  "hook": "不是「到期提醒」 · 是先把那份半年没更新的台账重建出来",
+  "slug": "compliance-calendar",
+  "has_case": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "CL-01",
+  "title": "理赔材料一次性告知清单 —— 分次要材料这件事本身就是违规",
+  "role": "cl",
+  "role_name": "理赔与纠纷应对",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "清单生成",
+    "法定义务",
+    "替代路径",
+    "每日高频"
+  ],
+  "hook": "客户跑三趟，监管记一笔 · 不是服务态度问题，是《保险法》第 22 条的违反",
+  "slug": "claim-once-tell",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

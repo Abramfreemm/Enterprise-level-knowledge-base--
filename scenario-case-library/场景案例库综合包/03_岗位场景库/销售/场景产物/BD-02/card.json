@@ -1,0 +1,21 @@
+{
+  "id": "BD-02",
+  "title": "商务标废标项逐条自查",
+  "role": "bd",
+  "role_name": "投标操作与合规自查",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "废标自查",
+    "材料齐套",
+    "有效期覆盖",
+    "三处总价一致"
+  ],
+  "hook": "标书做了两周 · 废标事由通报里的条目没有一条需要专业判断",
+  "slug": "bid-void-selfcheck",
+  "has_case": true
+}

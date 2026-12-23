@@ -1,0 +1,21 @@
+{
+  "id": "PC-03",
+  "title": "涨价审批说明单（给老板版）",
+  "role": "pc",
+  "role_name": "价格与降本",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "涨价审批",
+    "历史曲线背书",
+    "还价目标",
+    "替代方案"
+  ],
+  "hook": "供应商说要涨价 6.5% · 老板娘问「该不该答应」，采购自己心里也没底",
+  "slug": "price-increase-review",
+  "has_case": true
+}

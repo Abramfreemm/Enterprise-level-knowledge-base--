@@ -1,0 +1,23 @@
+{
+  "id": "JZ-03",
+  "title": "调解笔录转写与协议书生成 —— 当场调解成功，当场就该有能签字的协议",
+  "role": "jz",
+  "role_name": "社区矫正与人民调解",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "语音转写",
+    "争议焦点",
+    "协议初稿",
+    "回访衔接"
+  ],
+  "hook": "调解两小时、写协议一小时 · 当事人等累了，第二周就来反悔",
+  "slug": "mediation-transcript-agreement",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

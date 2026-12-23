@@ -1,0 +1,24 @@
+{
+  "id": "HC-01",
+  "title": "12345 智能填单与话术推荐 —— 通话结束即成稿",
+  "role": "hc",
+  "role_name": "12345 话务员 · 受理与分派",
+  "tier": "F旗舰",
+  "truth": "T2",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "语音转写",
+    "要素抽取",
+    "历史答复库",
+    "话术推荐",
+    "事项清单匹配"
+  ],
+  "hook": "话务员日均接 100 通电话 · 填单全靠通话后回忆手敲",
+  "slug": "hotline-smart-fill",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

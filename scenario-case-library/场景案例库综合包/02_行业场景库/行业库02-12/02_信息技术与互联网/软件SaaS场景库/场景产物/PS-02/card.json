@@ -1,0 +1,23 @@
+{
+  "id": "PS-02",
+  "title": "竞品对比矩阵与讲标弹药 —— 客户拿着竞品报价单逐条对问的那一刻",
+  "role": "ps",
+  "role_name": "售前解决方案",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "竞品情报",
+    "对比矩阵",
+    "讲标答辩",
+    "知识复用"
+  ],
+  "hook": "加急竞品专项 3-5 人 × 3 天 ≈ 1.4 万元 · 而讲标答辩只给你 30 秒反应时间",
+  "slug": "competitor-matrix-and-pitch-ammo",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

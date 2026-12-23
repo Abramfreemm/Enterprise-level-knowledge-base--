@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>渠道费用 ROI 复盘器 · 渠道费用当周核完 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../scenario/SCN-BRAND-CC-02.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_渠道费用流水_Q4.xlsx</td><td>Q4 三个月渠道费用流水 —— 陈列、导购、返利三类</td><td>费用系统导出 · 2027-01-08</td></tr><tr><td>02_门店动销明细_Q4.xlsx</td><td>ERP 侧 Q4 门店级动销 —— 费用有没有换来动销的基准</td><td>ERP 导出 · 2027-01-08</td></tr><tr><td>03_核销凭证包_华东区12月.xlsx</td><td>华东区 12 月核销申请包 —— 陈列费逐笔凭证（业务员拍照上传）</td><td></td></tr><tr><td>04_导购排班与考勤表_12月.xlsx</td><td>导购 12 月排班、考勤与工资发放三方记录</td><td>人事系统导出 · 2027-01-06</td></tr><tr><td>05_历史凭证指纹库.xlsx</td><td>历史核销凭证的图片指纹库 —— 复用照片比对基准</td><td>财务维护 · 2025 年起建</td></tr><tr><td>06_渠道费用核销管理办法.docx</td><td>集团渠道费用核销制度 —— 疑点处理的制度依据</td><td></td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>费用流水与核销凭证包（Excel+照片清单）（三个月陈列费、导购工资、促销返利的支付记录与对应凭证）</li><li>分渠道销量导出（Excel）（ERP 与平台后台的月度动销，按门店/渠道拆分）</li><li>经销商进销存月报（xlsx）（46 家经销商自报数据——注明其可信度边界（自报口径））</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">渠道费用 ROI 复盘器</h1>
+  <div class="meta">CC-02 · 标准 · 自述评分 8.0 · 渠道费用与销售运营</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">渠道</label><input type="text" data-k="channel" value="DEMO-渠道A"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">费用（元）</label><input type="number" data-k="spend" value="50000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">带动销售额（元）</label><input type="number" data-k="sales" value="180000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">毛利率（%）</label><input type="number" data-k="gross" value="30" step="any"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：毛利 = 销售额 × 毛利率；ROI = 毛利 ÷ 费用；ROI &lt;1 标为无效花费。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 费用归集 · 三个月流水按费用类型与门店拆开</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">陈列、导购、促销返利三类归集到门店级；缺门店维度的标「无法归集+金额」</span></div><div class="item"><span class="k">第2步 投入产出勾稽 · 费用×动销×凭证三方对齐</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">每笔费用找对应的动销变化与执行凭证；有费用无动销、有动销无凭证的组合逐条标出</span></div><div class="item"><span class="k">第3步 疑点识别 · 假照片与异常凭证</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">凭证重复使用、跨门店复用照片、导购排班与门店营业时间矛盾三类疑点模型扫描，逐条带证据</span></div><div class="item"><span class="k">第4步 ROI 分层 · 费用效率按渠道与门店排序</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">投入产出比分层列表，头部与尾部各列 10 家；自报数据的结论统一标注「经销商自报口径」</span></div><div class="item"><span class="k">第5步 复盘报告 · 出可上经营会的底稿</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">疑点清单与追讨建议分开列；是否追讨、政策是否调整的决策栏留空</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">季度经营会前，销售总监要「费用花得值不值」；三个月的陈列费、导购工资、促销返利 120 万流水摆在桌上，业务和财务靠翻微信记录对。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>某快消品牌财务总监调三个月费用流水，陈列费、导购工资、终端返利超 120 万元，说不清每笔对应哪些门店、拿不出能过审计的核销证据<div class="hint">依据：纷享销客：某快消品牌财务总监调三个月费用流水，陈列费、导购工资、终端返利超 120 万元，说不清每笔对应哪些门店，拿不出能过审计的核销证据</div></li><li>快消营销费用占营收 15%-25%，是仅次于原材料的第二大成本；费用截留、假照片骗补、糊涂账是行业顽疾<div class="hint">依据：勤策：快消营销费用占营收 15%-25%，是仅次于原材料的第二大成本；费用截留、假照片骗补是行业顽疾</div></li><li>费用数据在费用系统、销量在 ERP、活动执行在业务员照片里，六类数据六个来源，财务手动拉表<div class="hint">依据：勤策：人工对账差错率 5%-10%；财务 5 人对 50 家经销商要一周；费用、销量、执行数据六个来源手动拉表</div></li><li>核销周期少则数月、多则跨年——2023 年的费用 2024 年 4-5 月才结完，复盘时人已换了一轮<div class="hint">依据：酒业家调研：2023 年的费用到 2024 年 4-5 月才结清，核销周期跨年，复盘时人已换了一轮</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>预算调整由销售运营负责人决定（我方设计·非原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/trade-spend-roi.html" target="_blank">腾讯场景库 · CC-02 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var R={};
+  R['roi']=0;
+  R['gross_profit']=0;
+  R['verdict']=0;
+
+  var spend=num('spend'),sales=num('sales');
+  R['roi']=spend?sales*num('gross')/100/spend:0;
+  R['gross_profit']=sales*num('gross')/100;
+  R['verdict']=R['roi']<1?'无效花费':'有效';
+
+  var html='';
+  html+=row('ROI',fmt('text',R['roi']),cls('roi',R['roi']));
+  html+=row('毛利（元）',fmt('money',R['gross_profit']),cls('gross_profit',R['gross_profit']));
+  html+=row('有效性',fmt('text',R['verdict']),cls('verdict',R['verdict']));
+  $('#result').innerHTML=html;
+  LAST=html;
+}
+function cls(k,v){if(typeof v==='number'&&v<0)return 'v-red';return ''}
+
+
+function doExport(){
+  var name='SCN-BRAND-CC-02_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

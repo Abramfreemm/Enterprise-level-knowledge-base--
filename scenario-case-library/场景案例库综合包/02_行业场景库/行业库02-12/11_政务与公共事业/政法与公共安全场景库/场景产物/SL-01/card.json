@@ -1,0 +1,23 @@
+{
+  "id": "SL-01",
+  "title": "接访登记与诉求结构化 —— 把口述的纠纷当天变成要素齐全、去向明确的登记",
+  "role": "sl",
+  "role_name": "接警接访与受理分流",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "语音转写",
+    "要素提取",
+    "权责匹配",
+    "时限计算"
+  ],
+  "hook": "窗口一天登记十几批来访 · 漏填一个身份证号或错勾一个去向，后面全靠翻本子补",
+  "slug": "intake-visit-registration",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

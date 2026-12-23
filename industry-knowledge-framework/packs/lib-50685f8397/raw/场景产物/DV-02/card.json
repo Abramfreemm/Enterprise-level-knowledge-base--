@@ -1,0 +1,23 @@
+{
+  "id": "DV-02",
+  "title": "发布说明与迁移指南起草 —— 发了 changelog 不等于更新了文档，这是两件事",
+  "role": "dv",
+  "role_name": "研发与开发者文档",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.5",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "发布说明",
+    "迁移指南",
+    "Breaking 管理",
+    "客户通知"
+  ],
+  "hook": "Stripe 给 12 个月迁移期 · 而「发了条 changelog 就当文档更新完了」是全行业的默认操作",
+  "slug": "release-notes-and-migration-guide",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

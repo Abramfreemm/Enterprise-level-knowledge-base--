@@ -1,0 +1,23 @@
+{
+  "id": "QC-01",
+  "title": "电芯批次测试报告成稿",
+  "role": "qc",
+  "role_name": "来料与出货质量工程师",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "数据驱动成稿",
+    "内控判等规则",
+    "跨批次分布比对",
+    "分批验收"
+  ],
+  "hook": "分容柜一晚上跑完两千多只电芯 · 报告却要一个人对着 Excel 拉到天亮,而真正决定这批货能不能发的那一行，从来不在分容柜的报表模板里",
+  "slug": "cell-test-report-draft",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

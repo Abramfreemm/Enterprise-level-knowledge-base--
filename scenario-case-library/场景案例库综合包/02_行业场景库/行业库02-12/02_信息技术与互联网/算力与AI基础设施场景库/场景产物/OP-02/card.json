@@ -1,0 +1,23 @@
+{
+  "id": "OP-02",
+  "title": "闲置算力盘点与资金占用报告 —— 每天一睁眼，两百台机器在替你烧钱",
+  "role": "op",
+  "role_name": "算力运营与客户服务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "闲置盘点",
+    "空转成本",
+    "上架率核算",
+    "消纳建议"
+  ],
+  "hook": "利用率 30% 的行业里，闲置不是新闻 · 把闲置折成每天多少钱给老板看才是",
+  "slug": "idle-capacity-report",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

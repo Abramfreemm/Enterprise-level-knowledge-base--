@@ -1,0 +1,23 @@
+{
+  "id": "PL-01",
+  "title": "直播脚本与话术按品类生成 —— 吃自家爆款话术和货盘，不吃通用模板",
+  "role": "pl",
+  "role_name": "直播策划与话术（内容侧）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "脚本生成",
+    "话术库",
+    "品类骨架",
+    "逐分钟排期"
+  ],
+  "hook": "通用 AI 话术生成器三秒出全文 · 拿到直播间念不出嘴——不含你的货、你的主播风格、平台不让说的词",
+  "slug": "live-script-voice",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

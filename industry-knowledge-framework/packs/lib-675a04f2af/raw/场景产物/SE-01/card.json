@@ -1,0 +1,23 @@
+{
+  "id": "SE-01",
+  "title": "来稿黄金三章诊断卡 —— 把编辑的30秒变成有依据的30秒",
+  "role": "se",
+  "role_name": "来稿初审编辑",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "黄金三章检测",
+    "结构化摘要",
+    "题材竞品定位",
+    "格式合规筛查"
+  ],
+  "hook": "表面看是编辑没时间细读来稿 · 实际上即便给出十倍时间也读不完，396份/日的量级下，'细读'从来不是效率问题，是数学问题",
+  "slug": "golden-three-triage",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

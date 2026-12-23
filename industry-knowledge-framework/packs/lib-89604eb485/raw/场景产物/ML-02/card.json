@@ -1,0 +1,23 @@
+{
+  "id": "ML-02",
+  "title": "选品利润测算与竞品价格体检",
+  "role": "ml",
+  "role_name": "选品与商品运营",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "利润测算",
+    "竞品价格监控",
+    "安全库存",
+    "补货预警"
+  ],
+  "hook": "表上写着月流水五万美元 · 扣完广告物流退货，到手一千八",
+  "slug": "selection-profit-price-check",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

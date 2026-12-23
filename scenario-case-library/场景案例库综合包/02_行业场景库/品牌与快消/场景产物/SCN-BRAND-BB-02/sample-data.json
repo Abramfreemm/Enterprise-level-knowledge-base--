@@ -1,0 +1,15 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-BRAND-BB-02",
+  "tool": "评论卖点洞察器",
+  "inputs": {
+    "product": "DEMO-咖啡机",
+    "comments": 10000,
+    "positive": "静音,易清洗,奶泡细腻",
+    "negative": "漏水,预热慢"
+  },
+  "expected_outputs": [
+    "主题聚类表",
+    "卖点洞察"
+  ]
+}

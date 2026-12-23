@@ -1,0 +1,23 @@
+{
+  "id": "SH-02",
+  "title": "续保话术与战败分析",
+  "role": "sh",
+  "role_name": "售后服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "续保",
+    "差异化话术",
+    "战败分析",
+    "客户生命周期"
+  ],
+  "hook": "4S 店永远是最后一个打电话的 · 电销比本店便宜 15% 把客户抢走",
+  "slug": "renewal-tactics",
+  "has_case": true,
+  "library": "汽车流通与出行服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Mf7UeWIN8dCa54nrYHGJ4P"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "CC-02",
+  "title": "排污许可执行报告编制与台账勾稽 —— 十二项法定内容对着台账逐项写",
+  "role": "cc",
+  "role_name": "环保合规与督察应对",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "执行报告",
+    "法定季报",
+    "台账勾稽",
+    "退件防线"
+  ],
+  "hook": "法定报告一季一报年年报 · 但「数据逻辑错误」退件的主因，是报告数和台账数从来没对过账",
+  "slug": "permit-report-reconcile",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

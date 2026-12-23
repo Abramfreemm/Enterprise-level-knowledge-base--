@@ -1,0 +1,23 @@
+{
+  "id": "OM-01",
+  "title": "运维月报与故障工单成稿",
+  "role": "om",
+  "role_name": "运维与质保工程师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "多源汇总",
+    "口径并列",
+    "故障等级复核",
+    "停机归因"
+  ],
+  "hook": "月报里那个 99.2% 没人会去核对 · 直到业主按合同口径算了一遍，才发现两个数差了 1.8 个百分点",
+  "slug": "om-monthly-report-draft",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

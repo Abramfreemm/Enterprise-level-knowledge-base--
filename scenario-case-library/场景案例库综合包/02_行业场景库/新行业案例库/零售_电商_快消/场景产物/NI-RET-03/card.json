@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-RET-03",
+  "title": "经销商经营分析器",
+  "industry": "零售 / 电商 / 快消",
+  "customer": "五粮液",
+  "customer_industry": "白酒快消",
+  "scene_original": "经销商经营分析",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "diagnostic",
+  "tool_logic": "回款率<85% 或库存/销售额>30% 触发关注；列出需约谈经销商筛选口径",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "关注信号",
+    "约谈筛出口径",
+    "分析口径"
+  ]
+}

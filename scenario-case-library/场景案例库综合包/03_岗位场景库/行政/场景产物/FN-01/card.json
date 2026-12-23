@@ -1,0 +1,21 @@
+{
+  "id": "FN-01",
+  "title": "行政费用异常归因（量价分离）",
+  "role": "fn",
+  "role_name": "行政费用与预算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "量价分离",
+    "差额闭合",
+    "计价方式变更",
+    "合同溯源"
+  ],
+  "hook": "都知道水电物业在涨 · 但没人拆过：是用得多了，还是单价涨了",
+  "slug": "cost-variance-split",
+  "has_case": true
+}

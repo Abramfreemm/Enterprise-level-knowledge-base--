@@ -1,0 +1,23 @@
+{
+  "id": "RD-03",
+  "title": "说明书·标签·注册证一致性核对 —— 变更一处，漏改三处的地方先拦住",
+  "role": "rd",
+  "role_name": "研发与技术资料",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "一致性核对",
+    "变更联动",
+    "多语言差异",
+    "引用式输出"
+  ],
+  "hook": "设计改了一处 · 说明书、标签、英文版三处全漏改",
+  "slug": "ifu-label-consistency",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

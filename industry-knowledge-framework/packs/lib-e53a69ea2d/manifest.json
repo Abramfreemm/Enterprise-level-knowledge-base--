@@ -1,0 +1,15 @@
+{
+  "id": "lib-e53a69ea2d",
+  "name": "传媒_法律",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 3,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/传媒_法律",
+  "digest": "4bb63202e15e3c16c6fc9bd3ca7a07122f44e49ff89db5e6b6fb00f6b1e6edae",
+  "workbench": null,
+  "sig": "vjHx_6TVL7qImkyfkxTKCIbM6F5I30lN7g4-Sdp0lCB96G5ZEl3obO1wvSFfY4HsPWu3SU9zp9RMDzIcBO3OBw"
+}

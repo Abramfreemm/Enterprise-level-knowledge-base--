@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>私有爆文喂种草稿生成器 · 自己的爆文喂种草稿 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../../01_演示主站/scenario/SCN-BRAND-BB-01.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_澄研近12月爆文TOP20.xlsx</td><td>小红书 + 抖音近 12 个月互动量 TOP 20 的澄研品牌爆文</td><td>品牌市场部 · 每月 1 日导出</td></tr><tr><td>02_澄研差评TOP30_按品类.xlsx</td><td>近 6 个月 30 条高赞差评的归类与关键词</td><td>客服部 · 月底维护</td></tr><tr><td>03_广告法禁用词清单_2026版.xlsx</td><td>化妆品广告法禁用词清单（最新版，含 7 大类 216 词）</td><td>法规岗 · 季度更新</td></tr><tr><td>04_本期种草排期表.xlsx</td><td>双 11 期间 48 篇种草的排期、账号、卖点</td><td>品牌市场部 · 内容岗维护</td></tr><tr><td>05_竞品同期种草素材_小红书.xlsx</td><td>竞品 A 品牌（无具体名）双 11 期间小红书种草 TOP 10 摘要</td><td></td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>历史内容资产（爆文与达人笔记合集 docx/xlsx）（投放积累的结构拆解：钩子、场景、话术结构与互动数据）</li><li>本品牌与竞品评论原文（导出 xlsx）（店铺后台与达人笔记下的评论，含评价标签）</li><li>备案功效与违禁词清单（Excel）（法规侧维护的「能说什么」边界，与广告法绝对化用语表）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">私有爆文喂种草稿生成器</h1>
+  <div class="meta">BB-01 · 旗舰 · 自述评分 12.0 · 品牌市场与内容</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">产品名称</label><input type="text" data-k="product" value="DEMO-精华液"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">品牌语感关键词</label><input type="text" data-k="tone" value="克制、专业、成分党"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">卖点（每行一条）</label><textarea data-k="points" rows="4" placeholder="演示设定">烟酰胺提亮
+保湿修护
+轻薄不闷</textarea><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">违禁词表（逗号分隔）</label><input type="text" data-k="banned" value="第一,最,顶级,治疗"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：按品牌语感拼装草稿；逐条扫描违禁词，命中即标红并给替代表述。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 素材校验 · 本周要用的私有数据够不够</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">爆文拆解、评论原文、功效清单三项齐备度打勾；评论不足 200 条时提示「卖点库偏薄，生成更依赖爆文结构」</span></div><div class="item"><span class="k">第2步 卖点库构建 · 从评论原文提炼带出处的卖点</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">每条卖点挂评论原文引用与出现频次；竞品差评反向提炼「我们做得到、对方被抱怨」的差异点</span></div><div class="item"><span class="k">第3步 违禁边界装载 · 每次生成先挂上词表</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">备案功效清单与绝对化用语表作为硬约束，超边界的表述在生成阶段就不许出现</span></div><div class="item"><span class="k">第4步 批量生成 · 按排期与账号人设出稿</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">20-30 条初稿，每条标注引用的卖点与对应评论出处；一人设一风格，不混用</span></div><div class="item"><span class="k">第5步 交付与回流 · 初稿清单交人工确认，确认结果回写素材库</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">哪条被采纳、哪条被否及原因入库，下周的生成直接吃这次的结果</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">每周排期一到，达人合作与自营账号要 20-30 条种草笔记；内容运营一人对着排期表，写不动了就开免费生成器，发出去被平台限流才知道踩了词。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>通用生成工具的同质化已成公害：不同品牌用同一批模型产出趋同，「AI 味」被消费者一眼识破<div class="hint">依据：通用生成工具的同质化危机：不同品牌用同一批模型产出趋同，「AI 味」被消费者一眼识破</div></li><li>免费工具不懂备案边界：写出来的「修复屏障」超出备案功效直接构成虚假宣传——商品参数里随手一句都算宣称，唐山案成交 4148 单后被立案<div class="hint">依据：唐山丰南案：商品参数中功效宣称超出备案（备案仅保湿、宣称修复紧致提亮），成交 4148 单后被认定虚假宣传立案</div></li><li>品牌自己的历史爆文、评论区原文、备案功效清单这些真素材分散在网盘和后台里，通用工具够不着——一人五职的岗位没精力自己拆解<div class="hint">依据：凯欣粮油市场产品经理 JD：产品策划 + 推广执行 + 公众号/视频号运营 + 软文撰写 + 图文编辑，一人五职</div></li><li>AI 幻觉编数据在提案现场被戳穿的案例已经发生：没有出处约束的生成内容没人敢直接发<div class="hint">依据：AI 幻觉编造竞品数据在提案现场被戳穿、丢千万级订单的案例已发生——没有出处约束的生成与分析没人敢直接用</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>对外发布前由品牌内容负责人审核（页面原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/seeding-copy.html" target="_blank">腾讯场景库 · BB-01 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var pts=String(val('points')||'').split('\n').filter(Boolean);
+  var banned=String(val('banned')||'').split(',').filter(Boolean);
+  var draft='【'+val('product')+'】\n'+pts.map(function(p,i){return (i+1)+'. '+p}).join('\n')+'\n（品牌语感：'+val('tone')+'）';
+  var hits=banned.filter(function(b){return draft.indexOf(b)>=0});
+  $('#result').innerHTML='<div style="white-space:pre-wrap;font-size:13px;line-height:1.8">'+esc(draft)+'</div>'+row('违禁词命中',hits.length?hits.join('、'):'无',hits.length?'v-red':'v-green');
+  LAST=draft;
+}
+
+
+function doExport(){
+  var name='SCN-BRAND-BB-01_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

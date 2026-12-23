@@ -1,0 +1,21 @@
+{
+  "id": "PC-02",
+  "title": "框架合同与实际结算偏离核查",
+  "role": "pc",
+  "role_name": "行政采购与供应商管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "合同 vs 结算",
+    "多收识别",
+    "服务频次",
+    "追回依据"
+  ],
+  "hook": "物业保洁绿植快递每月照付 · 合同里写的服务频次和实际结算单从来没人对过",
+  "slug": "contract-execution-audit",
+  "has_case": true
+}

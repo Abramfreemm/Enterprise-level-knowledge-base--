@@ -1,0 +1,23 @@
+{
+  "id": "WX-01",
+  "title": "线索分层与差异化触达",
+  "role": "wx",
+  "role_name": "网销获客",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "线索分层",
+    "差异化触达",
+    "邀约到店",
+    "首访时效"
+  ],
+  "hook": "线索越买越贵、越买越假 · 群发模板把 98.7% 的线索推给了竞品",
+  "slug": "lead-tiering-outreach",
+  "has_case": true,
+  "library": "汽车流通与出行服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Mf7UeWIN8dCa54nrYHGJ4P"
+}

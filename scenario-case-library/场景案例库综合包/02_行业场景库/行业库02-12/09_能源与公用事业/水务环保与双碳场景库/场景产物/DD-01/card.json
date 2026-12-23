@@ -1,0 +1,23 @@
+{
+  "id": "DD-01",
+  "title": "水务集团碳盘查底稿编制 —— 因子选择留痕，别让盘查变成下一个数据问题",
+  "role": "dd",
+  "role_name": "双碳与 ESG 披露",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "碳盘查",
+    "排放因子",
+    "活动数据",
+    "底稿留痕"
+  ],
+  "hook": "同一座污水厂用不同因子算碳排能差出数倍 · 算小了是漂绿，算大了是多背的减排指标",
+  "slug": "carbon-inventory-workpaper",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

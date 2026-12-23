@@ -1,0 +1,23 @@
+{
+  "id": "BB-01",
+  "title": "检修试验报告与历史数据比对",
+  "role": "bb",
+  "role_name": "检修与设备管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "试验报告",
+    "历史值比对",
+    "趋势预警",
+    "工单留痕"
+  ],
+  "hook": "每次检修都出报告、每份报告都写「合格」 · 振动值从 2.8 爬到 4.2，五份报告里没有一份提过这件事",
+  "slug": "maintenance-report",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AE-02",
+  "title": "上刊前合规全量扫描",
+  "role": "ae",
+  "role_name": "客户统筹",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "极限词",
+    "字体版权",
+    "图片来路",
+    "儿童出镜",
+    "平台规则",
+    "交付关卡"
+  ],
+  "hook": "极限词起罚 20 万、字体单字判赔 3000–10000 元 · 而全公司没有一个人在交付前真的逐字过一遍",
+  "slug": "pre-flight-compliance",
+  "has_case": true,
+  "library": "广告图片生成场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6UwmVsY30xrXGRzCw8CCFI"
+}

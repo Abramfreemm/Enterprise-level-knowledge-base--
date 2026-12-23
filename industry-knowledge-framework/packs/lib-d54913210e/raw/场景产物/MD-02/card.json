@@ -1,0 +1,23 @@
+{
+  "id": "MD-02",
+  "title": "品类结构月度复盘",
+  "role": "md",
+  "role_name": "商品与采购（品类经理/采购）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "跨源取数",
+    "头腰腿分析",
+    "汰换建议",
+    "上会材料"
+  ],
+  "hook": "每个品类经理都知道该做品类复盘 · 但要拉商品财务门店三套数、关起门做两天",
+  "slug": "category-review",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "OM-02",
+  "title": "质保索赔证据包",
+  "role": "om",
+  "role_name": "运维与质保工程师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "证据包组装",
+    "数据完整性披露",
+    "条款对照",
+    "第三方送检"
+  ],
+  "hook": "索赔谈判桌上最贵的不是那 450 万 · 是对方翻出你数据缺了四个月时，你解释不清的那三分钟",
+  "slug": "warranty-claim-evidence-pack",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

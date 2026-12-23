@@ -1,0 +1,23 @@
+{
+  "id": "NW-01",
+  "title": "故障处置报告初稿 —— 从工单流水与告警记录里攒证据，不从空白文档里写起",
+  "role": "nw",
+  "role_name": "网络运维与割接",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "模板生成",
+    "历史案例召回",
+    "留证归档"
+  ],
+  "hook": "处置事件只花一小时 · 攒证据写报告要熬三天",
+  "slug": "fault-report-draft",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

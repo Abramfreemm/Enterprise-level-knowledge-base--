@@ -1,0 +1,23 @@
+{
+  "id": "WB-02",
+  "title": "迎检材料数据归集 —— 按考核清单替办公室把催数据的活干了",
+  "role": "wb",
+  "role_name": "党政办综合文字岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "指标拆解",
+    "跨科室取数",
+    "口径比对",
+    "缺口清单"
+  ],
+  "hook": "一套迎检材料连熬一周 · 数据散在十几个科室，办公室牵头的人只能挨个催",
+  "slug": "inspection-data-gathering",
+  "has_case": true,
+  "library": "政府与政务服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/oMdo4EEPzzkHh38Gqu6hff"
+}

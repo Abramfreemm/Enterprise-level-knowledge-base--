@@ -1,0 +1,23 @@
+{
+  "id": "XS-02",
+  "title": "金融方案单生成",
+  "role": "xs",
+  "role_name": "销售成交",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "金融方案",
+    "月供测算",
+    "返佣",
+    "补贴叠加"
+  ],
+  "hook": "销售被逼着推贷款 · 月供和返佣却没人算得清",
+  "slug": "finance-plan-builder",
+  "has_case": true,
+  "library": "汽车流通与出行服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Mf7UeWIN8dCa54nrYHGJ4P"
+}

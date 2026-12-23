@@ -1,0 +1,23 @@
+{
+  "id": "BB-02",
+  "title": "双随机抽查任务包与后续处置台账 —— 抽谁、谁去查、结果何时公示，全程留痕",
+  "role": "bb",
+  "role_name": "信用归集与风险监测岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "双随机",
+    "任务包",
+    "抽查台账",
+    "结果公示"
+  ],
+  "hook": "「双随机」的本质是限制自由裁量 · 但任务包编制和结果录入的活，恰恰最容易被当成随便填填",
+  "slug": "shuang-suiji-task-pack",
+  "has_case": true,
+  "library": "财税人社与市场监管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/tfxuLxg4WwHP7XqiRoMo8V"
+}

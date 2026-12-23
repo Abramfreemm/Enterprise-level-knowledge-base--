@@ -1,0 +1,23 @@
+{
+  "id": "ST-02",
+  "title": "临期预警与分时段出清方案",
+  "role": "st",
+  "role_name": "门店经营（店长）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "效期台账",
+    "分时段策略",
+    "合规提醒",
+    "出清留痕"
+  ],
+  "hook": "过期食品处罚的起点是五万 · 而折价打早了白丢毛利、打晚了直接报损",
+  "slug": "shelf-life-clearance",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

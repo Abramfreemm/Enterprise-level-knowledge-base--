@@ -1,0 +1,23 @@
+{
+  "id": "HW-04",
+  "title": "竞品拆解 BOM 初稿 —— 照片与丝印对着自家 BOM，拆出成本差异清单",
+  "role": "hw",
+  "role_name": "硬件研发与物料工程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "非结构化读取",
+    "结构化成文",
+    "成本对标",
+    "留证"
+  ],
+  "hook": "拆解人人都在做 · 但拆完的照片堆在个人目录里，成本差异永远停留在「感觉」",
+  "slug": "teardown-bom-draft",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

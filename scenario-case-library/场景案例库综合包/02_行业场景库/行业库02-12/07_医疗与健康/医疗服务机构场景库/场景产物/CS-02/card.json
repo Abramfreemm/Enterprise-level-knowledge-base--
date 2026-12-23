@@ -1,0 +1,23 @@
+{
+  "id": "CS-02",
+  "title": "投诉答复函初稿 —— 5 个工作日的时限，改比写快",
+  "role": "cs",
+  "role_name": "客诉与医患关系",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "13.2",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 1,
+  "tags": [
+    "答复初稿",
+    "历史引用",
+    "时限管理",
+    "签批留痕"
+  ],
+  "hook": "答复函最难写的不是措辞 · 是把事实经过从五个科室的记录里拼出来",
+  "slug": "complaint-reply-draft",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

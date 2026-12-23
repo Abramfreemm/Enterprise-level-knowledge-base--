@@ -1,0 +1,22 @@
+{
+  "id": "RE-02",
+  "title": "三审三校流程留痕报告 —— 监管抽查时能立刻调出来的合规记录",
+  "role": "re",
+  "role_name": "责任编辑（追更运营）",
+  "tier": "F旗舰",
+  "truth": "T1+T2",
+  "score": "8.2",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "合规留痕",
+    "先审后发",
+    "监管可核查"
+  ],
+  "hook": "表面看是走完审核流程就行 · 实际上《国家新闻出版署通知》要求的是'可核查可追溯'，走完流程和留下能被检查的记录是两件事",
+  "slug": "review-audit-trail",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

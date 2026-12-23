@@ -1,0 +1,21 @@
+{
+  "id": "TX-02",
+  "title": "纳税申报前风险清单",
+  "role": "tx",
+  "role_name": "税务与合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "进销项差异",
+    "未开票收入",
+    "税负异常",
+    "金税四期"
+  ],
+  "hook": "申报表填得再快，也挡不住被金税四期扫出来 · 真正怕的是申报之前没人帮你先扫一遍",
+  "slug": "tax-risk-checklist",
+  "has_case": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "PV-01",
+  "title": "个例报告接收分诊与 Day 0 判定",
+  "role": "pv",
+  "role_name": "药物警戒",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "时限合规",
+    "四要素校验",
+    "MedDRA 对照",
+    "去标识化"
+  ],
+  "hook": "记录都在、时限也都知道 · 就是没人说得清哪一例的时钟到底从哪天起算",
+  "slug": "icsr-intake",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

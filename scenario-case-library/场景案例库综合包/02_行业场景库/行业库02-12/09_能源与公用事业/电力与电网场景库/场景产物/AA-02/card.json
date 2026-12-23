@@ -1,0 +1,23 @@
+{
+  "id": "AA-02",
+  "title": "「两个细则」考核电费归因分析",
+  "role": "aa",
+  "role_name": "发电与新能源运行",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "两个细则",
+    "考核电量",
+    "AGC投运率",
+    "功率预测"
+  ],
+  "hook": "每月 10 日公示考核结果 · 公示前没人知道自己为什么被考核、哪一项还能申诉",
+  "slug": "dual-rule-penalty",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

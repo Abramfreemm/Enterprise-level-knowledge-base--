@@ -1,0 +1,15 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-CROSS-FS-01",
+  "tool": "多语言客诉与 Chargeback 抗辩器",
+  "inputs": {
+    "platform": "DEMO-Amazon",
+    "lang": "英文",
+    "issue": "收到商品有划痕，要求退款",
+    "type": "差评/Chargeback/A-to-Z"
+  },
+  "expected_outputs": [
+    "回应草稿",
+    "措辞风险提示"
+  ]
+}

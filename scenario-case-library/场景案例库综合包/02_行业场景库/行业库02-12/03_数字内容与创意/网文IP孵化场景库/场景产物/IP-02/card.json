@@ -1,0 +1,22 @@
+{
+  "id": "IP-02",
+  "title": "沉睡IP再评估报告 —— 定期翻一遍138个储备IP，找出漏网之鱼",
+  "role": "ip",
+  "role_name": "IP评估与改编开发岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "批量重新评分",
+    "市场趋势结合",
+    "储备库盘点"
+  ],
+  "hook": "表面看是储备IP库存太大顾不上 · 实际上人工确实不会主动回头翻旧库，但市场趋势一直在变，三年前评估过的IP现在的价值可能已经完全不同",
+  "slug": "dormant-ip-rescan",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

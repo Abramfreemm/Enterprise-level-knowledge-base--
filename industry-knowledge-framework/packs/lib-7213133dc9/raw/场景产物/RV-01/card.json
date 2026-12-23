@@ -1,0 +1,23 @@
+{
+  "id": "RV-01",
+  "title": "差评回复话术（数据驱动版） —— 通用模板给不了「这是他第三次投诉上菜慢」",
+  "role": "rv",
+  "role_name": "评价治理与申诉",
+  "tier": "F旗舰",
+  "truth": "T1+T4",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "差评回复",
+    "私有数据",
+    "口碑止损",
+    "高频入口"
+  ],
+  "hook": "一条带图差评让门店 3 天曝光掉 8-15% · 诚恳回复的门店评分恢复速度是沉默门店的 2.3 倍",
+  "slug": "data-driven-review-reply",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

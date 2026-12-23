@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MFG-05",
+  "title": "运维巡检风险评分器",
+  "industry": "制造业 / 工业",
+  "customer": "深圳华云中盛",
+  "customer_industry": "数据库交付运维与软件研发 · CMMI5",
+  "scene_original": "AI 智能运维巡检、大促夜间无人值守、研发全流程提效",
+  "value_original": "巡检人力−89%、约 50% 代码由 AI 生成、老系统分析 1 周→半天",
+  "scale_original": "9→1 人巡检 · 17 项监控指标 · 7×24 全覆盖",
+  "quote_original": "",
+  "tool_type": "monitor",
+  "tool_logic": "风险分=CPU×2+内存×2+磁盘×3+错误日志×1；≥20 高风险需立即处理，10-19 关注，<10 正常",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "风险分",
+    "告警等级",
+    "处置建议"
+  ]
+}

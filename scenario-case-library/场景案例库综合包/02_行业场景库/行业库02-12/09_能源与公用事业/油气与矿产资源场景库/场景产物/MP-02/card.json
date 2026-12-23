@@ -1,0 +1,23 @@
+{
+  "id": "MP-02",
+  "title": "选矿班报与回收率归因 —— 化验单上的数放进本厂十二个月基线里，才看得出今天掉没掉",
+  "role": "mp",
+  "role_name": "矿山生产与选矿",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "数据驱动",
+    "基线对比",
+    "归因分析",
+    "结构化生成"
+  ],
+  "hook": "班报上回收率 86% 看着挺正常 · 放进本厂十二个月基线里是倒数第二，尾矿品位悄悄爬了 0.17 个百分点",
+  "slug": "beneficiation-shift-report",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "DA-02",
+  "title": "达人矩阵横向对比 —— 排班资源给谁，用自家数据说话不用印象",
+  "role": "da",
+  "role_name": "场次复盘与数据（交付侧）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "矩阵对比",
+    "排班参考",
+    "达人梯队",
+    "月度汇总"
+  ],
+  "hook": "矩阵里二十多个达人 · 谁在涨谁在掉、专场资源给谁，全在老板脑子里",
+  "slug": "talent-matrix-compare",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

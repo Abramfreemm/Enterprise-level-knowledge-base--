@@ -1,0 +1,24 @@
+{
+  "id": "1.1",
+  "title": "图纸询价报价",
+  "role": "discrete",
+  "role_name": "销售/商务（销售）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "询价要素校验",
+    "图纸参数提取",
+    "历史相似件比对",
+    "成本逐项核算",
+    "多档报价"
+  ],
+  "hook": "客户发来图纸要报价 · 销售当天就能回价",
+  "slug": "1.1-rfq-quote",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

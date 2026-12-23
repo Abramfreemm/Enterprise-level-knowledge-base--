@@ -1,0 +1,23 @@
+{
+  "id": "BT-01",
+  "title": "耕地地力保护补贴申报：面积核对与合规留证",
+  "role": "bt",
+  "role_name": "合规补贴",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "补贴申报",
+    "面积核对",
+    "合规",
+    "担责"
+  ],
+  "hook": "补贴申报就是把面积填上去 · 面积虚了，钱要追回，人还要被处分",
+  "slug": "subsidy-apply",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

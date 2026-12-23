@@ -1,0 +1,23 @@
+{
+  "id": "FC-01",
+  "title": "多平台多币种回款利润还原",
+  "role": "fc",
+  "role_name": "财务对账与合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "结算对账",
+    "多币种",
+    "汇损",
+    "真实利润"
+  ],
+  "hook": "结算单显示到账一万美元 · 毛销售其实一万八，差的八千去哪了没人逐项拆过",
+  "slug": "settlement-profit-reconcile",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

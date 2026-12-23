@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MFG-01",
+  "title": "发货单跨格式核对器",
+  "industry": "制造业 / 工业",
+  "customer": "深圳雨禾",
+  "customer_industry": "外企在华制造 · 零售/商贸供应链",
+  "scene_original": "采购报价与邮件整理、财务与市场数据分析、发货单跨格式核对",
+  "value_original": "把采购从搬运信息转到判断决策；跨岗位围绕同一份待确认清单推进",
+  "scale_original": "3600 License · 4+ 核心岗位",
+  "quote_original": "",
+  "tool_type": "diagnostic",
+  "tool_logic": "任一缺字段或数量不一致即拦截；格式不一致需人工确认；全部一致才放行",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "核对结论",
+    "问题清单",
+    "责任人待填栏"
+  ]
+}

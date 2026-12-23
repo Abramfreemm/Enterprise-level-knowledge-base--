@@ -1,0 +1,23 @@
+{
+  "id": "RA-01",
+  "title": "法规与标准更新影响分析 —— 新规逐条比对自家注册证与技术要求",
+  "role": "ra",
+  "role_name": "注册与合规",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "法规监测",
+    "影响分析",
+    "引用式输出",
+    "定时报告"
+  ],
+  "hook": "一年 80 项行业标准发布 14 项废止 · 没有一家企业逐条比对自己受影响没有",
+  "slug": "regulation-impact-analysis",
+  "has_case": true,
+  "library": "医疗器械与诊断场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/jNdWPWXIsjgF3FHldZDbMW"
+}

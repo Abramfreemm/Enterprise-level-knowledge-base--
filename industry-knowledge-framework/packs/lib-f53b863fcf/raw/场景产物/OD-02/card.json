@@ -1,0 +1,23 @@
+{
+  "id": "OD-02",
+  "title": "配送异常账算清再申诉",
+  "role": "od",
+  "role_name": "外卖运营与客服",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "履约申诉",
+    "虚假送达",
+    "证据链",
+    "退款判定"
+  ],
+  "hook": "骑手点了已送达、顾客没收到 · 平台让商家退款，商家不会申诉，只能默认认栽",
+  "slug": "delivery-appeal",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

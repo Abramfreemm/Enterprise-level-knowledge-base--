@@ -1,0 +1,23 @@
+{
+  "id": "CS-02",
+  "title": "投诉升级件时间线还原 —— 全班组翻录音的那个晚上，本可以不用熬",
+  "role": "cs",
+  "role_name": "客服与申诉处理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨源取数",
+    "时间线还原",
+    "历史案例召回",
+    "翻译成钱"
+  ],
+  "hook": "升级投诉 24 小时内要出方案 · 事实却散在四套系统里",
+  "slug": "complaint-timeline-rebuild",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

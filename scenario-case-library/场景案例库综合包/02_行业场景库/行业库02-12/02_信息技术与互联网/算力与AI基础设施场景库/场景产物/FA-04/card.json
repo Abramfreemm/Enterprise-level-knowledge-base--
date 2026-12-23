@@ -1,0 +1,23 @@
+{
+  "id": "FA-04",
+  "title": "PUE 能耗月报 —— 报送监管的数字要经得起算，分项缺口要摊开说清",
+  "role": "fa",
+  "role_name": "机房值守运维（动环与基础设施）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "PUE 核算",
+    "分项能效",
+    "监管报送",
+    "整改建议"
+  ],
+  "hook": "PUE 月报是报送监管的合规品 · 分项计量不全时它是倒推着凑出来的",
+  "slug": "pue-monthly-report",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

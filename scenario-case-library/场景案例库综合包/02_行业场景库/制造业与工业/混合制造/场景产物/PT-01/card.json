@@ -1,0 +1,24 @@
+{
+  "id": "PT-01",
+  "title": "收率连续同向偏移的趋势体检",
+  "role": "pt",
+  "role_name": "前段工艺岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "收率趋势",
+    "单批在限内",
+    "物料平衡",
+    "偏差前兆",
+    "造假指纹"
+  ],
+  "hook": "每一批的收率都在内控限里 · 六批连起来看是一条直线往下掉",
+  "slug": "yield-drift",
+  "has_case": true,
+  "library": "混合制造",
+  "source_url": "https://www.workbuddy.cn/space/d/w9bxj1OLC5UDizLRiku2l8"
+}

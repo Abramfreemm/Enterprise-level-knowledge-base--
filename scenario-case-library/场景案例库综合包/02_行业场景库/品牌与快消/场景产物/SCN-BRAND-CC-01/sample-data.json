@@ -1,0 +1,16 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-BRAND-CC-01",
+  "tool": "三平台账单逐单对清器",
+  "inputs": {
+    "platform": "DEMO-平台A",
+    "expected": 100000,
+    "actual": 96500,
+    "items": "退款 2000\n手续费 1500\n优惠券 1000"
+  },
+  "expected_outputs": [
+    "总差额（元）",
+    "差异判因表",
+    "未解释差额"
+  ]
+}

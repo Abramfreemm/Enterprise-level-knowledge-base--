@@ -1,0 +1,23 @@
+{
+  "id": "GO-02",
+  "title": "活动复盘一页纸 —— 六个后台的数，老板要的是同一套",
+  "role": "go",
+  "role_name": "商家运营与增长",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.2",
+  "pain_v": 3,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "活动复盘",
+    "跨源对数",
+    "一页纸",
+    "决策底稿"
+  ],
+  "hook": "复盘会实态：「一到复盘会议，运营、产品、技术谁都说不出具体原因」 · 有赞 WPS 们接不进你的后台",
+  "slug": "campaign-review-onepager",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

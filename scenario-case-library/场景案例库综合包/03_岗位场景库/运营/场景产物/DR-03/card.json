@@ -1,0 +1,21 @@
+{
+  "id": "DR-03",
+  "title": "周报一页纸",
+  "role": "dr",
+  "role_name": "经营数据与口径治理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "四层结构",
+    "三句话结论",
+    "行动清单",
+    "微信群形态"
+  ],
+  "hook": "周报写了三年 · 老板娘从来没有翻到过第二页",
+  "slug": "weekly-onepager",
+  "has_case": true
+}

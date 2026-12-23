@@ -1,0 +1,23 @@
+{
+  "id": "KC-01",
+  "title": "课程目标达成度分析 —— 试卷小分拆到课程目标，CO-2 达成度 0.61 不只算出来，还要讲清为什么",
+  "role": "kc",
+  "role_name": "课堂质量与建设",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.6",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "达成度计算",
+    "归因分析",
+    "持续改进",
+    "认证对齐"
+  ],
+  "hook": "认证要求每门课算达成度 · 交回来的多数是记分册成绩的翻版",
+  "slug": "course-outcome-attainment",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

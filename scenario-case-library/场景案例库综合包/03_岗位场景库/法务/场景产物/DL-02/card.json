@@ -1,0 +1,21 @@
+{
+  "id": "DL-02",
+  "title": "应收账龄三色与催收动作台账",
+  "role": "dl",
+  "role_name": "应收账款与时效抢救",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "账龄五档",
+    "分档动作",
+    "催收留痕",
+    "责任到人"
+  ],
+  "hook": "208 万逾期应收躺在财务的账龄表里 · 没有任何一栏写「谁在催、催到哪一步」",
+  "slug": "aging-collection-ledger",
+  "has_case": true
+}

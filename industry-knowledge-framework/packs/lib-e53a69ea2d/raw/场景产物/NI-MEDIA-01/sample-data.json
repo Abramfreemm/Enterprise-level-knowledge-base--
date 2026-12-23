@@ -1,0 +1,12 @@
+{
+  "_note": "虚构案例 · 演示设定。真实试点以客户导出的文件为准。",
+  "tool": "案例检索诉讼分析器",
+  "customer": "旷真律所",
+  "fields": {
+    "cases": 120,
+    "similar": 14,
+    " adverse": 3,
+    "years": 5,
+    "juris": 1
+  }
+}

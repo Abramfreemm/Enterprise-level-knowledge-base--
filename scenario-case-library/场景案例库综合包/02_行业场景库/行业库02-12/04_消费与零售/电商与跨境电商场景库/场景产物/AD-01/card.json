@@ -1,0 +1,23 @@
+{
+  "id": "AD-01",
+  "title": "广告花费与 ACOS 周复盘",
+  "role": "ad",
+  "role_name": "流量与广告投放",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "ACOS 复盘",
+    "无效花费",
+    "否定关键词",
+    "盈亏平衡"
+  ],
+  "hook": "广告后台每天都是绿的（有点击、有曝光）· 月底一算广告费吃穿了毛利",
+  "slug": "ad-acos-weekly-waste",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

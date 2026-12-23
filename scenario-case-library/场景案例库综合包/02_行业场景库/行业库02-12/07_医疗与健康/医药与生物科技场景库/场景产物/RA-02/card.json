@@ -1,0 +1,23 @@
+{
+  "id": "RA-02",
+  "title": "发补缺口清单与证据定位",
+  "role": "ra",
+  "role_name": "注册事务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "发补管理",
+    "证据盘点",
+    "分工倒排",
+    "时限合规"
+  ],
+  "hook": "发补通知只有五条 · 为了答好它们要翻三个部门和两千公里外的 CRO",
+  "slug": "deficiency-gaplist",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

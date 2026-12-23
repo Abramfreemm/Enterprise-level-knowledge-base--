@@ -1,0 +1,23 @@
+{
+  "id": "FS-02",
+  "title": "头程入仓核对与丢件索赔",
+  "role": "fs",
+  "role_name": "履约与售后",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "头程核对",
+    "隐性丢件",
+    "海外仓对账",
+    "FBA 索赔"
+  ],
+  "hook": "装箱单写着 500 件 · 海外仓系统里只上架了 480 件，没人对过这 20 件去哪了",
+  "slug": "inbound-shortage-claim",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

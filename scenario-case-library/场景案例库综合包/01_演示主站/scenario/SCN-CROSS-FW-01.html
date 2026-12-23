@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>询盘分级与客户背景调查 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-CROSS.html">电商与跨境电商</a><span>›</span><a href="../role/CROSS-CROSS-b2b.html">外贸 B2B 业务</a>询盘分级与客户背景调查</div><div class="wrap"><div class="detail-hd">
+<div class="id" style="font-family:monospace;color:#0052D9;font-size:12px">SCN-CROSS-FW-01 · FW-01</div>
+<h1>询盘分级与客户背景调查</h1>
+<div class="hook">星澜科技外贸邮箱这周涌进十几条 BX-500 的 B2B 批发询盘，其中一条来自德国采购商、开口就要 5,000 只报价；业务员要在有限精力下判断先回哪几条、哪些要先背调，还得回答老板「你凭什么先做这</div>
+<div><span class="tag">电商与跨境电商</span><span class="tag">F旗舰</span><span class="tag">询盘分级</span><span class="tag">客户背调</span><span class="tag">受限方筛查</span><span class="tag">回复优先级</span></div>
+<div class="kv"><span>级别 <b>旗舰</b></span><span>自述评分 <b>11.0</b></span><span>角色 <b>外贸 B2B 业务</b></span><span>工具形态 <b>diagnostic</b></span></div>
+</div>
+
+<div class="panel" style="border:2px solid #0052D9;padding:18px 22px">
+<h2 style="margin-bottom:8px">▶ 现在就演示：询盘分级与客户背景调查器</h2>
+<div style="font-size:12px;color:#4E5969;margin-bottom:10px">看到询盘就连夜报价？对方可能是同行套价。先分级再决定投入。</div>
+<div style="background:#FFF7E6;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400E;margin-bottom:12px">
+演示数据已预填，点「开始计算 / 判定」即可看结果 · 交互工具为我方设计 · 非腾讯原文 · 全部为虚构演示设定</div>
+<iframe class="tool-embed" src="../tools/SCN-CROSS-FW-01.html" loading="eager" scrolling="yes" style="height:720px;margin-top:6px"></iframe>
+<div style="margin-top:10px"><a class="btn" href="../tools/SCN-CROSS-FW-01.html" target="_blank">在新窗口打开完整工具 →</a></div>
+</div>
+
+<div class="panel"><h2>一、这件事现在什么样（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 场景引入页</div>
+<div style="font-size:13px;line-height:1.8;margin-bottom:14px">星澜科技外贸邮箱这周涌进十几条 BX-500 的 B2B 批发询盘，其中一条来自德国采购商、开口就要 5,000 只报价；业务员要在有限精力下判断先回哪几条、哪些要先背调，还得回答老板「你凭什么先做这家」。</div>
+<div class="sec-title" style="font-size:14px;margin:18px 0 8px">痛点 · 每条都有出处</div><div class="pain">询盘辨真伪难：真买家、同行探子、骗样品的混在一起，看到询盘就激动、花大精力做的报价石沉大海<div class="ev">依据：外贸从业者自述（阿里外贸圈）：分不清真买家/同行探子/骗样品的，找客户只会 Google 搜、不会 LinkedIn 深挖关键联系人，花大精力做的报价石沉大海</div></div><div class="pain">找客户只会 Google 搜、不会 LinkedIn 深挖关键联系人与海关数据，背调基本靠猜<div class="ev">依据：外贸从业者自述（阿里外贸圈）：分不清真买家/同行探子/骗样品的，找客户只会 Google 搜、不会 LinkedIn 深挖关键联系人，花大精力做的报价石沉大海</div></div><div class="pain">正规做法要求回询盘前先做受限方（restricted parties）合规筛查，很多小工厂根本不做、收汇与信用风险全靠运气<div class="ev">依据：外贸询盘应答 15 步（Shipping Solutions）：回询盘前须先做受限方（restricted parties）合规筛查；PI 须含双方联系方式/价格条款/付款条件/交易术语/产品明细/交期/银行信息，过于简单会引发合同纠纷</div></div><div class="pain">询盘散在阿里后台、邮箱、WhatsApp，客户档案在业务员个人 Excel，回复时机也没人算时区窗口<div class="ev">依据：外贸开发信与背调（Tradeindata）：客户更可能在上班后 3 小时内查邮件，踩准时区窗口能显著提高回复率；开发信不个性化则石沉大海</div></div></div>
+
+<div class="panel"><h2>二、执行闭环 5 步（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 每一步产出都是下一步输入</div>
+<div class="steps"><div class="step"><b>要素校验 · 先判断询盘信息够不够分级</b><div class="d">逐项检查公司名/域名/联系人/采购量是否齐；缺项不阻塞但降低可信度评分</div></div><div class="step"><b>真实性研判 · 分清真买家/同行/骗样品</b><div class="d">按域名、采购量合理性、问价方式、历史记录判定，标出疑似同行套价</div></div><div class="step"><b>背景调查 · 海关数据与 LinkedIn 线索</b><div class="d">给出公司背景、采购历史、关键联系人线索，逐条带出处</div></div><div class="step"><b>受限方筛查 · 合规初筛</b><div class="d">与受限方/制裁名单初筛比对，命中即标红并说明后果</div></div><div class="step"><b>留证与签批 · 生成询盘分级与背调清单</b><div class="d">A/B/C 分级 + 背调摘要 + 受限方结果 + 回复优先级，含编制审核栏</div></div></div></div>
+
+<div class="panel"><h2>三、要准备什么（页面原文）</h2><div class="pain">· 本周 B2B 询盘导出（多渠道混合）（阿里后台 + 邮箱 + WhatsApp，格式各异）</div><div class="pain">· 受限方/制裁名单库（平时根本不查的合规盲区，星标：信用与合规风险的第一道闸）</div><div class="pain">· 历史成交与黑名单客户台账（曾经骗样品/拖欠的客户，业务员换人就没人记得）</div></div>
+
+<div class="panel"><h2>四、会产出什么（页面原文）</h2><div class="deliver"><div class="d"><div class="kind">正式件本体</div><b>询盘分级与背调清单.xlsx</b><div style="font-size:12px;color:#4E5969">A/B/C 分级 + 回复优先级 + 背调摘要 · 含编制审核栏</div></div><div class="d"><div class="kind">可派发清单</div><b>受限方筛查结果.xlsx</b><div style="font-size:12px;color:#4E5969">逐条筛查 + 命中标红 + 后果说明</div></div><div class="d"><div class="kind">可派发清单</div><b>客户背景调查摘要.xlsx</b><div style="font-size:12px;color:#4E5969">重点客户公司背景/采购历史/联系人线索 + 出处</div></div></div>
+<div style="margin-top:16px;font-size:12px;color:#4E5969">不承诺：不做什么：不替客户判定某个买家一定靠谱或一定是骗子（给出真实性/风险线索与分级）；不代发报价与开发信；受限方筛查只做初筛并标出命中，最终合规定性由人。</div></div>
+
+<div class="panel"><h2>五、可以直接复制的提示词（页面原文）</h2>
+<div class="prompt-box">这周来了十几条 BX-500 的 B2B 批发询盘，帮我分个级，告诉我先回哪几条、哪些要先背调。 三个点：帮我分清哪些像真买家、哪些像同行来套价或骗样品的；重点几家给我查一下公司背景和海关记录；回之前先拿受限方名单筛一遍，命中的标出来。 报价和样品我自己发，你把分级和背调线索给我，拿不准的标出来别下结论。 短是因为询盘分级规则、背调口径、受限方筛查清单都在能力包里了。你只要说清是哪款产品、哪一批询盘。</div>
+<button class="btn" onclick="copyPrompt(this)">复制提示词</button></div>
+
+<div class="panel"><h2>六、人工审批边界</h2>
+<div class="approval"><b>AI 做：</b>跨源读取、逐项核对、生成结论与清单（页面原文闭环步骤）<br><b>人决定：</b>最终准入、改价、停播、赔付与对外承诺（页面原文不承诺清单）<br><b>审批点：</b>正式件签批栏留空，由责任人签署（页面原文）<br><b>工具边界（我方设计）：</b>是否报价与报价条件由业务负责人决定（页面原文）。</div></div>
+
+<div class="panel"><h2>七、现场可能被问到的问题（页面原文）</h2><div class="pain"><b>你能直接判断这家是不是骗子吗？</b><div class="ev">不能下定论。我们给真实性与风险线索、分级建议，最终信不信、要不要合作由人定。</div></div><div class="pain"><b>受限方筛查能替代正式合规审查吗？</b><div class="ev">不能。我们做的是初筛、把命中项标出来，正式的制裁合规定性须由合规或律师确认。</div></div><div class="pain"><b>背调数据准吗？</b><div class="ev">背调基于你提供的海关数据/公开信息线索，结论会标注来源与置信度，关键信息建议再核。</div></div><div class="pain"><b>想回顾完整案例？</b><div class="ev">返回场景引入页，可查看完整案例背景、演示步骤与提示词</div></div></div>
+
+<div class="panel"><h2>来源核对</h2>
+<div style="font-size:12px;line-height:2">
+<div>· 场景引入原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/deep-dives/inquiry-triage-due-diligence.html" target="_blank">点开核对</a></div>
+<div>· Live Demo 原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/live-demos/inquiry-triage-due-diligence.html" target="_blank">点开核对</a></div>
+<div>· 最大差异点（页面原文）：</div>
+</div></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

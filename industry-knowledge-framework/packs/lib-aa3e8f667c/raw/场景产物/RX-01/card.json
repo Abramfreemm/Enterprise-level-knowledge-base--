@@ -1,0 +1,23 @@
+{
+  "id": "RX-01",
+  "title": "12345 工单答复初稿 —— 按三类模板生成可溯源到文号的答复草稿",
+  "role": "rx",
+  "role_name": "12345 诉求承办岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "答复起草",
+    "依据溯源",
+    "禁语自检",
+    "重复答复比对"
+  ],
+  "hook": "回复里一句「已联系解释」就是无效答复，一律退回重办 · 退回一件扣 0.5 分，上不封顶",
+  "slug": "hotline-reply-draft",
+  "has_case": true,
+  "library": "政府与政务服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/oMdo4EEPzzkHh38Gqu6hff"
+}

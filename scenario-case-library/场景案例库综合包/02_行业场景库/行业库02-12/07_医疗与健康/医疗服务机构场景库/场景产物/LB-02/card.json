@@ -1,0 +1,23 @@
+{
+  "id": "LB-02",
+  "title": "重要异常结果追踪清单 —— 报告发出去，不等于管起来了",
+  "role": "lb",
+  "role_name": "检验外送与体检协同",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "异常追踪",
+    "危急值联动",
+    "检后转化",
+    "双签边界"
+  ],
+  "hook": "报告解读人人都在做 · 没人做的是异常结果的「追到底」",
+  "slug": "critical-finding-tracking",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

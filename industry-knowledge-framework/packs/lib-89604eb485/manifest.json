@@ -1,0 +1,19 @@
+{
+  "id": "lib-89604eb485",
+  "name": "电商与跨境电商场景库",
+  "group": "消费与零售",
+  "version": "1.0.0",
+  "sceneCount": 10,
+  "roles": [
+    "外贸 B2B 业务",
+    "履约与售后",
+    "流量与广告投放",
+    "财务对账与合规",
+    "选品与商品运营"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/04_消费与零售/电商与跨境电商场景库",
+  "digest": "9a933297bb010d0ed23670b94814161b51ed5784ce20909eb9eec5cb3b314b6c",
+  "workbench": "工作台.html",
+  "sig": "ODnFtHFXyewAqJz5WDJnJkWNpfhHCHqRF2gyh9D-za7AOJHFR5ksqF1SKKynXY5SLc-KudnB9KsLYphvMd9SBg"
+}

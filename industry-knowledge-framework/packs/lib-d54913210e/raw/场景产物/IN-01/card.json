@@ -1,0 +1,23 @@
+{
+  "id": "IN-01",
+  "title": "督导巡店重点预筛",
+  "role": "in",
+  "role_name": "区域督导（巡店）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "数据预筛",
+    "巡店路线",
+    "重点门店",
+    "异常聚焦"
+  ],
+  "hook": "巡店表 100 多项打勾项 · 但真正出问题的店往往藏在数据里",
+  "slug": "patrol-prescreen",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RA-01",
+  "title": "BLA 卷宗模块间一致性核对",
+  "role": "ra",
+  "role_name": "注册事务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "卷宗质控",
+    "口径咬合",
+    "交叉核对",
+    "证据索引"
+  ],
+  "hook": "每个模块单看都对 · 合在一起讲的是三个略有出入的故事",
+  "slug": "bla-consistency",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

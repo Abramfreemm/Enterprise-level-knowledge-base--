@@ -1,0 +1,23 @@
+{
+  "id": "CM-02",
+  "title": "违规话术踩坑库与案例归档 —— 每次被罚不再白罚，变成下场的避雷依据",
+  "role": "cm",
+  "role_name": "内容合规与风控（守门侧）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "踩坑库",
+    "案例归档",
+    "词库私有化",
+    "合规培训"
+  ],
+  "hook": "被罚过一次才建清单 · 而监管通报每周都在更新，没人筛、没人翻、没人对齐到自己的货盘",
+  "slug": "violation-knowledge-base",
+  "has_case": true,
+  "library": "直播与达人经济场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/vYxSWcJetCCfRuydZRChKq"
+}

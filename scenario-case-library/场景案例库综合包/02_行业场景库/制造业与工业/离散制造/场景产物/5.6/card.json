@@ -1,0 +1,24 @@
+{
+  "id": "5.6",
+  "title": "库存结构与呆滞料复盘",
+  "role": "discrete",
+  "role_name": "PMC / 生产计划（计划）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "存量驱动",
+    "剔除伪呆滞",
+    "图纸公差反查",
+    "四档处置",
+    "安全库存修正建议"
+  ],
+  "hook": "库里躺着 4.47 万 · 一半多其实能用掉",
+  "slug": "5.6-idle-stock-review",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

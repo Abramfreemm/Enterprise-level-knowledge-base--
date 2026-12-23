@@ -1,0 +1,23 @@
+{
+  "id": "FR-01",
+  "title": "生鲜损耗日报与降损动作",
+  "role": "fr",
+  "role_name": "生鲜与损耗管理（生鲜主管/生鲜采购）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "损耗归因",
+    "跨源核对",
+    "温度记录",
+    "降损动作"
+  ],
+  "hook": "生鲜毛利率 19%、行业平均损耗 7% · 卖得越多亏得越多的门店，损耗到底漏在哪一步从来没人说得清",
+  "slug": "fresh-loss-daily",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

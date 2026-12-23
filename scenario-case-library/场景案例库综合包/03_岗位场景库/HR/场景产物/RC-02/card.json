@@ -1,0 +1,21 @@
+{
+  "id": "RC-02",
+  "title": "面试题与量化录用条件生成",
+  "role": "rc",
+  "role_name": "招聘与人才获取（合规切分）",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.5",
+  "pain_v": 3,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "结构化面试",
+    "录用条件量化",
+    "一份文档三用",
+    "量化指标"
+  ],
+  "hook": "面试全靠聊 · 辞退时才发现「不符合要求」四个字在仲裁里等于零",
+  "slug": "interview-criteria-gen",
+  "has_case": true
+}

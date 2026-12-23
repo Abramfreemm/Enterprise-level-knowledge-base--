@@ -1,0 +1,23 @@
+{
+  "id": "YE-02",
+  "title": "低良批次初判快报 —— wafer map 形态比对历史案例，根因假设排好序",
+  "role": "ye",
+  "role_name": "良率与测试工程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "图像形态识别",
+    "历史案例检索",
+    "根因假设排序",
+    "留证"
+  ],
+  "hook": "低良批次人人都在救 · 但初判全靠资深工程师看 map 猜，人一离职经验就清零",
+  "slug": "low-yield-rra",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

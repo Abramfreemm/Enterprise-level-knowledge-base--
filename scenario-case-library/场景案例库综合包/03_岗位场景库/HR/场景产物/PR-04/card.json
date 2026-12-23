@@ -1,0 +1,21 @@
+{
+  "id": "PR-04",
+  "title": "加班费敞口测算",
+  "role": "pr",
+  "role_name": "薪酬与社保数据拼图",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "1.5/2/3 倍",
+    "基数口径",
+    "举证缺口",
+    "给老板的敞口"
+  ],
+  "hook": "老板口头说好月薪里含周六加班费 · 仲裁说举证不能，双倍加班费照付",
+  "slug": "overtime-exposure",
+  "has_case": true
+}

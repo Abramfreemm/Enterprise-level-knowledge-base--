@@ -1,0 +1,23 @@
+{
+  "id": "YY-01",
+  "title": "票务预约与实名制 · 退票梯次与黄牛识别",
+  "role": "yy",
+  "role_name": "运营 / 票务 / 游客服务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "实名购票",
+    "退票梯次",
+    "85%公开",
+    "异常识别"
+  ],
+  "hook": "表面看是卖票收钱 · 实际是实名绑定、退票梯次、85%公开销售三套口径对不齐，现场必乱",
+  "slug": "ticketing-realtime",
+  "has_case": true,
+  "library": "文旅与体育",
+  "source_url": "https://www.workbuddy.cn/space/d/0uQYWRxqyJ4hiNfgesApuB"
+}

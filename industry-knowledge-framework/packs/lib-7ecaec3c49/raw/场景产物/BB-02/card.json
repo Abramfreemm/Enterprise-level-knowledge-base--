@@ -1,0 +1,23 @@
+{
+  "id": "BB-02",
+  "title": "课评个性化生成 —— 把「上课认真」换成这个孩子这节课做过的事",
+  "role": "bb",
+  "role_name": "授课教师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "个性化生成",
+    "家长触达",
+    "事实溯源",
+    "教师确认"
+  ],
+  "hook": "家长不是不想看课评 · 是「上课认真、有进步」这六个字实在没什么可看的",
+  "slug": "lesson-review",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "CL-02",
+  "title": "拒赔纠纷证据链整理包 —— 把散在六处的证据按争议要件拉直",
+  "role": "cl",
+  "role_name": "理赔与纠纷应对",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.2",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "证据链整理",
+    "时间线",
+    "判例对照",
+    "担责纵深"
+  ],
+  "hook": "法庭不问你赔不赔，问你「当时问了什么、说了什么、签了什么」 · 证据在六个系统里，答辩期只有十五天",
+  "slug": "dispute-evidence-pack",
+  "has_case": true,
+  "library": "保险场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/U3GU1u15RU7MQPo0M7LLMY"
+}

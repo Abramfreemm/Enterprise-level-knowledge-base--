@@ -1,0 +1,23 @@
+{
+  "id": "WX-02",
+  "title": "战败线索复盘与激活",
+  "role": "wx",
+  "role_name": "网销获客",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.6",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "战败归类",
+    "沉睡线索",
+    "激活话术",
+    "复盘"
+  ],
+  "hook": "战败原因写在表里没人看 · 冷线索每搁一个月就更凉一分",
+  "slug": "lost-lead-reactivation",
+  "has_case": true,
+  "library": "汽车流通与出行服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Mf7UeWIN8dCa54nrYHGJ4P"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "GO-03",
+  "title": "低动销商家诊断与套餐结构建议 —— 卖爆不等于卖赚，核销率才是钱",
+  "role": "go",
+  "role_name": "商家运营与增长",
+  "tier": "S标准",
+  "truth": "T3+T4",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "低动销诊断",
+    "套餐结构",
+    "核销率",
+    "定价建议"
+  ],
+  "hook": "抖音推送式团购核销率仅 50-60%、美团搜索模式 90%+ · 牛杂店备货 150 份一天卖 1000 份被迫闭店",
+  "slug": "low-sales-diagnosis-and-offering",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

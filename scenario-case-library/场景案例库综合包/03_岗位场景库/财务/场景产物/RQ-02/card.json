@@ -1,0 +1,21 @@
+{
+  "id": "RQ-02",
+  "title": "报销单合规预审",
+  "role": "rq",
+  "role_name": "资金与收付",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "十看法",
+    "退单理由",
+    "抬头税号",
+    "留证"
+  ],
+  "hook": "报销单看着天天在过、实际天天在扯皮 · 退单的话术和依据，才是财务最缺的",
+  "slug": "expense-precheck",
+  "has_case": true
+}

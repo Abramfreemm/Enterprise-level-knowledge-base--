@@ -1,0 +1,21 @@
+{
+  "id": "HC-01",
+  "title": "月度人力成本一页纸",
+  "role": "hc",
+  "role_name": "人力成本与绩效（给老板的那层）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "成本构成",
+    "环比归因",
+    "人均效能",
+    "给老板的一页"
+  ],
+  "hook": "老板问「这个月人力成本怎么多了 8 万」· HR 翻了半小时 Excel 也说不出个准数",
+  "slug": "labor-cost-onepager",
+  "has_case": true
+}

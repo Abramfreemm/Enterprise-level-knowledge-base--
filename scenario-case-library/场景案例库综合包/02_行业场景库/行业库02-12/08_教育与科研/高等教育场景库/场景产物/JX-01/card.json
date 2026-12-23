@@ -1,0 +1,23 @@
+{
+  "id": "JX-01",
+  "title": "期末试卷分析报告批量生成 —— 全院 47 门课的成绩分布、知识点达成度与三级签字栏，一门都不能拖到下学期",
+  "role": "jx",
+  "role_name": "教学运行与考务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "17.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 1,
+  "tags": [
+    "批量生成",
+    "达成度预警",
+    "成绩校验",
+    "模板对齐"
+  ],
+  "hook": "每门考试课每学期必交的试卷分析 · 交回来的多数是套话和「学生基础差」",
+  "slug": "exam-paper-analysis-batch",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

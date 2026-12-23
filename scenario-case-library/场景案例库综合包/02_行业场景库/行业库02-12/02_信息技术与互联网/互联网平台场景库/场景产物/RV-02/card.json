@@ -1,0 +1,23 @@
+{
+  "id": "RV-02",
+  "title": "恶意差评识别与申诉证据包 —— 一次申诉机会，证据链要一次凑齐",
+  "role": "rv",
+  "role_name": "评价治理与申诉",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "恶意差评",
+    "申诉证据",
+    "账号行为",
+    "黑产对抗"
+  ],
+  "hook": "删一条差评黑产收 300-800 元 · 美团规则：同一评价仅可申诉一次、48 小时出结果",
+  "slug": "malicious-review-evidence-pack",
+  "has_case": true,
+  "library": "互联网平台场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/j1YaMwMBa4HgOSAewkIg98"
+}

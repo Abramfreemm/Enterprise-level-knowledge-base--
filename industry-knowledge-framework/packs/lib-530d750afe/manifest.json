@@ -1,0 +1,15 @@
+{
+  "id": "lib-530d750afe",
+  "name": "制造业_工业",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 6,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/制造业_工业",
+  "digest": "993576bff4f83da93b01c9eaa3a274f42ed1480e8fde42a416ae81c4f5fbb574",
+  "workbench": null,
+  "sig": "U26WWO4ENsZOnOkuC-UsjszyU4IDtGBOVpPramdCZynSPNA-ufCi5fpVK40wea8B2W5eznv04_CHmh724gILBA"
+}

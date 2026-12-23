@@ -1,0 +1,23 @@
+{
+  "id": "GE-02",
+  "title": "井史复杂情况案例库检索 —— 「这口井当年卡钻是谁处理的」不再靠老师傅还在不在",
+  "role": "ge",
+  "role_name": "地质与钻探技术",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "历史检索",
+    "非结构化读取",
+    "特征对齐",
+    "留证"
+  ],
+  "hook": "井队处理复杂情况靠老队长的记忆 · 这行最年轻的机长已经 48 岁，记性再好也带不走档案柜",
+  "slug": "well-history-cases",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

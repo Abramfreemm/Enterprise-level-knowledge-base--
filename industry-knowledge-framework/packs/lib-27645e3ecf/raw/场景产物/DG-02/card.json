@@ -1,0 +1,23 @@
+{
+  "id": "DG-02",
+  "title": "跨单据一致性校验",
+  "role": "dg",
+  "role_name": "单证关务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "单单一致",
+    "跨源比对",
+    "件重尺",
+    "金额对齐"
+  ],
+  "hook": "一票货的发票、箱单、提单各说各话 · 发票写 100 台、箱单写 96 台，对不上就是退单加查验",
+  "slug": "docs-consistency",
+  "has_case": true,
+  "library": "港航机场与轨道交通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Dv4aSqGXW0M41nCXo0qcFp"
+}

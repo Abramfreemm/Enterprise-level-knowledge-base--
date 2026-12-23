@@ -1,0 +1,21 @@
+{
+  "id": "CR-02",
+  "title": "逾期应收账龄分档与差异化催收方案",
+  "role": "cr",
+  "role_name": "回款、额度与应收风险",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "账龄分档",
+    "诉讼时效",
+    "债权凭证",
+    "催收留痕"
+  ],
+  "hook": "账龄表每月都做 · 诉讼时效那一栏从来没人填",
+  "slug": "ar-aging-collection",
+  "has_case": true
+}

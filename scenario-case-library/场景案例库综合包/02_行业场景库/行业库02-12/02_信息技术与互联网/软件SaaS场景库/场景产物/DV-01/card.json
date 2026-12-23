@@ -1,0 +1,23 @@
+{
+  "id": "DV-01",
+  "title": "API 文档与代码同步巡检 —— 75% 的生产 API 和它们的规范对不上",
+  "role": "dv",
+  "role_name": "研发与开发者文档",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "文档漂移",
+    "同步巡检",
+    "API 治理",
+    "示例核对"
+  ],
+  "hook": "44% 的开发者只能直接翻源码理解 API 行为 · 过时文档的利息，在客户联调卡住那一刻到期",
+  "slug": "api-doc-code-sync-audit",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

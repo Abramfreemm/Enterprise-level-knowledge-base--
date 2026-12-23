@@ -1,0 +1,23 @@
+{
+  "id": "CM-01",
+  "title": "基于本行档案的尽调报告初稿 —— 数字全部来自本行系统、每段可溯源",
+  "role": "cm",
+  "role_name": "客户经理与贷前尽调",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "跨源取数",
+    "非结构化阅读",
+    "报告生成",
+    "证据引用"
+  ],
+  "hook": "调查报告看起来是写作活 · 实际上八成时间在抄材料和录数据",
+  "slug": "credit-report-draft",
+  "has_case": true,
+  "library": "银行场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZmFMYgh6tOecWzRaXE48qZ"
+}

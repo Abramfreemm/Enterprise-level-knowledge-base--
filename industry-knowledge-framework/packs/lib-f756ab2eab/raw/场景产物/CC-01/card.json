@@ -1,0 +1,23 @@
+{
+  "id": "CC-01",
+  "title": "管网巡检记录与历史隐患台账比对",
+  "role": "cc",
+  "role_name": "管网运行与安检",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "巡检记录",
+    "补登识别",
+    "隐患闭环",
+    "第三方施工"
+  ],
+  "hook": "巡检仪显示每天 108 条巡检都完成了 · 三个月前那段被施工碾压过的管段，隐患台账里还挂着「整改中」",
+  "slug": "patrol-history",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

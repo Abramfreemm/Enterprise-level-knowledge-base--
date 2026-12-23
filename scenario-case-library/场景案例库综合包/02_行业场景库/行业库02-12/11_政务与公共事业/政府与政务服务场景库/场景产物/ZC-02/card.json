@@ -1,0 +1,23 @@
+{
+  "id": "ZC-02",
+  "title": "政策问答库建设 —— 把一份新文件拆成带文号出处的问答对",
+  "role": "zc",
+  "role_name": "政策与事项管理岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "政策拆解",
+    "问答生成",
+    "口径溯源",
+    "知识库达标"
+  ],
+  "hook": "考核要求知识库每类都要有、缺一类扣 0.5 分 · 但把 30 页文件拆成几十条问答是纯苦力活，永远排不进日程",
+  "slug": "policy-qa-base",
+  "has_case": true,
+  "library": "政府与政务服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/oMdo4EEPzzkHh38Gqu6hff"
+}

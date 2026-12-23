@@ -1,0 +1,23 @@
+{
+  "id": "CM-02",
+  "title": "报废归因帕累托周报 —— 客户资料问题与制程问题分开算，改善才有靶子",
+  "role": "cam",
+  "role_name": "CAM 工程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "帕累托分析",
+    "归因分类",
+    "跨源取数",
+    "改善闭环"
+  ],
+  "hook": "报废人人都在记 · 但客户资料问题混在制程问题里，被客户坑的账算不到客户头上",
+  "slug": "pcb-scrap-pareto",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

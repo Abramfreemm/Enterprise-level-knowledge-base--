@@ -1,0 +1,23 @@
+{
+  "id": "OP-02",
+  "title": "信号投诉根因关联 —— 用户说没信号，数要说清是哪一段的锅",
+  "role": "op",
+  "role_name": "网络质量优化",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "排除性结论",
+    "时间线还原",
+    "责任边界"
+  ],
+  "hook": "投诉单上写着「信号差」 · 真正要回答的是「谁的锅」",
+  "slug": "signal-complaint-root-cause",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

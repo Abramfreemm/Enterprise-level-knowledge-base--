@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>成分合规三库查证器 · 成分合规三库查证 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../scenario/SCN-BRAND-AA-01.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_本品配方表.xlsx</td><td>配方师刚提交的原料清单 —— 包含 28 项组分与各自目标浓度</td><td>配方师维护 · 本次首发</td></tr><tr><td>02_已使用化妆品原料目录_2021版.xlsx</td><td>《化妆品安全技术规范》收录的已使用原料目录 —— 2021 版为现行版</td><td>法规岗维护 · 2024-08 拿到最新勘误</td></tr><tr><td>03_化妆品限用组分表_2015版.xlsx</td><td>《化妆品安全技术规范》限用组分表 —— 含 47 类限用原料的最高浓度与标签强制要求</td><td>法规岗维护 · 2024-04 增补</td></tr><tr><td>04_化妆品禁用原料表_2015版.xlsx</td><td>《化妆品安全技术规范》禁用组分表 —— 含 1,284 项禁用原料</td><td>法规岗维护 · 2024-04 增补</td></tr><tr><td>05_新品立项需求书.docx</td><td>市场部转过来的立项需求 —— 上市窗口 2027-03 樱花季</td><td></td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>新原料申请单与供应商 TDS（PDF，中英混排）（研发立项时随邮件转来，登记号与限量信息埋在附页）</li><li>《已使用化妆品原料目录》与禁限用组分表（导出表格）（药监公开数据整理版，半年更新一次）</li><li>本品现有配方台账（Excel）（法规专员自己维护，含在用原料与最高历史用量）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">成分合规三库查证器</h1>
+  <div class="meta">AA-01 · 标准 · 自述评分 6.7 · 产品法规与标签合规</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">原料名称</label><input type="text" data-k="ingredient" value="DEMO-原料A"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="registry" checked><span>已查注册库</span></label></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="standard"><span>已查标准库</span></label></div>
+<div class="fld"><label class="chk"><input type="checkbox" data-k="regulation" checked><span>已查法规库</span></label></div>
+<div class="fld"><label class="lbl">证据编号</label><input type="text" data-k="evidence" value="E-2026-001"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：三库全勾才算查完；缺任一库标黄提示补查。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 要素校验 · 先判断这批材料够不够查</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">逐项核对 TDS 上的中文名、INCI 名、CAS 号、供应商与批次；缺 CAS 号不阻塞，但标注「目录比对按名称模糊匹配，需人工复核」</span></div><div class="item"><span class="k">第2步 目录比对 · 逐条对上已使用原料目录</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">命中的写明目录序号与历史使用上限；未命中的单列，标注「目录外原料」并提示后续路径（安全评估或更换）</span></div><div class="item"><span class="k">第3步 限量核对 · 禁限用与防腐剂限量的阈值检查</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">对照禁限用组分表，超限或贴限的标红，并给出限值出处条款号</span></div><div class="item"><span class="k">第4步 历史交叉 · 与现有配方台账对齐</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">检查该原料是否已在其他产品使用过、历史备案是否留过档——避免同一原料在不同产品线重复查证、口径不一</span></div><div class="item"><span class="k">第5步 依据汇编 · 生成带出处的合规查证底稿</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">每条结论挂来源（目录条目/TDS 页码/法规条款），结论栏留空给人填，附签批栏</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">研发送来新原料立项申请（如「包裹视黄醇 PRO」），两天内要出合规意见，老板会问「这个原料敢不敢用在备案里」。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>《已使用化妆品原料目录》收载近 9000 种，每引一个新原料都要人工核对是否在目录内、是否触及禁限用，一次漏查备案即被驳回<div class="hint">依据：《已使用化妆品原料目录》收载近 9000 种，每引入新原料都要人工核对是否在目录内、是否触及禁限用，一次漏查备案即被驳回；备案链条层层前置</div></li><li>完整版安评落地后，单一原料全套毒理试验外送约 20 万元、周期延长 3-6 个月——能靠文献与使用历史先筛掉一轮，就能少花这笔钱<div class="hint">依据：界面新闻：化妆品完整版安评落地后，单一原料全套毒理试验外送约 20 万元，检测周期延长 3-6 个月</div></li><li>功效宣称依据分文献资料、研究数据、功效评价试验三类，免予摘要的仅限感官可直接识别类——原料查证的留档格式直接决定后续宣称能不能挂上<div class="hint">依据：《化妆品功效宣称评价规范》：依据分文献资料、研究数据、功效评价试验三类，原料查证的留档格式直接决定后续宣称能否挂上</div></li><li>查证要同时看药监目录、权威评估结论、供应商技术文件三个来源，分别散在监管网站、外文数据库和邮箱附件里，法规质量四合一的岗位一个人拼<div class="hint">依据：德玛生物法规专员 JD：国内+韩国法规跟踪、备案注册、送检、安全风险评估、不良反应监测、客服法规后援、六部门内训——法规质量四合一的真实岗位</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>原料是否准入由法规负责人判定（我方设计·非原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/l4pA75oIpjbRCHpf4UPpmu/0/deep-dives/ingredient-compliance.html" target="_blank">腾讯场景库 · AA-01 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+var CHECKS=[{"key": "registry", "label": "已查注册库"}, {"key": "standard", "label": "已查标准库"}, {"key": "regulation", "label": "已查法规库"}];
+function run(){
+  var rows=[], go=0, nogo=0;
+  var items = CHECKS;
+  items.forEach(function(f){
+    var ok = val(f.key)===true || val(f.key)==='true';
+    var v = val(f.key);
+    rows.push({cells:[f.label, (typeof v==='boolean'?(v?'已确认':'未确认'):v), ok?'Go':'No-Go'], cls:ok?'green':'red'});
+    if(ok) go++; else nogo++;
+  });
+  var rate = items.length? go/items.length*100:0;
+  LAST = table(['检查项','当前值','判定'],rows)
+    + row('可播项',go,'v-green') + row('不可播项',nogo,'v-red') + row('可播率',pct(rate));
+  $('#result').innerHTML=LAST;
+}
+
+
+function doExport(){
+  var name='SCN-BRAND-AA-01_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

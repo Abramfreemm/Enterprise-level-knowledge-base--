@@ -1,0 +1,21 @@
+{
+  "id": "EV-02",
+  "title": "活动预算表与对账",
+  "role": "ev",
+  "role_name": "活动与展会",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "超支 1.4 万",
+    "分项对账",
+    "差异原因",
+    "明年预算的依据"
+  ],
+  "hook": "预算 17.2 万、实际 18.6 万 · 超的 1.4 万里，9 千是特装加急、5 千是当天下午的临时印刷",
+  "slug": "event-budget-reconcile",
+  "has_case": true
+}

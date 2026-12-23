@@ -1,0 +1,24 @@
+{
+  "id": "PE-01",
+  "title": "三份文件工艺指标一致性核对",
+  "role": "pe",
+  "role_name": "工艺技术员",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "重大隐患第十七条",
+    "工艺卡片",
+    "操作规程",
+    "指标一致性",
+    "法定必查"
+  ],
+  "hook": "操作规程、工艺卡片、DCS 报警值三份文件各写一个上限 · 法律要求它们必须一致",
+  "slug": "spec-consistency",
+  "has_case": true,
+  "library": "流程制造",
+  "source_url": "https://www.workbuddy.cn/space/d/frmHk2EutuzPEJEw8Xk2OC"
+}

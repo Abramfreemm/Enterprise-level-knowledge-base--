@@ -1,0 +1,21 @@
+{
+  "id": "CI-03",
+  "title": "展会名片分级与跟进清单",
+  "role": "ci",
+  "role_name": "客户情报与风险",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "86 张名片",
+    "ABC 分级",
+    "72 小时窗口",
+    "顺习惯不逆习惯"
+  ],
+  "hook": "展会上收了 86 张名片 · 三周后还在抽屉里，A 级客户已经被对手跟了两轮",
+  "slug": "bizcard-triage",
+  "has_case": true
+}

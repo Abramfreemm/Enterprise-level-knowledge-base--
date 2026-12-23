@@ -1,0 +1,23 @@
+{
+  "id": "NY-01",
+  "title": "写种植方案：从自家地块档案和历史农事台账起稿",
+  "role": "ny",
+  "role_name": "生产农事",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "数据驱动",
+    "地块档案",
+    "茬口安排",
+    "客户第一问"
+  ],
+  "hook": "方案看起来写得满满当当 · 其实是把去年的抄一遍，品种和播期对不上自家地块",
+  "slug": "planting-plan",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

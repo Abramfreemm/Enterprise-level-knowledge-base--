@@ -1,0 +1,23 @@
+{
+  "id": "PM-02",
+  "title": "历史观点回顾验证 —— 当年推的票到底对了没",
+  "role": "pm",
+  "role_name": "投资与组合岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.7",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "回顾验证",
+    "预测对照",
+    "投决复盘",
+    "独占数据"
+  ],
+  "hook": "全市场每年约二十万份研报 · 几乎没有一份被回头验证过",
+  "slug": "view-retrospective-validation",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

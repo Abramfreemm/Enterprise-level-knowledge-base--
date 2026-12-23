@@ -1,0 +1,23 @@
+{
+  "id": "MR-02",
+  "title": "结算清单上传前的双口径核对 —— 首页和清单的主诊断，本来就不是一回事",
+  "role": "mr",
+  "role_name": "编码与医保结算",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "双口径核对",
+    "无效主诊断拦截",
+    "完整率",
+    "逐例留证"
+  ],
+  "hook": "清单 193 项「有则必填」 · 复制首页直接生成的那些，错在看不见的地方",
+  "slug": "settlement-checklist-dual-check",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

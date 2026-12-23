@@ -1,0 +1,23 @@
+{
+  "id": "OP-01",
+  "title": "定期报告一致性校验 —— 更正公告的代价是董事会的脸",
+  "role": "op",
+  "role_name": "运营与信披岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.1",
+  "pain_v": 4,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "一致性校验",
+    "勾稽比对",
+    "跨源核对",
+    "防更正公告"
+  ],
+  "hook": "「下跌」被写成「喜爱爹」的那份年报 · 后面跟着 20 家基金公司的警示函",
+  "slug": "periodic-report-consistency",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

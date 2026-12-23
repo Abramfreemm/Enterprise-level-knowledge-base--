@@ -1,0 +1,18 @@
+{
+  "id": "lib-34faebf648",
+  "name": "财税人社与市场监管场景库",
+  "group": "政务与公共事业",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "信用归集与风险监测岗",
+    "执法办案与法制审核岗",
+    "窗口经办与咨询答复岗",
+    "诉求受理与分派岗"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/11_政务与公共事业/财税人社与市场监管场景库",
+  "digest": "9b6615c4f74948d93026e5e1904db341ee5f808831411cd97e98365bebcbe158",
+  "workbench": "工作台.html",
+  "sig": "mIgK2OxZJIfgeT5kZZNjCI5vxlENHH1qQDSMt7wFHmgq4F_nElvZ_5db1Ri2biIKe0qYKs_2BMrz0pRMtt3UCg"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ZK-02",
+  "title": "收件材料预审 —— 齐全性与形式要件初检，出一张补正清单",
+  "role": "zk",
+  "role_name": "综合窗口受理岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.4",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "材料核对",
+    "形式要件",
+    "补正清单",
+    "容缺标注"
+  ],
+  "hook": "收错件退回去，群众要再跑一趟 · 退件率是综窗考核硬指标，但形式要件有几百种",
+  "slug": "material-precheck",
+  "has_case": true,
+  "library": "政府与政务服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/oMdo4EEPzzkHh38Gqu6hff"
+}

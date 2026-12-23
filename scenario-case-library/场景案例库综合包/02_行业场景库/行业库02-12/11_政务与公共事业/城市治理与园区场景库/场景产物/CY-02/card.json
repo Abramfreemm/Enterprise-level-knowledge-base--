@@ -1,0 +1,24 @@
+{
+  "id": "CY-02",
+  "title": "领导批示件智能立项与督办台账 —— 批示到办结闭环",
+  "role": "cy",
+  "role_name": "城运研判员 · 受理立案与督办",
+  "tier": "F旗舰",
+  "truth": "T2",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "批示立项",
+    "阶段反馈",
+    "到期预警",
+    "督办台账",
+    "广安范例"
+  ],
+  "hook": "47 件批示要全流程闭环 · 漏一件就是巡察点名",
+  "slug": "leader-directive-tracker",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

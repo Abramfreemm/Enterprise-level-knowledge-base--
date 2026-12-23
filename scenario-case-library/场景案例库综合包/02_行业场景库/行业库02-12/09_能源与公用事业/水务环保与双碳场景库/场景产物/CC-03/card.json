@@ -1,0 +1,23 @@
+{
+  "id": "CC-03",
+  "title": "督察整改台账与销号材料汇编 —— 一项整改一套证据，销号不靠临阵翻箱",
+  "role": "cc",
+  "role_name": "环保合规与督察应对",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "督察整改",
+    "销号",
+    "证据组卷",
+    "调度报表"
+  ],
+  "hook": "整改任务清单化销号制 · 但「完成一个销号一个」的前提是——每项整改的证据都得配得齐",
+  "slug": "inspection-rectification-dossier",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

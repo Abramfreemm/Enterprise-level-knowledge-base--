@@ -1,0 +1,23 @@
+{
+  "id": "JZ-01",
+  "title": "矫正方案个性化生成 —— 一人一策，别再让方案成为追责通报里的那个证据",
+  "role": "jz",
+  "role_name": "社区矫正与人民调解",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "个性化生成",
+    "风险评估",
+    "分级管理",
+    "台账联动"
+  ],
+  "hook": "方案套模板、连文化程度都填错 · 出了事，这份方案就是处分决定书里的原话",
+  "slug": "correction-plan-personalized",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

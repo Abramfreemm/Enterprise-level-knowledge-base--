@@ -1,0 +1,16 @@
+{
+  "_label": "虚构案例 · 演示设定（非真实客户数据）",
+  "scn_id": "SCN-LIVE-CC-02",
+  "tool": "口误纠错与回放定位器",
+  "inputs": {
+    "session": "DEMO-SESSION-01",
+    "script_line": "本品温和配方，适合日常清洁",
+    "spoken": "本品温和配方，适合日常清洁，还能杀菌治病",
+    "timestamp": "00:23:15"
+  },
+  "expected_outputs": [
+    "差异句识别",
+    "风险等级",
+    "证据包索引"
+  ]
+}

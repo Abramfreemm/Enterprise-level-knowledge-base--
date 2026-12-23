@@ -1,0 +1,23 @@
+{
+  "id": "DL-02",
+  "title": "竣工资料归档缺口核查",
+  "role": "dl",
+  "role_name": "项目交付经理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.2",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "变更闭环追踪",
+    "归档缺口定位",
+    "口头变更留痕",
+    "回款前置条件"
+  ],
+  "hook": "竣工验收那天资料箱是满的 · 两年后索赔要用时，才发现关键那几页从来没有进过箱子",
+  "slug": "asbuilt-archive-gap",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

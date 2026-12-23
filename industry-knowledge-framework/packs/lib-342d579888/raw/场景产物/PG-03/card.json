@@ -1,0 +1,23 @@
+{
+  "id": "PG-03",
+  "title": "基金申报书合规自查 —— 活页匿名纪律、限项规定、预算勾稽与「AI 味」风险提示，落笔之前先过一遍",
+  "role": "pg",
+  "role_name": "评估认证与申报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "合规自查",
+    "匿名化检查",
+    "预算勾稽",
+    "AI味提示"
+  ],
+  "hook": "活页里出现一个「我院」就是取消参评资格 · 而「AI 写的本子一眼假」已成函评出局红线",
+  "slug": "grant-application-compliance",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

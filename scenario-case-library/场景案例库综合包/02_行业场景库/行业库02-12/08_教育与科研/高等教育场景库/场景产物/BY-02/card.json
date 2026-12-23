@@ -1,0 +1,23 @@
+{
+  "id": "BY-02",
+  "title": "毕业去向登记佐证核验 —— 逐人对照去向类型界定核验佐证材料，只做真实性与完整性检查，不碰落实率本身",
+  "role": "by",
+  "role_name": "毕业与就业出口",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.0",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "佐证核验",
+    "异常识别",
+    "红线合规",
+    "台账管理"
+  ],
+  "hook": "就业数据保真是「不可触摸的高压线」 · 7 所高校 60 人被问责的那件事，本来只是「催齐就算」",
+  "slug": "employment-evidence-verify",
+  "has_case": true,
+  "library": "高等教育场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ"
+}

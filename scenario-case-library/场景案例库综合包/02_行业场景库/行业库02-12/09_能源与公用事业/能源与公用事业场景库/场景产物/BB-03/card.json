@@ -1,0 +1,23 @@
+{
+  "id": "BB-03",
+  "title": "受限空间作业票开工前核验",
+  "role": "bb",
+  "role_name": "检修与设备管理",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "作业票",
+    "开工前核验",
+    "隔离清单",
+    "保命栏位"
+  ],
+  "hook": "作业票每一栏都填了 · 应加 11 块盲板的隔离清单，票面上只写了 3 块——这种票历史上都「合格」",
+  "slug": "confined-space-permit",
+  "has_case": true,
+  "library": "能源与公用事业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3QbuBw4eHQWmUTjUd2asiO"
+}

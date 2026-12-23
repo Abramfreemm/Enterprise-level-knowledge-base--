@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>教学检查材料清单核对：五类材料、96 位老师，缺谁缺哪份 · EDU-HE-02 · 教育行业场景案例</title><style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:9px 14px;font-size:12px;color:#92400E;margin-bottom:14px;line-height:1.7}
+.banner a{float:right;color:#0052D9;font-weight:600;margin-left:14px}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.header h1{font-size:20px;font-weight:600;margin-bottom:4px}
+.header .meta{font-size:12px;opacity:.9}
+.card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.card h2{font-size:15px;color:#0052D9;margin-bottom:12px;font-weight:600}
+.card h2 .n{display:inline-block;background:#0052D9;color:#fff;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;font-size:12px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.f label{font-size:12px;color:#4E5969;display:block;margin-bottom:4px}
+.f input,.f select{width:100%;padding:8px 10px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;color:#1D2129;background:#fff}
+.actions{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:#0052D9;color:#fff;border:none;border-radius:7px;padding:9px 18px;font-size:13px;cursor:pointer}
+.btn.g{background:#fff;color:#0052D9;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border:1px solid #D6E4FF;border-radius:8px;padding:16px;font-size:13px;min-height:60px;line-height:1.9}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}
+.result th,.result td{border:1px solid #D6E4FF;padding:6px 8px;text-align:left}
+.result th{background:#E8F0FE;color:#003CAB}
+.hint{font-size:12px;color:#4E5969;margin-top:10px;line-height:1.8}
+.item{padding:9px 0;border-bottom:1px solid #D6E4FF;font-size:13px}
+.item:last-child{border-bottom:none}
+.item .k{color:#0052D9;font-weight:600}
+.item .v{color:#4E5969;font-size:12px;margin-left:8px}
+.src{font-size:12px;color:#4E5969;line-height:1.9}
+.src a{color:#0052D9}
+.warn{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;font-size:12px;color:#92400E;line-height:1.8}
+.good{background:#E8F0FE;border-left:3px solid #0052D9;padding:12px 14px;font-size:12px;color:#003CAB;line-height:1.8}
+ul{padding-left:20px;font-size:13px;line-height:2}
+@media(max-width:640px){.wrap{padding:12px}.banner a{float:none;display:block;margin:6px 0 0}}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>来源场景：</b>WorkBuddy 高等教育场景库 JX-02（链接内）+ 高校「填报经济」调研。<b>我方设计 · 非原文：</b>判定逻辑与工具实现。演示数据均为虚构设定。
+<a href="../index.html">← 返回场景库</a></div>
+<div class="header"><h1>教学检查材料清单核对：五类材料、96 位老师，缺谁缺哪份</h1>
+<div class="meta">EDU-HE-02 · 教学秘书（教学运行与考务） · 高等教育 · 普通本科/高职 · decision</div></div>
+<div class="card" style="border:2px solid #0052D9">
+<h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+<div class="grid"><div class="f"><label>教师人数</label><input data-k="teachers" data-t="number" data-d="96" value="96"></div>
+<div class="f"><label>大纲实交数</label><input data-k="syllabus" data-t="number" data-d="90" value="90"></div>
+<div class="f"><label>日历实交数</label><input data-k="calendar" data-t="number" data-d="84" value="84"></div>
+<div class="f"><label>教案实交数</label><input data-k="plan" data-t="number" data-d="88" value="88"></div>
+<div class="f"><label>成绩分析实交数</label><input data-k="analysis" data-t="number" data-d="76" value="76"></div></div>
+<div class="actions"><button class="btn" onclick="run()">开始计算 / 判定</button><button class="btn g" onclick="resetAll()">重置</button><button class="btn g" onclick="exportCSV()">导出 CSV</button></div>
+</div>
+<div class="card"><h2><span class="n">2</span>输出结果</h2><div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+<div class="hint">判定逻辑（我方设计 · 非原文）：见本页脚本 calc() 函数；所有计算在浏览器本地完成，不上传任何数据。</div></div>
+<div class="card"><h2><span class="n">3</span>真实业务场景与价值</h2>
+<div class="src"><b>角色：</b>教学秘书（教学运行与考务）　|　<b>行业：</b>高等教育 · 普通本科/高职<br>
+<b>触发：</b>期初教学检查通知：两周内各学院完成教学大纲、教学日历、教案、成绩分析、调停课手续五类材料自查。96 位老师，往年靠教学秘书在 Excel 里手动打勾——系统里有上传记录、共享盘有目录、微信里说交了，三边对不上。<br><b>痛点：</b>真正卡住流程的不是领导签字（往往当天完成），而是「催 50 个老师交材料」；缺谁、缺哪份、催了几次，没有一个逐人视图。<br>
+<b>价值：</b>三个来源的实交状态第一次并排可见；催收从全员通知变成点名清单<br><b>规模：</b>一个教学秘书平均服务 75 名教职工、3134 名学生；岗位职责清单长达 36 项</div>
+<div class="src" style="margin-top:10px">来源：<a href="https://www.workbuddy.cn/space/d/OQRL07vPgzBflnGwXKUfvZ" target="_blank">WorkBuddy 高等教育场景库 JX-02（链接内）+ 高校「填报经济」调研</a></div></div>
+<div class="card"><h2><span class="n">4</span>输入项说明（我方设计 · 非原文）</h2><div class="item"><span class="k">教师人数</span><span class="v">键：teachers · 演示值 96 · 应交基数</span></div>
+<div class="item"><span class="k">大纲实交数</span><span class="v">键：syllabus · 演示值 90 · 教学大纲</span></div>
+<div class="item"><span class="k">日历实交数</span><span class="v">键：calendar · 演示值 84 · 教学日历</span></div>
+<div class="item"><span class="k">教案实交数</span><span class="v">键：plan · 演示值 88 · 教案</span></div>
+<div class="item"><span class="k">成绩分析实交数</span><span class="v">键：analysis · 演示值 76 · 成绩分析（补交）</span></div></div>
+<div class="card"><h2><span class="n">5</span>星标素材</h2><div class="good">上学期教学检查整改台账——这份台账平时没人再翻，却是整改闭环核验的对照基准。</div></div>
+<div class="card"><h2><span class="n">6</span>正式件产出与成效</h2>
+<b>正式件产出：</b><ul><li>教学检查核对报告.xlsx</li><li>缺项催收清单.xlsx</li><li>整改闭环台账.xlsx</li></ul><b>成效（来源口径）：</b><ul><li>三个来源的实交状态第一次并排可见，「系统里有、盘里有、群里说交了」不再打架</li><li>催收从全员通知变成点名清单，85 位老师不再收到与自己无关的轰炸</li><li>整改台账从一次性文档变成跨学期滚动台账，重复缺项连续两学期都在名单上</li></ul>
+<div class="warn" style="margin-top:12px"><b>人机边界：</b>AI 做：三源并表、逐人逐类状态、缺项催收清单、整改闭环核验；人决定：最终名单、发送催收、质量评判。发送动作留在学院内部——催收的人情要留在内部。<br><b>场景红线：</b>只核对实交状态与格式齐备性，不评判材料内容质量（那是督导的活）；整改建议只到「缺什么、找谁补、什么时候交」，最终名单由教学秘书确认后报教务处；共享盘乱命名标「疑似已交待确认」，不直接判缺交。</div></div>
+</div><script>
+var ID='EDU-HE-02';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fmt(t,v){if(t==='number'){var n=Number(v);return isNaN(n)?'—':(Math.round(n*100)/100).toLocaleString('zh-CN')}return esc(v)}
+function table(headers,rows){var h='<table><thead><tr>';headers.forEach(function(x){h+='<th>'+esc(x)+'</th>'});h+='</tr></thead><tbody>';rows.forEach(function(r){h+='<tr>';r.forEach(function(c){h+='<td>'+esc(c)+'</td>'});h+='</tr>'});return h+'</tbody></table>'}
+function exportCSV(){var lines=LAST.split('\n').filter(Boolean);var s='\ufeff'+['结果'].join(',')+'\n';lines.forEach(function(l){s+='"'+l.replace(/<[^>]+>/g,'').replace(/"/g,'""')+'"\n'});var b=new Blob([s],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=ID+'_结果.csv';a.click()}
+function resetAll(){$$('.f input').forEach(function(e){e.value=e.dataset.d});$('#result').innerHTML='填写输入项后点击「开始计算 / 判定」';LAST=''}
+function run(){var V={};$$('[data-k]').forEach(function(e){var v=e.value;V[e.dataset.k]=(e.dataset.t==='number')?parseFloat(v)||0:v});var o=calc(V);$('#result').innerHTML=o.html;LAST=o.text}
+var LAST='';
+
+
+function calc(V){
+  var t=V.teachers||1;
+  var rows=[['教学大纲',V.syllabus],['教学日历',V.calendar],['教案',V.plan],['成绩分析',V.analysis]];
+  var out=rows.map(function(r){var miss=t-r[1];return [r[0],r[1]+'/'+t,miss+' 人',Math.round(miss/t*100)+'%'];});
+  out.sort(function(a,b){return parseInt(b[3])-parseInt(a[3]);});
+  var worst=out[0], totalMiss=rows.reduce(function(s,r){return s+(t-r[1]);},0);
+  var h='<b>核对结论：</b>五类材料共 '+totalMiss+' 人次缺项；最高缺项类别：'+worst[0]+'（'+worst[3]+'）'+'<br>'+table(['材料类别','实交/应交','缺项','缺项率'],out);
+  h+='<p style="margin-top:10px"><b>催收优先级：</b>'+out.map(function(r){return r[0]+'('+r[2]+')';}).join(' → ')+'</p>';
+  h+='<p style="color:#92400E;font-size:12px">说明：共享盘乱命名标「疑似已交待确认」，不直接判缺交。签批栏（留空）：教学秘书 ______ 日期 ______</p>';
+  return {html:h,text:'缺项'+totalMiss+'人次 最高'+worst[0]};
+}
+run();</script></body></html>

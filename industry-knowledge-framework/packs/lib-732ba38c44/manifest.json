@@ -1,0 +1,18 @@
+{
+  "id": "lib-732ba38c44",
+  "name": "现代农业",
+  "group": "建筑文旅与农业",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "合规补贴",
+    "生产农事",
+    "质量溯源",
+    "销售订单"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/12_建筑文旅与农业/现代农业",
+  "digest": "4e78b93fd8a6b6b5e7bd909e13e646e55168fb4ea097ec77116b4942cff35fb8",
+  "workbench": "工作台.html",
+  "sig": "xXoo-VfJdM2hds2zp-jwYXOEheWflU66k6khguT0gU-xtwAIx3Oz7aQEBxkXPv17ehZZioaShChnkrILBOVzAA"
+}

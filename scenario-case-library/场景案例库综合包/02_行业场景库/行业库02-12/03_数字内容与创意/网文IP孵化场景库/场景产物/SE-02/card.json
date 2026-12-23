@@ -1,0 +1,23 @@
+{
+  "id": "SE-02",
+  "title": "AI生成疑似风险信号预警 —— 给检测工具的矛盾结果一个交叉验证的落点",
+  "role": "se",
+  "role_name": "来稿初审编辑",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "多信号交叉验证",
+    "留痕机制",
+    "风险分级",
+    "不替代终审"
+  ],
+  "hook": "表面看是需要一款更准的AI检测工具 · 实际上没有任何工具能做到百分之百准确区分人类写作与AI，问题从来不是工具不够准，是缺一个留痕的交叉验证流程",
+  "slug": "ai-risk-signal-flag",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

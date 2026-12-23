@@ -1,0 +1,24 @@
+{
+  "id": "QC-02",
+  "title": "批次质量追溯与异常归因",
+  "role": "qc",
+  "role_name": "质量化验",
+  "tier": "F旗舰",
+  "truth": "T2",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "批次追溯",
+    "多源归因",
+    "客户投诉",
+    "厂外因素",
+    "5Why"
+  ],
+  "hook": "客户投诉一个批号 · 线索分别躺在 DCS、化验记录本、采购邮箱、报修流水本里",
+  "slug": "batch-trace",
+  "has_case": true,
+  "library": "流程制造",
+  "source_url": "https://www.workbuddy.cn/space/d/frmHk2EutuzPEJEw8Xk2OC"
+}

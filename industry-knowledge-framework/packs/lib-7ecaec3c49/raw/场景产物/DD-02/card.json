@@ -1,0 +1,23 @@
+{
+  "id": "DD-02",
+  "title": "学员成长档案汇编 —— 让家长看见变化，比任何话术都有说服力",
+  "role": "dd",
+  "role_name": "班主任 / 学管",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "证据链编排",
+    "时间轴",
+    "家长会材料",
+    "授权管理"
+  ],
+  "hook": "孩子学了一年编程到底什么水平 · 家长说不清、机构也说不清，说不清就不好收钱",
+  "slug": "student-growth-portfolio",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

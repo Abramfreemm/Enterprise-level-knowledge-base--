@@ -1,0 +1,21 @@
+{
+  "id": "LT-02",
+  "title": "对账函与签章补救",
+  "role": "lt",
+  "role_name": "诉讼支持与对外文书",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "债务重新确认",
+    "时效重启",
+    "签章设计",
+    "补救窗口"
+  ],
+  "hook": "过了时效的 19.7 万还有救 · 前提是让对方在一张纸上盖章，而且别惊动对方的律师",
+  "slug": "reconciliation-letter",
+  "has_case": true
+}

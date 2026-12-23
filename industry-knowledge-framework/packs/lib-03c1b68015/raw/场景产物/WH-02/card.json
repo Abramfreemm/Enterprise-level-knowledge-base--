@@ -1,0 +1,23 @@
+{
+  "id": "WH-02",
+  "title": "养护信息月度汇总分析 —— GSP 明文要求、飞检常点名的欠交作业",
+  "role": "wh",
+  "role_name": "仓储养护与效期",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "养护汇总",
+    "温湿度异常",
+    "飞检应对",
+    "整改清单"
+  ],
+  "hook": "温湿度记录每天都记了 · 全年没有一个人把它们放在一起看过一次",
+  "slug": "storage-care-monthly-review",
+  "has_case": true,
+  "library": "健康消费与医药流通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5KyOUCs6psppO7K4J8qsLH"
+}

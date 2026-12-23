@@ -1,0 +1,18 @@
+{
+  "id": "lib-cc2991f1ed",
+  "name": "算力与AI基础设施场景库",
+  "group": "信息技术与互联网",
+  "version": "1.0.0",
+  "sceneCount": 12,
+  "roles": [
+    "售前方案与交付工程",
+    "智算集群运维（GPU 与高速网络）",
+    "机房值守运维（动环与基础设施）",
+    "算力运营与客户服务"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/行业库02-12/02_信息技术与互联网/算力与AI基础设施场景库",
+  "digest": "cedc9fa051fd7dca92119f0dffecf056823edd4a4853f70c368537a28a50d214",
+  "workbench": "工作台.html",
+  "sig": "g7Jo4LF_3GahkJkThPKBRe7JUIzo88ynyrBwqTucwf6oj3AsqryujKyZhM3DQ1mjd_L4eQHlvhqHET8mPXM6BA"
+}

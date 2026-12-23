@@ -1,0 +1,23 @@
+{
+  "id": "LO-02",
+  "title": "海外分级问卷预审 —— 问卷答案说「无」，新版本特效说「有」，比对没人做过",
+  "role": "lo",
+  "role_name": "发行与本地化",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "法规比对",
+    "多市场合规",
+    "风险拦截",
+    "出海发行"
+  ],
+  "hook": "IARC 问卷几分钟出六大分级 · 但问卷答案和游戏实际内容对不上的时候，被找上门的不会是问卷公司",
+  "slug": "overseas-rating-precheck",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

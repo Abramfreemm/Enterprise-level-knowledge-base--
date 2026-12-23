@@ -1,0 +1,23 @@
+{
+  "id": "QE-03",
+  "title": "来料异常与假料风险比对 —— 本厂异常台账 × 公开风险情报的交叉筛查",
+  "role": "qe",
+  "role_name": "品质与客诉工程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 4,
+  "fit": 3,
+  "diff": 2,
+  "tags": [
+    "跨源比对",
+    "风险信号识别",
+    "抽检加严建议",
+    "留证"
+  ],
+  "hook": "每颗来料都验过 · 但假料与串料栽的跟头，栽的都是「验过的那批」",
+  "slug": "incoming-risk-screen",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

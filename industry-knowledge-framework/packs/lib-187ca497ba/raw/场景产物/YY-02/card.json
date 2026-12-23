@@ -1,0 +1,23 @@
+{
+  "id": "YY-02",
+  "title": "游客投诉与现场服务 · 登记认定赔付留证",
+  "role": "yy",
+  "role_name": "运营 / 票务 / 游客服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "投诉登记",
+    "责任认定",
+    "赔付测算",
+    "时效预警"
+  ],
+  "hook": "表面看是安抚游客 · 实际是九十天时效、六十天办结、责任认定留证，处理不好进评级黑历史",
+  "slug": "visitor-complaint",
+  "has_case": true,
+  "library": "文旅与体育",
+  "source_url": "https://www.workbuddy.cn/space/d/0uQYWRxqyJ4hiNfgesApuB"
+}

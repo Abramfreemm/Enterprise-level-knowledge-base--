@@ -1,0 +1,23 @@
+{
+  "id": "TP-01",
+  "title": "选题策划与稿件事实核查辅助",
+  "role": "tp",
+  "role_name": "选题策划编辑",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "热点追踪",
+    "竞品分析",
+    "选题论证",
+    "数据整合"
+  ],
+  "hook": "选题编辑每天花 4 小时刷后台、翻报告、做表格 · 真正用来做判断的时间不到 1 小时",
+  "slug": "topic-planning-fact-check",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}

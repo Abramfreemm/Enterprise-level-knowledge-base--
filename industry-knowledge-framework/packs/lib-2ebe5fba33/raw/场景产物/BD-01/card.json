@@ -1,0 +1,23 @@
+{
+  "id": "BD-01",
+  "title": "投标资格符合性自检",
+  "role": "bd",
+  "role_name": "投标与方案工程师",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "形式要件扫描",
+    "业绩可证明性",
+    "条款级取证",
+    "提交前拦截"
+  ],
+  "hook": "整本标书一千多页，被否的原因往往只有一行 · 而这一行从来不在投标台账的列里",
+  "slug": "bid-qualification-selfcheck",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "HG-01",
+  "title": "报关四单一致审核",
+  "role": "hg",
+  "role_name": "货代关务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "四单一致",
+    "报关单",
+    "交叉核对",
+    "退单拦截"
+  ],
+  "hook": "退单不是因为少了文件，而是几份文件对不上 · 发票 100 箱、箱单 98 箱，肉眼扫不出来",
+  "slug": "customs-four-doc-check",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

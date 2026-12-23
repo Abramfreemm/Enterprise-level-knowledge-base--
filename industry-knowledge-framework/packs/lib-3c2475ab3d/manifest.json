@@ -1,0 +1,18 @@
+{
+  "id": "lib-3c2475ab3d",
+  "name": "城燃与综合能源场景库",
+  "group": "能源与公用事业",
+  "version": "1.0.0",
+  "sceneCount": 11,
+  "roles": [
+    "气源购销与保供调度",
+    "管网运行与工程管理",
+    "综合能源与政策申报",
+    "营业安检与用户服务"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/09_能源与公用事业/城燃与综合能源场景库",
+  "digest": "d727dd70b9a6e41330f34ef17acf12fc230e9d63c987cec345483e8bc6ba7402",
+  "workbench": "工作台.html",
+  "sig": "R9R8NrXYYF_2giIRZFQKl3JHsFUyivVaTuPNGpx3OccoKA4iAFD6GqJSTaNUakw3OOnbeZrEPHpsEmBfFqMoAQ"
+}

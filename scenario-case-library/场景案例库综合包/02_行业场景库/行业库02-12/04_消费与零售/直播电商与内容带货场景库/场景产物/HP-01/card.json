@@ -1,0 +1,23 @@
+{
+  "id": "HP-01",
+  "title": "货盘可播状态联检",
+  "role": "hp",
+  "role_name": "货品与商务履约负责人",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "货盘联检",
+    "跨源核对",
+    "库存毛利",
+    "Go/No-Go"
+  ],
+  "hook": "排品表里有 18 个商品 · 真正同时满足价格、库存、证据和链接条件的只有 13 个",
+  "slug": "sellable-lineup-check",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

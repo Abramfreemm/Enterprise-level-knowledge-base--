@@ -1,0 +1,23 @@
+{
+  "id": "CM-01",
+  "title": "内部质量记录法定栏位完整性核查",
+  "role": "cm",
+  "role_name": "认证与合规工程师",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "栏位级对账",
+    "标准换版断点",
+    "模板缺项定位",
+    "不构成合规结论"
+  ],
+  "hook": "五套标准五年内全部换版，每一套都带来新的必备栏位 · 而车间里那张记录表，还是 2020 年印的",
+  "slug": "record-field-statutory-gap",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

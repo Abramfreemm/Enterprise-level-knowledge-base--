@@ -1,0 +1,24 @@
+{
+  "id": "YP-03",
+  "title": "园区企业风险预警 —— 经营/涉诉/外迁提前看",
+  "role": "yp",
+  "role_name": "园区招商与企业服务员 · 经济侧",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "企业风险",
+    "经营异常",
+    "外迁信号",
+    "稳商保租",
+    "园区专属"
+  ],
+  "hook": "企业外迁前 6 个月就有信号 · 当时没人盯",
+  "slug": "park-company-risk-warning",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

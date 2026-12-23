@@ -1,0 +1,24 @@
+{
+  "id": "DC-01",
+  "title": "交接班「十交清」日志草稿",
+  "role": "dc",
+  "role_name": "中控内操",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "交接班记录",
+    "十交五不接",
+    "报警闭环",
+    "原始记录",
+    "双签留证"
+  ],
+  "hook": "记录本上每一栏都填了 · 唯独最该写的第三项「异常指标详细工况」是空的",
+  "slug": "handover-log",
+  "has_case": true,
+  "library": "流程制造",
+  "source_url": "https://www.workbuddy.cn/space/d/frmHk2EutuzPEJEw8Xk2OC"
+}

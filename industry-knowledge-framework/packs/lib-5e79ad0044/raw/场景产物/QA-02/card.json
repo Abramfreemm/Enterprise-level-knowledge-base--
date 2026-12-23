@@ -1,0 +1,24 @@
+{
+  "id": "QA-02",
+  "title": "年度产品质量回顾取数与趋势草案",
+  "role": "qa",
+  "role_name": "现场 QA",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "年度质量回顾",
+    "取数占八成",
+    "判断工时不许降",
+    "趋势草案",
+    "跨源汇总"
+  ],
+  "hook": "两百小时的年度回顾里，一百六十二小时在搬运 · 真正该动脑的只有二十小时",
+  "slug": "apr-drafting",
+  "has_case": true,
+  "library": "混合制造",
+  "source_url": "https://www.workbuddy.cn/space/d/w9bxj1OLC5UDizLRiku2l8"
+}

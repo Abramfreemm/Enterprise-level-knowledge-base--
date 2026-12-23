@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多语言客诉差评与 Chargeback 抗辩 · WorkBuddy 场景案例库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:#0052D9;color:#fff;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:60px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.top .logo{font-size:16px;font-weight:600;letter-spacing:.5px}
+.top .nav{font-size:13px;opacity:.9}
+.top .nav a{margin-left:20px}
+.crumb{background:#fff;border-bottom:1px solid #D6E4FF;padding:12px 32px;font-size:12px;color:#4E5969}
+.crumb a{color:#0052D9}
+.crumb span{margin:0 8px;color:#bbb}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px}
+.truth-strip{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:22px;line-height:1.7}
+.truth-strip b{font-weight:600}
+.hero{background:#0052D9;color:#fff;border-radius:16px;padding:44px 48px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero h1{font-size:30px;font-weight:600;margin-bottom:12px}
+.hero p{font-size:14px;opacity:.92;max-width:720px;line-height:1.8}
+.hero .stats{display:flex;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero .stat .n{font-size:30px;font-weight:600}
+.hero .stat .t{font-size:12px;opacity:.85}
+.sec-title{font-size:18px;font-weight:600;color:#1D2129;margin:26px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-title:before{content:'';width:4px;height:20px;background:#0052D9;border-radius:2px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.lib-card{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px;transition:.15s;display:block}
+.lib-card:hover{border-color:#0052D9;box-shadow:0 4px 16px rgba(0,82,217,.1);transform:translateY(-2px)}
+.lib-card .idx{font-size:12px;color:#0052D9;font-weight:600;letter-spacing:1px}
+.lib-card h3{font-size:19px;font-weight:600;margin:8px 0 10px}
+.lib-card .desc{font-size:13px;color:#4E5969;line-height:1.7;margin-bottom:16px}
+.lib-card .meta{display:flex;gap:16px;font-size:12px;color:#4E5969}
+.lib-card .meta b{color:#0052D9;font-size:15px}
+.role-block{margin-bottom:26px}
+.role-hd{font-size:15px;font-weight:600;color:#003CAB;margin-bottom:12px;padding:10px 14px;background:#E8F0FE;border-radius:8px;display:flex;justify-content:space-between}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.scene-card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 20px;transition:.15s;display:block}
+.scene-card:hover{border-color:#0052D9;box-shadow:0 3px 12px rgba(0,82,217,.1)}
+.scene-card .id{font-size:11px;color:#0052D9;font-weight:600;font-family:monospace}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:10px;margin-left:8px}
+.badge.flag{background:#E8F0FE;color:#0052D9}
+.badge.std{background:#f0f0f0;color:#666}
+.scene-card h4{font-size:15px;font-weight:600;margin:8px 0}
+.scene-card .hook{font-size:12px;color:#4E5969;line-height:1.7;min-height:40px}
+.scene-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;color:#4E5969}
+.score{color:#92400E;font-weight:600}
+.tag{display:inline-block;background:#F5F8FC;color:#4E5969;font-size:11px;padding:3px 9px;border-radius:5px;margin:3px 4px 0 0}
+.detail-hd{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:26px 30px;margin-bottom:18px}
+.detail-hd h1{font-size:24px;font-weight:600;margin-bottom:10px}
+.detail-hd .hook{font-size:14px;color:#4E5969;line-height:1.7;margin-bottom:14px}
+.kv{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#4E5969;margin-top:12px}
+.kv b{color:#0052D9}
+.panel{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:24px 28px;margin-bottom:16px}
+.panel h2{font-size:16px;font-weight:600;color:#0052D9;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #E8F0FE}
+.src-note{font-size:11px;color:#4E5969;background:#F5F8FC;padding:6px 10px;border-radius:5px;display:inline-block;margin-bottom:12px}
+.pain{padding:12px 0;border-bottom:1px solid #D6E4FF;font-size:13px;line-height:1.7}
+.pain:last-child{border-bottom:none}
+.pain .ev{font-size:11px;color:#4E5969;margin-top:5px;padding-left:12px;border-left:2px solid #E8F0FE}
+.steps{counter-reset:s}
+.step{padding:12px 0 12px 44px;position:relative;font-size:13px;border-bottom:1px solid #D6E4FF}
+.step:last-child{border-bottom:none}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:26px;height:26px;background:#0052D9;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.step b{color:#003CAB}
+.step .d{color:#4E5969;font-size:12px;margin-top:4px}
+.deliver{display:flex;gap:12px;flex-wrap:wrap}
+.deliver .d{background:#E8F0FE;border-radius:8px;padding:12px 16px;font-size:13px;flex:1;min-width:220px}
+.deliver .d .kind{font-size:10px;color:#0052D9;font-weight:600}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:14px 16px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E;line-height:1.8}
+.tool-embed{width:100%;height:820px;border:1px solid #D6E4FF;border-radius:10px}
+.btn{display:inline-block;background:#0052D9;color:#fff;padding:10px 20px;border-radius:8px;font-size:13px;margin-top:12px}
+.footer{text-align:center;color:#4E5969;font-size:11px;padding:30px 20px 40px}
+.prompt-box{background:#F5F8FC;border-radius:8px;padding:14px;font-size:12px;line-height:1.9;font-family:monospace;white-space:pre-wrap;color:#1D2129}
+.cta{display:inline-block;background:#fff;color:#0052D9;padding:11px 20px;border-radius:8px;font-size:13px;font-weight:600;margin-top:22px}
+.cta.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:12px}
+.layer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.layer{background:#fff;border:1px solid #D6E4FF;border-radius:14px;padding:22px;position:relative}
+.layer .lv{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#0052D9;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.layer.l2 .lv{background:#2BA471}
+.layer.l3 .lv{background:#92400E}
+.layer h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.layer p{font-size:13px;color:#4E5969;line-height:1.8}
+.layer .tagline{font-size:12px;color:#0052D9;margin-top:12px;font-weight:600}
+table.dt{width:100%;border-collapse:collapse;font-size:12px;background:#fff}
+table.dt th{background:#E8F0FE;color:#003CAB;text-align:left;padding:10px 12px;border:1px solid #D6E4FF}
+table.dt td{padding:9px 12px;border:1px solid #D6E4FF;color:#4E5969;vertical-align:top}
+table.dt td:first-child{color:#0052D9;font-family:monospace;white-space:nowrap}
+.qa-item{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.qa-item .q{font-size:14px;font-weight:600;color:#003CAB;margin-bottom:8px}
+.qa-item .q:before{content:'问';display:inline-block;background:#0052D9;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+.qa-item .a{font-size:13px;color:#4E5969;line-height:1.9}
+.qa-item .a:before{content:'答';display:inline-block;background:#2BA471;color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+</style></head><body>
+<div class="top"><div class="logo">WorkBuddy 场景案例库</div><div class="nav"><a href="../index.html">首页</a><a href="../数据接入说明.html" style="color:#FFE08A">📥 数据从哪来？</a></div></div><div class="crumb"><a href="../index.html">首页</a><span>›</span><a href="../library-CROSS.html">电商与跨境电商</a><span>›</span><a href="../role/CROSS-CROSS-service.html">履约与售后</a>多语言客诉差评与 Chargeback 抗辩</div><div class="wrap"><div class="detail-hd">
+<div class="id" style="font-family:monospace;color:#0052D9;font-size:12px">SCN-CROSS-FS-01 · FS-01</div>
+<h1>多语言客诉差评与 Chargeback 抗辩</h1>
+<div class="hook">BX-500 因一批漏水集中来了差评和退款，其中一单买家发起了信用卡拒付（Chargeback），客服要在今天内出多语言的差评回复、退款话术，以及那单拒付的抗辩稿；回复既要安抚又不能踩「诱导改评」红线</div>
+<div><span class="tag">电商与跨境电商</span><span class="tag">履约与售后</span><span class="tag">F旗舰</span><span class="tag">多语言客服</span><span class="tag">差评应对</span><span class="tag">账户健康</span></div>
+<div class="kv"><span>级别 <b>旗舰</b></span><span>自述评分 <b>15.0</b></span><span>角色 <b>履约与售后</b></span><span>工具形态 <b>generator</b></span></div>
+</div>
+
+<div class="panel" style="border:2px solid #0052D9;padding:18px 22px">
+<h2 style="margin-bottom:8px">▶ 现在就演示：多语言客诉与 Chargeback 抗辩器</h2>
+<div style="font-size:12px;color:#4E5969;margin-bottom:10px">一条差评十分钟能回，但回错措辞可能被判操纵评论。生成合规回应草稿。</div>
+<div style="background:#FFF7E6;border-radius:6px;padding:8px 12px;font-size:12px;color:#92400E;margin-bottom:12px">
+演示数据已预填，点「开始计算 / 判定」即可看结果 · 交互工具为我方设计 · 非腾讯原文 · 全部为虚构演示设定</div>
+<iframe class="tool-embed" src="../tools/SCN-CROSS-FS-01.html" loading="eager" scrolling="yes" style="height:720px;margin-top:6px"></iframe>
+<div style="margin-top:10px"><a class="btn" href="../tools/SCN-CROSS-FS-01.html" target="_blank">在新窗口打开完整工具 →</a></div>
+</div>
+
+<div class="panel"><h2>一、这件事现在什么样（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 场景引入页</div>
+<div style="font-size:13px;line-height:1.8;margin-bottom:14px">BX-500 因一批漏水集中来了差评和退款，其中一单买家发起了信用卡拒付（Chargeback），客服要在今天内出多语言的差评回复、退款话术，以及那单拒付的抗辩稿；回复既要安抚又不能踩「诱导改评」红线，抗辩稿要赶在平台时限前提交。</div>
+<div class="sec-title" style="font-size:14px;margin:18px 0 8px">痛点 · 每条都有出处</div><div class="pain">多语言 7×24 客服人力扛不住，响应慢直接掉转化掉评分，接入 AI 客服后售前转化率可提升约 29%<div class="ev">依据：阿里国际 Aidge 官方：AliExpress Choice 接入 AI 客服后售前询盘转化率提升 29%，Chargeback 抗辩 Agent 平均把拒付抗辩成功率提升 15%</div></div><div class="pain">差评、A-to-Z、Chargeback 既扣钱又扣账户健康分，ODR 需<div class="ev">依据：亚马逊账户健康红线（卖家中心口径）：订单缺陷率 ODR 需 &lt;0.5%、迟发率 &lt;2.5%、取消率 &lt;1.5%，A-to-Z 与差评既扣钱又扣账户健康分</div></div><div class="pain">Chargeback 抗辩要基于订单支付、物流签收凭证快速拼一封抗辩信，赶平台时限，专业抗辩能把成功率提升约 15%<div class="ev">依据：阿里国际 Aidge 官方：AliExpress Choice 接入 AI 客服后售前询盘转化率提升 29%，Chargeback 抗辩 Agent 平均把拒付抗辩成功率提升 15%</div></div><div class="pain">差评回复措辞稍有不慎（提优惠券换好评）就命中操纵评论红线，反而更危险<div class="ev">依据：亚马逊卖家行为准则 G1801：Section 3 停用属合同层动作，涉及假冒/安全/欺诈/关联账号/KYC，冻结整个账户及资金；违规文案与操纵评论均在管辖范围</div></div></div>
+
+<div class="panel"><h2>二、执行闭环 5 步（页面原文）</h2>
+<div class="src-note">来源：腾讯场景库页面原文 · 每一步产出都是下一步输入</div>
+<div class="steps"><div class="step"><b>要素校验 · 先判断这单拒付材料够不够抗辩</b><div class="d">检查订单/物流签收/沟通记录是否齐；缺物流签收证明则抗辩胜率低，标出</div></div><div class="step"><b>客诉归类 · 按语言与问题类型聚类</b><div class="d">漏水/刀片/物流延误分类，统计各类占比，识别是否集中批次问题</div></div><div class="step"><b>话术生成 · 多语言差评回复与退款话术</b><div class="d">漏水类调用密封结构说明，给安抚 + 解决方案话术，逐条过合规红线</div></div><div class="step"><b>抗辩拼装 · Chargeback 抗辩稿初稿</b><div class="d">按平台要求结构拼装：交易凭证、物流签收、买家沟通，逐项对应拒付理由</div></div><div class="step"><b>留证与签批 · 生成客诉处置台账</b><div class="d">差评回复、退款话术、抗辩稿 + 账户健康影响测算一次生成，含审核栏</div></div></div></div>
+
+<div class="panel"><h2>三、要准备什么（页面原文）</h2><div class="pain">· BX-500 近期差评与站内信导出（多语言，漏水与刀片松动为主，含评分与买家）</div><div class="pain">· 发生拒付的订单支付与物流凭证（订单详情、物流签收证明、买家沟通记录（星标：抗辩成败全看这份齐不齐））</div><div class="pain">· 本店多语言话术模板库与合规红线（道歉/补发/优惠券话术，及不能诱导改评的红线）</div></div>
+
+<div class="panel"><h2>四、会产出什么（页面原文）</h2><div class="deliver"><div class="d"><div class="kind">正式件本体</div><b>客诉处置台账.xlsx</b><div style="font-size:12px;color:#4E5969">差评回复 + 退款话术 + 账户健康影响 · 多语言 · 含审核栏</div></div><div class="d"><div class="kind">正式件本体</div><b>Chargeback抗辩稿初稿.docx</b><div style="font-size:12px;color:#4E5969">按平台结构拼装 · 逐项对应拒付理由 · 标出缺失凭证</div></div><div class="d"><div class="kind">可派发清单</div><b>差评归类与批次预警清单.xlsx</b><div style="font-size:12px;color:#4E5969">差评按问题类型/批次聚类 + 是否疑似集中质量问题</div></div></div>
+<div style="margin-top:16px;font-size:12px;color:#4E5969">不承诺：不做什么：不代客户向买家/平台正式发送（只出话术与抗辩稿初稿）；不承诺差评一定能移除、拒付一定能赢；不生成诱导改评的话术；退款与赔付放款由人执行。</div></div>
+
+<div class="panel"><h2>五、可以直接复制的提示词（页面原文）</h2>
+<div class="prompt-box">BX-500 来了一批漏水的差评和退款，还有一单被买家信用卡拒付了，帮我今天内把回复和那单抗辩稿弄出来。 两个点：漏水的差评用我们密封结构那套说法去回，但别提优惠券换好评那种话，会踩红线；那单拒付按平台要求把订单和物流凭证拼成抗辩稿。 发给买家和提交给平台的事我自己来，你把话术和抗辩稿初稿给我。 短是因为多语言话术库、合规红线、Chargeback 抗辩结构都在能力包里了。你只要说清是哪款、什么问题。</div>
+<button class="btn" onclick="copyPrompt(this)">复制提示词</button></div>
+
+<div class="panel"><h2>六、人工审批边界</h2>
+<div class="approval"><b>AI 做：</b>跨源读取、逐项核对、生成结论与清单（页面原文闭环步骤）<br><b>人决定：</b>最终准入、改价、停播、赔付与对外承诺（页面原文不承诺清单）<br><b>审批点：</b>正式件签批栏留空，由责任人签署（页面原文）<br><b>工具边界（我方设计）：</b>最终对外回应由客服负责人审核签发（页面原文）。</div></div>
+
+<div class="panel"><h2>七、现场可能被问到的问题（页面原文）</h2><div class="pain"><b>你能直接回复买家、提交抗辩吗？</b><div class="ev">不能。对买家和平台的正式答复由人发送，我们只出初稿，答复内容担责在人。</div></div><div class="pain"><b>能保证差评被移除、拒付能赢吗？</b><div class="ev">不能保证。我们按平台政策拼合规话术和完整凭证，尽量提高胜率，但裁决权在平台。</div></div><div class="pain"><b>它会不会为了安抚就乱承诺退款？</b><div class="ev">不会。话术只给在你授权范围内的方案，超出的标为「需你确认」，退款放款始终由人执行。</div></div><div class="pain"><b>想回顾完整案例？</b><div class="ev">返回场景引入页，可查看完整案例背景、演示步骤与提示词</div></div></div>
+
+<div class="panel"><h2>来源核对</h2>
+<div style="font-size:12px;line-height:2">
+<div>· 场景引入原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/deep-dives/review-chargeback-response.html" target="_blank">点开核对</a></div>
+<div>· Live Demo 原文：<a style="color:#0052D9" href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/live-demos/review-chargeback-response.html" target="_blank">点开核对</a></div>
+<div>· 最大差异点（页面原文）：</div>
+</div></div></div><div class="footer">基于腾讯场景库页面原文 + 我方原创执行方案 · 虚构案例 · 演示设定 · 不承诺效率百分比</div>
+<script>
+function copyPrompt(btn){var t=document.querySelector('.prompt-box').innerText;navigator.clipboard.writeText(t).then(function(){btn.innerText='已复制';setTimeout(function(){btn.innerText='复制提示词'},1500)})}
+</script></body></html>

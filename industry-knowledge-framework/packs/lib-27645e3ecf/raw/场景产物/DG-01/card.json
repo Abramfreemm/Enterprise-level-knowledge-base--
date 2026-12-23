@@ -1,0 +1,23 @@
+{
+  "id": "DG-01",
+  "title": "报关草单智能生成",
+  "role": "dg",
+  "role_name": "单证关务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "报关草单",
+    "HS编码",
+    "规范申报",
+    "历史复用"
+  ],
+  "hook": "一张报关单 49 个栏目，录错一位就是退单加罚款 · 历史申报过的品名，每次都要从头再敲一遍",
+  "slug": "customs-draft",
+  "has_case": true,
+  "library": "港航机场与轨道交通场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Dv4aSqGXW0M41nCXo0qcFp"
+}

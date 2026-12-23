@@ -1,0 +1,23 @@
+{
+  "id": "AA-01",
+  "title": "税费政策口径比对与咨询答复底稿 —— 三份文件对不上时，答复以哪份为准",
+  "role": "aa",
+  "role_name": "窗口经办与咨询答复岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "政策比对",
+    "答复底稿",
+    "知识库",
+    "跨源核验"
+  ],
+  "hook": "窗口和热线每天都在答政策问题 · 但答复一旦引错文件版本，三年后复议还能翻出来",
+  "slug": "tax-policy-qa-brief",
+  "has_case": true,
+  "library": "财税人社与市场监管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/tfxuLxg4WwHP7XqiRoMo8V"
+}

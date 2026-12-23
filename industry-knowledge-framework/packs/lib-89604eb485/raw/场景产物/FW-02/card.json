@@ -1,0 +1,23 @@
+{
+  "id": "FW-02",
+  "title": "开发信个性化与报价 PI 校验",
+  "role": "fw",
+  "role_name": "外贸 B2B 业务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "开发信",
+    "报价成本校验",
+    "PI 条款",
+    "FOB/CIF"
+  ],
+  "hook": "开发信群发一百封没人回 · 报价只算了出厂价，订单做下来是亏的",
+  "slug": "dev-letter-pi-cost-check",
+  "has_case": true,
+  "library": "电商与跨境电商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/03xzT4SKhY3pCkk27khqr8"
+}

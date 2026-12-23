@@ -1,0 +1,22 @@
+{
+  "id": "3.3",
+  "title": "工程变更管理",
+  "role": "discrete",
+  "role_name": "工程技术（工程）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "ECN 6 步法",
+    "Red / Yellow / Blue 三级",
+    "FMEA / CP / PPAP 联动"
+  ],
+  "hook": "工程变更管理 · ECN 6 步法闭环",
+  "slug": "3.3-ecn",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

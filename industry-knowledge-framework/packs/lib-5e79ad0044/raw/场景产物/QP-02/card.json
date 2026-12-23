@@ -1,0 +1,24 @@
+{
+  "id": "QP-02",
+  "title": "放行前追溯码专项核对清单",
+  "role": "qp",
+  "role_name": "质量受权人 QP",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "追溯码专项",
+    "法定确认无工具",
+    "赋码关联",
+    "医保结算",
+    "一页纸"
+  ],
+  "hook": "法律要求 QP 确认「各级销售单元均已赋码并做好信息关联」· 而他手上没有任何一份文件能证明这件事",
+  "slug": "trace-release-check",
+  "has_case": true,
+  "library": "混合制造",
+  "source_url": "https://www.workbuddy.cn/space/d/w9bxj1OLC5UDizLRiku2l8"
+}

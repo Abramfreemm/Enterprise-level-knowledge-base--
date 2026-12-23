@@ -1,0 +1,19 @@
+{
+  "id": "lib-d54913210e",
+  "name": "商超连锁零售场景库",
+  "group": "消费与零售",
+  "version": "1.0.0",
+  "sceneCount": 11,
+  "roles": [
+    "会员与社群运营（企划/会员运营）",
+    "区域督导（巡店）",
+    "商品与采购（品类经理/采购）",
+    "生鲜与损耗管理（生鲜主管/生鲜采购）",
+    "门店经营（店长）"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/04_消费与零售/商超连锁零售场景库",
+  "digest": "7824b5a4aa3256a590f3b69a943ea56086b2f42ec96e0caddef78dd6ab13a150",
+  "workbench": "工作台.html",
+  "sig": "SiVCdZ61SwGArAQ2DWV4rSJeGX2YinmPjRqvkUazmAmeCn42lsmA0_RJibtm6mhbhbKN0QbNmjDQECc-noxVDQ"
+}

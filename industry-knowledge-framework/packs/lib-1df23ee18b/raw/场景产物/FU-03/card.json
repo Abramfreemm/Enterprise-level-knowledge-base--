@@ -1,0 +1,23 @@
+{
+  "id": "FU-03",
+  "title": "沉默会员唤醒名单 —— 六成客户半年不说话，唤醒理由藏在消费记录里",
+  "role": "fu",
+  "role_name": "随访与患者服务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "名单生成",
+    "消费记录驱动",
+    "唤醒理由",
+    "合规话术"
+  ],
+  "hook": "获客成本涨到 4000 块一个 · 沉默名单在会员系统里白躺着",
+  "slug": "dormant-member-reactivation",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

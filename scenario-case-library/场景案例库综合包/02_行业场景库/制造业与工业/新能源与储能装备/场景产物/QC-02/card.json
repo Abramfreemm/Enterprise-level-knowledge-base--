@@ -1,0 +1,23 @@
+{
+  "id": "QC-02",
+  "title": "来料检验与批次一致性异常识别",
+  "role": "qc",
+  "role_name": "来料与出货质量工程师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "配组周次核查",
+    "K值盲区",
+    "DCIR比对",
+    "供应商质量反馈"
+  ],
+  "hook": "供应商的 COC 上每一项都合格 · 问题从来不在那张纸上，而在没人拿它和外包装标签对了一遍",
+  "slug": "incoming-batch-consistency-anomaly",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

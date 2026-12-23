@@ -1,0 +1,23 @@
+{
+  "id": "XS-01",
+  "title": "报价单生成",
+  "role": "xs",
+  "role_name": "销售成交",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "报价核算",
+    "底线价",
+    "库龄折扣",
+    "返利分摊"
+  ],
+  "hook": "报价单上只有车价没有成本 · 卖一台亏一台自己还不知道",
+  "slug": "quote-cost-anchored",
+  "has_case": true,
+  "library": "汽车流通与出行服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Mf7UeWIN8dCa54nrYHGJ4P"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "FS-01",
+  "title": "食安合规逐项稽核",
+  "role": "fs",
+  "role_name": "食安品控",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "合规稽核",
+    "进货查验",
+    "记录完整性",
+    "整改清单"
+  ],
+  "hook": "自查表月月都在填 · 真被抽检时，进货记录、效期台账、培训记录总有一项对不上",
+  "slug": "food-safety-audit",
+  "has_case": true,
+  "library": "餐饮与即时零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Qa2CKEx0G4OY3FkeRmzCBC"
+}

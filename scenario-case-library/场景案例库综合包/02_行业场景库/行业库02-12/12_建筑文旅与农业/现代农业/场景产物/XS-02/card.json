@@ -1,0 +1,23 @@
+{
+  "id": "XS-02",
+  "title": "带货脚本与农产品文案：用自家地块和检测数据写",
+  "role": "xs",
+  "role_name": "销售订单",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "带货脚本",
+    "农产品文案",
+    "数据驱动",
+    "客户第一问"
+  ],
+  "hook": "文案写的是「甜」「好吃」 · 消费者问一句凭什么，就答不上来了",
+  "slug": "livestream-script",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

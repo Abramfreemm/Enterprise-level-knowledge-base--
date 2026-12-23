@@ -1,0 +1,23 @@
+{
+  "id": "GD-01",
+  "title": "数值改动影响面清单 —— 砍一个系数之前，把六个系统、三类玩家和上一次事故都摆上桌",
+  "role": "gd",
+  "role_name": "数值与关卡策划",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "4.0",
+  "pain_v": 4,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "多表联动",
+    "历史案例检索",
+    "风险预判",
+    "数值平衡"
+  ],
+  "hook": "改一个系数只要一分钟 · 搞清这个系数连着哪六张表，从来没有一次在一小时内完成过",
+  "slug": "numeric-change-impact-map",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

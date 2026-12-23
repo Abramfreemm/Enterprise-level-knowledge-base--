@@ -1,0 +1,24 @@
+{
+  "id": "BB-01",
+  "title": "剧本拆场与通告单生成",
+  "role": "bb",
+  "role_name": "筹备制片（统筹与执行制片）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "5.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "剧本拆场",
+    "通告单",
+    "场景撞期",
+    "演员档期",
+    "特定画面标记"
+  ],
+  "hook": "通告单是全剧组唯一认真看的表 · 而它是统筹从 80 集剧本里用肉眼一页一页抄出来的",
+  "slug": "breakdown-callsheet",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

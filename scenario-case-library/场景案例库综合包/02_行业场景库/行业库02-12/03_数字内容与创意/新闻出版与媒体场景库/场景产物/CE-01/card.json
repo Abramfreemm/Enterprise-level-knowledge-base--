@@ -1,0 +1,23 @@
+{
+  "id": "CE-01",
+  "title": "长稿改写为多平台适配版本",
+  "role": "ce",
+  "role_name": "内容改编编辑",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "多平台改写",
+    "风格适配",
+    "格式转换",
+    "一键分发"
+  ],
+  "hook": "同一篇深度稿改五个平台版本要花一下午 · 而且每个版本都是人工从头改，连核心数据点都能改不一致",
+  "slug": "multi-platform-adaptation",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}

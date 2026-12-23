@@ -1,0 +1,23 @@
+{
+  "id": "5.4",
+  "title": "排产与插单调整",
+  "role": "discrete",
+  "role_name": "PMC / 生产计划（计划）",
+  "tier": "核心场景",
+  "truth": "原文页面",
+  "score": "—",
+  "pain_v": "—",
+  "fit": "—",
+  "diff": "—",
+  "tags": [
+    "工单优先级",
+    "分部门 IM 通知",
+    "Audit Trail",
+    "现场执行闭环"
+  ],
+  "hook": "排产与插单调整 · 从PMC 拍板到现场执行",
+  "slug": "5.4-priority-adjust",
+  "has_case": true,
+  "library": "离散制造",
+  "source_url": "https://www.workbuddy.cn/space/d/WtlBPdA2J01B7D777G9U8C"
+}

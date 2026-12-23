@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>退款后净收入复盘计算器 · 退款后净收入复盘 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../../../01_演示主站/scenario/SCN-LIVE-TR-02.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_主事实台账.xlsx</td><td>团队日常维护的主表，也是多数人默认的唯一事实来源</td><td>场次运营维护 · 每场滚动更新</td></tr><tr><td>02_历史异常与复发记录.xlsx</td><td>跨场次历史记录，平时不会与本次材料一起核对</td><td>复盘负责人维护 · 月度归档</td></tr><tr><td>03_经营影响金额明细.xlsx</td><td>财务与运营共同确认的影响金额口径</td><td>财务BP维护 · 退款和结算持续回填</td></tr><tr><td>04_审批与群聊记录.xlsx</td><td>散在审批流和群聊中的版本、授权与临时决策</td><td>项目PM汇总 · 开播前后保全</td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>直播间与商品明细（流量、支付、商品和退款）</li><li>联盟佣金结算单（结算基数、佣金和扣回）</li><li>投流与仓配成本（计划消耗、物流和售后成本）</li><li>上一场行动清单（历史问题、负责人和验证结果）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">退款后净收入复盘计算器</h1>
+  <div class="meta">TR-02 · 旗舰 · 自述评分 15.0 · 交易履约与经营复盘负责人</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">SKU 名称</label><input type="text" data-k="sku" value="DEMO-明星SKU-A"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">支付额（元）</label><input type="number" data-k="pay" value="486000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">退款额（元）</label><input type="number" data-k="refund" value="120000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">佣金率（%）</label><input type="number" data-k="commission_rate" value="20" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">投流费（元）</label><input type="number" data-k="ads" value="80000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">履约费（元）</label><input type="number" data-k="fulfill" value="45000" step="any"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：佣金 = 支付额 × 佣金率；净收入 = 支付额 − 退款 − 佣金 − 投流 − 履约；净贡献率 = 净收入 ÷ 支付额；净收入 &lt;0 标红并给止损提示。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 材料校验 · 先确认事实是否够用</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">列出缺件、版本和负责人，不完整时不冒充通过</span></div><div class="item"><span class="k">第2步 主键对齐 · 把商品达人场次串起来</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">用商品ID、达人UID、场次ID和订单号统一关联</span></div><div class="item"><span class="k">第3步 交叉核对 · 找到冲突与历史复发</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">把平台表、合同、群聊、脚本和成本表并排核对</span></div><div class="item"><span class="k">第4步 金额核算 · 把影响翻译成经营结果</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">展示分项、公式和可回查的原始值</span></div><div class="item"><span class="k">第5步 输出与签批 · 形成可执行正式件</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">生成结论、问题清单、责任人、截止日与四级签批栏</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">秋季专场 T+7 数据已到，老板准备按支付额给团队复盘；财务要求先把退款、佣金扣回、投流、仓配和达人费用统一到场次与 SKU。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>推广费结算受确认收货、退款与扣回影响，当场支付额不能代表最终收入。<div class="hint">依据：精选联盟结算规则：结算基数、确认收货、售后退款与扣回会改变推广费</div></li><li>平台直播复盘可下载流量、商品和售后明细，为跨源核对提供原始数据。<div class="hint">依据：抖音罗盘直播间诊断：商品、售后、退款与单场明细可下载</div></li><li>直播运营公开职责包含每日或下播后复盘，但中小团队常停在截图和口头结论。<div class="hint">依据：达人专场运营招聘职责覆盖选品、福利、手卡、贴片、样品、现场总控和下播复盘</div></li><li>多表重复更新和版本不同步会让同一场次出现多个经营口径。<div class="hint">依据：交个朋友选品协作案例：交叉表、重复更新、版本不同步和权限是协作难点</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>下架/停投决策由经营复盘负责人签批（页面原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/Zlv4zS5zKSS2RH4QtN5UJr/0/deep-dives/net-income-action-review.html" target="_blank">腾讯场景库 · TR-02 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var R={};
+  R['commission']=0;
+  R['net']=0;
+  R['net_rate']=0;
+  R['verdict']=0;
+
+  var commission=num('pay')*num('commission_rate')/100;
+  var net=num('pay')-num('refund')-commission-num('ads')-num('fulfill');
+  R['commission']=commission;R['net']=net;
+  R['net_rate']=num('pay')?net/num('pay')*100:0;
+  R['verdict']=net<0?'负贡献 · 建议止损':'正贡献';
+
+  var html='';
+  html+=row('佣金（元）',fmt('money',R['commission']),cls('commission',R['commission']));
+  html+=row('净收入（元）',fmt('money',R['net']),cls('net',R['net']));
+  html+=row('净贡献率',fmt('percent',R['net_rate']),cls('net_rate',R['net_rate']));
+  html+=row('健康度',fmt('text',R['verdict']),cls('verdict',R['verdict']));
+  $('#result').innerHTML=html;
+  LAST=html;
+}
+function cls(k,v){if(typeof v==='number'&&v<0)return 'v-red';return ''}
+
+
+function doExport(){
+  var name='SCN-LIVE-TR-02_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

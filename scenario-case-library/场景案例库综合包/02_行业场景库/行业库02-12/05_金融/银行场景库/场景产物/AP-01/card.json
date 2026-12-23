@@ -1,0 +1,22 @@
+{
+  "id": "AP-01",
+  "title": "授信审查疑点清单 —— 在别人写好的报告里挑出真问题",
+  "role": "ap",
+  "role_name": "授信审查审批",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "非结构化阅读",
+    "交叉核对",
+    "风险提示"
+  ],
+  "hook": "审查岗的职责是挑毛病 · 但一个人的眼睛盯不过三个支行的上报项目",
+  "slug": "review-doubt-list",
+  "has_case": true,
+  "library": "银行场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZmFMYgh6tOecWzRaXE48qZ"
+}

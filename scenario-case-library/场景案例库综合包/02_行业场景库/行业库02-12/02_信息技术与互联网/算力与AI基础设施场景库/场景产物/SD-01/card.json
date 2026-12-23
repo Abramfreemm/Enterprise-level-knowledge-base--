@@ -1,0 +1,23 @@
+{
+  "id": "SD-01",
+  "title": "客户 POC 测试报告 —— 测试跑完那天出报告，而不是跑完两周后",
+  "role": "sd",
+  "role_name": "售前方案与交付工程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "POC 成稿",
+    "基准对比",
+    "瓶颈定位",
+    "验收级报告"
+  ],
+  "hook": "POC 测试数据散在微信截图和个人电脑里 · 拼报告的功夫比跑测试还长",
+  "slug": "poc-test-report",
+  "has_case": true,
+  "library": "算力与AI基础设施场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/a5bL5EoR59FVC1g33zHMrs"
+}

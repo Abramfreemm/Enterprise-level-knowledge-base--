@@ -1,0 +1,23 @@
+{
+  "id": "CC-01",
+  "title": "三平台账单逐单对清 —— 差异判因到订单号",
+  "role": "cc",
+  "role_name": "渠道费用与销售运营",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "多源对账",
+    "差异判因",
+    "证据链",
+    "核销留痕"
+  ],
+  "hook": "对账工具只告诉你差了多少 · 没人解释差的每一笔是为什么",
+  "slug": "bill-recon",
+  "has_case": true,
+  "library": "品牌与快消场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/l4pA75oIpjbRCHpf4UPpmu"
+}

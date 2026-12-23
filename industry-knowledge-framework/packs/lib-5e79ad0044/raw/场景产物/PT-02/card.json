@@ -1,0 +1,24 @@
+{
+  "id": "PT-02",
+  "title": "原辅料批号使用去向反查",
+  "role": "pt",
+  "role_name": "前段工艺岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "原料批号",
+    "去向反查",
+    "影响范围",
+    "手写页取数",
+    "双向追溯"
+  ],
+  "hook": "出了问题第一个要回答的是「这批原料还用在哪」· 而这个答案只存在于几十份手写批记录的某一页上",
+  "slug": "api-lot-usage",
+  "has_case": true,
+  "library": "混合制造",
+  "source_url": "https://www.workbuddy.cn/space/d/w9bxj1OLC5UDizLRiku2l8"
+}

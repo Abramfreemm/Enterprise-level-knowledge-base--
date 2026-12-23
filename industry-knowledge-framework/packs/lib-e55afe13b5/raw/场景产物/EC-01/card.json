@@ -1,0 +1,23 @@
+{
+  "id": "EC-01",
+  "title": "详情页文案包与极限词校验",
+  "role": "ec",
+  "role_name": "电商运营",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "每日高频",
+    "私有数据生成",
+    "合规校验",
+    "出处索引"
+  ],
+  "hook": "AI 写详情页谁都会 · 写错一个「顶级」罚 20 万起，写错一个尺码退一件亏 25",
+  "slug": "listing-copy-pack",
+  "has_case": true,
+  "library": "时尚服饰场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Kl9lrQajq92A5cy9pCtqwj"
+}

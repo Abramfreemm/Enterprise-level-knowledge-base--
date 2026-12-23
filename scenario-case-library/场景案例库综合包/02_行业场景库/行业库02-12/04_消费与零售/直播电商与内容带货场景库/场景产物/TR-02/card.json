@@ -1,0 +1,23 @@
+{
+  "id": "TR-02",
+  "title": "退款后净收入复盘",
+  "role": "tr",
+  "role_name": "交易履约与经营复盘负责人",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "净收入",
+    "场次复盘",
+    "行动队列",
+    "跨场联动"
+  ],
+  "hook": "支付额 486,000 元看起来达标 · 扣完退款、佣金、投流和履约后，两个明星 SKU 实际贡献为负",
+  "slug": "net-income-action-review",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

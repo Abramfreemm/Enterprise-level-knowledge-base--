@@ -1,0 +1,24 @@
+{
+  "id": "EQ-02",
+  "title": "检测报警器失效未报修清单",
+  "role": "eq",
+  "role_name": "设备仪表",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "检测报警器",
+    "读数恒定",
+    "重大隐患第十二条",
+    "涉刑先例",
+    "标气校验"
+  ],
+  "hook": "报警器读数二十三天没动过 · 台账上写着「正常」",
+  "slug": "detector-failure",
+  "has_case": true,
+  "library": "流程制造",
+  "source_url": "https://www.workbuddy.cn/space/d/frmHk2EutuzPEJEw8Xk2OC"
+}

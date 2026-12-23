@@ -1,0 +1,23 @@
+{
+  "id": "CC-01",
+  "title": "调度指令与操作票闭环核对",
+  "role": "cc",
+  "role_name": "调度与运行方式",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "调度令",
+    "复诵录音",
+    "逐项执行",
+    "时序核对"
+  ],
+  "hook": "规程要求每一道指令都录音、每一项都逐项执行 · 但「是否都录了、是否都按序了」，从来没人逐单核过",
+  "slug": "dispatch-order-audit",
+  "has_case": true,
+  "library": "电力与电网场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5qwT8kULtpKqD3slhOcPTw"
+}

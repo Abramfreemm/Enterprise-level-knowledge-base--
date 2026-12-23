@@ -1,0 +1,15 @@
+{
+  "id": "lib-597b4a501e",
+  "name": "税务服务",
+  "group": "新行业案例库",
+  "version": "1.0.0",
+  "sceneCount": 1,
+  "roles": [
+    "通用"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/新行业案例库/税务服务",
+  "digest": "bd90dbe35d2066889a2ef84c4360f5a960de79499ebbc574ae41546660ba925a",
+  "workbench": null,
+  "sig": "-qh2xp4NTA1DAi-epuLXpm-17USjzOhiM2phCjPFUQWMjCodEtAlbqZUAeTy0JPS3PrHoUH_Vn04LyxAsxL4Dw"
+}

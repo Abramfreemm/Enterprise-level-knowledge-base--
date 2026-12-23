@@ -1,0 +1,23 @@
+{
+  "id": "ZH-01",
+  "title": "综合能源用能诊断 —— 分项计量数据驱动的能耗异常归因与改造建议",
+  "role": "zh",
+  "role_name": "综合能源与政策申报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.3",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "分项计量",
+    "异常归因",
+    "改造建议",
+    "基准线"
+  ],
+  "hook": "客户说想做节能改造 · 问「去年到底用在哪了」就哑火——用能分析无数据的行业现状",
+  "slug": "energy-diagnosis-report",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

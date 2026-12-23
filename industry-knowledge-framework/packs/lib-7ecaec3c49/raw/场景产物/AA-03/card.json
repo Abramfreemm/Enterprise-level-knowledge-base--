@@ -1,0 +1,23 @@
+{
+  "id": "AA-03",
+  "title": "教案课件初稿 —— 用自己的教研库备课，不是用通用模板凑课",
+  "role": "aa",
+  "role_name": "教研与课程",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "内容生成",
+    "私有数据",
+    "分层预案",
+    "教师审定"
+  ],
+  "hook": "老师问「AI 能不能帮我写教案」· 正确答案是能——前提是吃你自己的教研数据",
+  "slug": "lesson-plan-draft",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

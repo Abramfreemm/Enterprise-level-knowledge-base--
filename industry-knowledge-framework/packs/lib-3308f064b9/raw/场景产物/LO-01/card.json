@@ -1,0 +1,23 @@
+{
+  "id": "LO-01",
+  "title": "术语表驱动的本地化复核 —— 同一个技能，两个英文名，玩家只会在差评里告诉你",
+  "role": "lo",
+  "role_name": "发行与本地化",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "术语治理",
+    "多语比对",
+    "外包质检",
+    "出海发行"
+  ],
+  "hook": "DeepL 谁都会用 · 你家术语表只有你有——但术语表自己版本乱了的时候，没人发现",
+  "slug": "glossary-translation-review",
+  "has_case": true,
+  "library": "游戏场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/f68pttAxx9eBZTyah3uODG"
+}

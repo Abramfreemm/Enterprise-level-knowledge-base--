@@ -1,0 +1,23 @@
+{
+  "id": "QE-02",
+  "title": "客户审核数据包预演 —— 按客户检查表先把证据链翻一遍，缺口提前补",
+  "role": "qe",
+  "role_name": "品质与客诉工程",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.0",
+  "pain_v": 5,
+  "fit": 3,
+  "diff": 3,
+  "tags": [
+    "证据链编排",
+    "缺口识别",
+    "留证归档",
+    "审核预演"
+  ],
+  "hook": "审核天天在准备 · 但被开出的不符合项，多数不是没做，是找不到证据",
+  "slug": "audit-package-rehearsal",
+  "has_case": true,
+  "library": "半导体与电子信息",
+  "source_url": "https://www.workbuddy.cn/space/d/YkbXBoLjrSGErL1cBsBgcS"
+}

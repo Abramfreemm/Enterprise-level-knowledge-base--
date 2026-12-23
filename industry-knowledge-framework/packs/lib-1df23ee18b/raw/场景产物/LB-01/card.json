@@ -1,0 +1,23 @@
+{
+  "id": "LB-01",
+  "title": "外送检验月度对账 —— 两边系统各拉一份明细，差异自己浮出来",
+  "role": "lb",
+  "role_name": "检验外送与体检协同",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "三方对账",
+    "差异定位",
+    "漏账预警",
+    "廉洁风险"
+  ],
+  "hook": "政策要求「系统留痕、自动对账」 · 现实是两边各拉一份 Excel 人肉比",
+  "slug": "outsourced-lab-reconciliation",
+  "has_case": true,
+  "library": "医疗服务机构场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/3bPesJGU6sBqPyFwEL5PTs"
+}

@@ -1,0 +1,12 @@
+{
+  "_note": "虚构案例 · 演示设定。真实试点以客户导出的文件为准。",
+  "tool": "税务单据汇总器",
+  "customer": "某税务师事务所",
+  "fields": {
+    "bills": 480,
+    "recognized": 462,
+    "error": 11,
+    "types": 3,
+    "hours": 26
+  }
+}

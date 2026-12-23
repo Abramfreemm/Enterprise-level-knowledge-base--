@@ -1,0 +1,23 @@
+{
+  "id": "CP-02",
+  "title": "研究报告发布前质控底稿 —— 审核不能流于形式，要有痕迹",
+  "role": "cp",
+  "role_name": "合规风控岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.9",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "质控审查",
+    "发布前拦截",
+    "审核留痕",
+    "出处核查"
+  ],
+  "hook": "撰写人提交后组长「当日同一时间」通过审核 · 这八个字出现在了处罚决定书里",
+  "slug": "report-pre-publish-qc",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

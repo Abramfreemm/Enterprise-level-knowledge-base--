@@ -1,0 +1,23 @@
+{
+  "id": "NY-02",
+  "title": "农事记录当日台账：从微信语音和纸本子生成合规台账",
+  "role": "ny",
+  "role_name": "生产农事",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "农事记录",
+    "微信语音",
+    "合规留证",
+    "高频"
+  ],
+  "hook": "本子上每个字都写了 · 换个人看根本不知道是哪块地、打了什么药",
+  "slug": "farmwork-log",
+  "has_case": true,
+  "library": "现代农业",
+  "source_url": "https://www.workbuddy.cn/space/d/EyErmjZCTR1HxPS68L5G48"
+}

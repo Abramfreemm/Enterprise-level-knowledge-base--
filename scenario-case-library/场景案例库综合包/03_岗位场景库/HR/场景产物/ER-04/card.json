@@ -1,0 +1,21 @@
+{
+  "id": "ER-04",
+  "title": "入职合规启动包",
+  "role": "er",
+  "role_name": "员工关系与合同合规",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "入职当天",
+    "一单全清",
+    "漏签拦截",
+    "流程前置"
+  ],
+  "hook": "入职流程「有空再说」· 攒到年底发现有 6 个人一直没签合同",
+  "slug": "onboarding-compliance-pack",
+  "has_case": true
+}

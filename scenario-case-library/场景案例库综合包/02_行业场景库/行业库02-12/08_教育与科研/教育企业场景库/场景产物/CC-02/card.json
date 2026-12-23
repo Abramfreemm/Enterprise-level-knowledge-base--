@@ -1,0 +1,23 @@
+{
+  "id": "CC-02",
+  "title": "招生物料合规生成 —— 用自己学员的真实故事，过广告法这一关",
+  "role": "cc",
+  "role_name": "课程顾问",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "广告法校验",
+    "物料生成",
+    "授权管理",
+    "许可范围比对"
+  ],
+  "hook": "通用 AI 文案家长看两句就划走 · 真正的危险是下一张罚单",
+  "slug": "compliant-marketing-kit",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

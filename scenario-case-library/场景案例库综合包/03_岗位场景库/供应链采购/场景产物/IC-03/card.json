@@ -1,0 +1,21 @@
+{
+  "id": "IC-03",
+  "title": "月度对账差异表（三单匹配）",
+  "role": "ic",
+  "role_name": "库存与对账",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "三单匹配",
+    "差异归因",
+    "对账单解析",
+    "付款前置"
+  ],
+  "hook": "供应商对账单和我们记的差了八千块 · 为这八千块，采购、仓库、财务三个人对了一下午",
+  "slug": "monthly-reconciliation",
+  "has_case": true
+}

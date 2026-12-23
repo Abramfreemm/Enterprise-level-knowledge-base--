@@ -1,0 +1,23 @@
+{
+  "id": "CC-02",
+  "title": "办理时限台账与超期预警 —— 十五个工作日、九十日、六十日，每个倒计时都看得见",
+  "role": "cc",
+  "role_name": "诉求受理与分派岗",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "时限台账",
+    "超期预警",
+    "期限计算",
+    "履职留证"
+  ],
+  "hook": "时限是这条线的心跳 · 但倒计时器散落在每个人的脑子里和便签上",
+  "slug": "deadline-ledger-alert",
+  "has_case": true,
+  "library": "财税人社与市场监管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/tfxuLxg4WwHP7XqiRoMo8V"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AA-02",
+  "title": "供水水质公示与上报数据包 —— 化验台账一键转政府公示格式",
+  "role": "aa",
+  "role_name": "水厂化验与水质管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "公示格式",
+    "上报包",
+    "格式刚性",
+    "留痕"
+  ],
+  "hook": "公示页每天都在更新 · 但每期公示数据都要人肉把台账数誊进政府格式，错一格退回重报",
+  "slug": "water-quality-publish-pack",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

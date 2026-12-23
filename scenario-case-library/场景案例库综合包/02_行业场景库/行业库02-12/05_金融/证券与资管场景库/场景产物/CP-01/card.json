@@ -1,0 +1,23 @@
+{
+  "id": "CP-01",
+  "title": "员工公开发言与营销话术审查 —— 发出去之前先过一遍红线",
+  "role": "cp",
+  "role_name": "合规风控岗",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "话术审查",
+    "员工行为",
+    "留痕报备",
+    "红线词库"
+  ],
+  "hook": "分析师朋友圈发的是「个人观点」 · 监管看到的可能是未经合规审核的公开荐股",
+  "slug": "staff-speech-compliance",
+  "has_case": true,
+  "library": "证券与资管场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ZPJTlj8B2Z4RwU2qGT5ym0"
+}

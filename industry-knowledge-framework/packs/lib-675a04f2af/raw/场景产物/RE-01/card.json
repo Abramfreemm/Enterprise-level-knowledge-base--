@@ -1,0 +1,22 @@
+{
+  "id": "RE-01",
+  "title": "腰部作者流失预警清单 —— 从1247个作者里找出谁需要重点跟进",
+  "role": "re",
+  "role_name": "责任编辑（追更运营）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "流失预警",
+    "多信号综合",
+    "责编分级跟进"
+  ],
+  "hook": "表面看是作者流失率高、留不住人 · 实际上流失前的信号早就躺在后台数据和评论区里，只是1247个作者里没人能逐一排查",
+  "slug": "churn-early-warning",
+  "has_case": true,
+  "library": "网文IP孵化场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/9FHr4vUzMEULS7MFmffhAi"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "QC-03",
+  "title": "合同评审跨部门资料一次性齐套",
+  "role": "qc",
+  "role_name": "报价、折扣与合同评审",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.3",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "四方视图",
+    "资料齐套",
+    "缺件影响",
+    "会签前置"
+  ],
+  "hook": "评审会开到一半发现财务要的开票口径没人提供 · 于是散会下周再开",
+  "slug": "contract-review-pack",
+  "has_case": true
+}

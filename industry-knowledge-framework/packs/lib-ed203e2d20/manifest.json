@@ -1,0 +1,18 @@
+{
+  "id": "lib-ed203e2d20",
+  "name": "医疗器械与诊断场景库",
+  "group": "医疗与健康",
+  "version": "1.0.0",
+  "sceneCount": 12,
+  "roles": [
+    "上市后监测与售后",
+    "市场与投标",
+    "注册与合规",
+    "研发与技术资料"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/07_医疗与健康/医疗器械与诊断场景库",
+  "digest": "e355634634596f65ec89fef7606d3a62128f56181a59a49741b9598c254c8851",
+  "workbench": "工作台.html",
+  "sig": "R3Sjm_FT0wuC_7hSpuMs0iaJhLzOv-ogn0mbmAUxkldMRbNxHTEuRZ9evsfeDHN1xhX7lfY1UUBwAmQN8mvcCw"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "BD-01",
+  "title": "投标标书与技术标初稿生成（数据驱动差异化版）",
+  "role": "bd",
+  "role_name": "招投标/商务",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "投标文件",
+    "技术标/施工组织设计",
+    "数据驱动生成",
+    "废标自查"
+  ],
+  "hook": "标书熬夜写到开标前一晚 · 技术标评分要点却从没逐条对齐过招标文件",
+  "slug": "bid-tech-proposal",
+  "has_case": true,
+  "library": "建筑与不动产",
+  "source_url": "https://www.workbuddy.cn/space/d/5BR24VByOOVETo6IVmywod"
+}

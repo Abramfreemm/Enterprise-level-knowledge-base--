@@ -1,0 +1,23 @@
+{
+  "id": "DD-01",
+  "title": "续费作战卡 —— 谈钱之前，先把这一个孩子的情况凑齐",
+  "role": "dd",
+  "role_name": "班主任 / 学管",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "课时核对",
+    "风险分级",
+    "续费转化"
+  ],
+  "hook": "100 个到期学员只有 32 个被真正提醒到 · 剩下 68 个不是没意向，是没人把话说明白",
+  "slug": "renewal-battle-card",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

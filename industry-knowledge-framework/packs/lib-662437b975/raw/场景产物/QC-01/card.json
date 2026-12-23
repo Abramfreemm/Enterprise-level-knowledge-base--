@@ -1,0 +1,24 @@
+{
+  "id": "QC-01",
+  "title": "供应商 COA 与进厂复检偏差台账",
+  "role": "qc",
+  "role_name": "质量化验",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "供应商COA",
+    "进厂复检",
+    "偏差台账",
+    "跨源比对",
+    "追溯起点"
+  ],
+  "hook": "供应商送样合格 · 到货批次的杂质是送样的八百倍",
+  "slug": "coa-deviation",
+  "has_case": true,
+  "library": "流程制造",
+  "source_url": "https://www.workbuddy.cn/space/d/frmHk2EutuzPEJEw8Xk2OC"
+}

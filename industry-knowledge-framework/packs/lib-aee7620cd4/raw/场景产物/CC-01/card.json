@@ -1,0 +1,24 @@
+{
+  "id": "CC-01",
+  "title": "空镜补片与 AI 素材一致性管理",
+  "role": "cc",
+  "role_name": "后期制作（剪辑与后期）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "7.2",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "VideoGen 空镜",
+    "一致性检查",
+    "镜头锚点",
+    "语义偏差",
+    "生成参数归档"
+  ],
+  "hook": "AI 生视频十秒钟就能出一条 · 第 8 集男主的西装到第 9 集变成了风衣",
+  "slug": "videogen-broll-consistency",
+  "has_case": true,
+  "library": "短剧与影视制作场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ye4VieFUrTwiUyjrUhD7Cg"
+}

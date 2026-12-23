@@ -1,0 +1,23 @@
+{
+  "id": "FZ-03",
+  "title": "执法质量月度自查 —— 三级盯案的最后一环，把当月的问题按评查口径汇成一张整改台账",
+  "role": "fz",
+  "role_name": "案卷质检与执法监督",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "质量自查",
+    "评查口径",
+    "整改台账",
+    "趋势"
+  ],
+  "hook": "日自查、周评议都有表 · 到月评查才发现：表填了一摞，问题还是散的",
+  "slug": "monthly-law-enforcement-selfcheck",
+  "has_case": true,
+  "library": "政法与公共安全场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/0xW76qQHF8PbqmpKrDXnd0"
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全域 AI 转型路线：减负审计 → 教师转型 → 研修重建 · EDU-ORG-01 · 教育行业场景案例</title><style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:9px 14px;font-size:12px;color:#92400E;margin-bottom:14px;line-height:1.7}
+.banner a{float:right;color:#0052D9;font-weight:600;margin-left:14px}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.header h1{font-size:20px;font-weight:600;margin-bottom:4px}
+.header .meta{font-size:12px;opacity:.9}
+.card{background:#fff;border:1px solid #D6E4FF;border-radius:12px;padding:18px 22px;margin-bottom:14px}
+.card h2{font-size:15px;color:#0052D9;margin-bottom:12px;font-weight:600}
+.card h2 .n{display:inline-block;background:#0052D9;color:#fff;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;font-size:12px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.f label{font-size:12px;color:#4E5969;display:block;margin-bottom:4px}
+.f input,.f select{width:100%;padding:8px 10px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;color:#1D2129;background:#fff}
+.actions{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:#0052D9;color:#fff;border:none;border-radius:7px;padding:9px 18px;font-size:13px;cursor:pointer}
+.btn.g{background:#fff;color:#0052D9;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border:1px solid #D6E4FF;border-radius:8px;padding:16px;font-size:13px;min-height:60px;line-height:1.9}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}
+.result th,.result td{border:1px solid #D6E4FF;padding:6px 8px;text-align:left}
+.result th{background:#E8F0FE;color:#003CAB}
+.hint{font-size:12px;color:#4E5969;margin-top:10px;line-height:1.8}
+.item{padding:9px 0;border-bottom:1px solid #D6E4FF;font-size:13px}
+.item:last-child{border-bottom:none}
+.item .k{color:#0052D9;font-weight:600}
+.item .v{color:#4E5969;font-size:12px;margin-left:8px}
+.src{font-size:12px;color:#4E5969;line-height:1.9}
+.src a{color:#0052D9}
+.warn{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;font-size:12px;color:#92400E;line-height:1.8}
+.good{background:#E8F0FE;border-left:3px solid #0052D9;padding:12px 14px;font-size:12px;color:#003CAB;line-height:1.8}
+ul{padding-left:20px;font-size:13px;line-height:2}
+@media(max-width:640px){.wrap{padding:12px}.banner a{float:none;display:block;margin:6px 0 0}}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>来源场景：</b>全网案例：深圳龙高/宝安/福田、山东莱州、北京海淀、西温哥华学区。<b>我方设计 · 非原文：</b>判定逻辑与工具实现。演示数据均为虚构设定。
+<a href="../index.html">← 返回场景库</a></div>
+<div class="header"><h1>全域 AI 转型路线：减负审计 → 教师转型 → 研修重建</h1>
+<div class="meta">EDU-ORG-01 · 校长 / 区域教育管理者 · 组织变革 · 中小学与区域 · decision</div></div>
+<div class="card" style="border:2px solid #0052D9">
+<h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+<div class="grid"><div class="f"><label>教师人数</label><input data-k="teachers" data-t="number" data-d="6000" value="6000"></div>
+<div class="f"><label>周备课耗时(前)</label><input data-k="before" data-t="number" data-d="10" value="10"></div>
+<div class="f"><label>周备课耗时(后)</label><input data-k="after" data-t="number" data-d="6" value="6"></div>
+<div class="f"><label>AI素养覆盖率(%)</label><input data-k="literacy" data-t="number" data-d="50" value="50"></div>
+<div class="f"><label>制度配套项数</label><input data-k="policy" data-t="number" data-d="2" value="2"></div></div>
+<div class="actions"><button class="btn" onclick="run()">开始计算 / 判定</button><button class="btn g" onclick="resetAll()">重置</button><button class="btn g" onclick="exportCSV()">导出 CSV</button></div>
+</div>
+<div class="card"><h2><span class="n">2</span>输出结果</h2><div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+<div class="hint">判定逻辑（我方设计 · 非原文）：见本页脚本 calc() 函数；所有计算在浏览器本地完成，不上传任何数据。</div></div>
+<div class="card"><h2><span class="n">3</span>真实业务场景与价值</h2>
+<div class="src"><b>角色：</b>校长 / 区域教育管理者　|　<b>行业：</b>组织变革 · 中小学与区域<br>
+<b>触发：</b>学校/区域已完成 AI 工具采购与教师培训，教师「会用」了，但校长追问：「AI 省下的时间，如何真正变成教学质量？」——改革停在工具层，没有变成组织能力。<br><b>痛点：</b>省时≠提质。仅给软件权限很少带来真实使用；没有制度配套，教师用不用全凭热情（3 个月后坚持率 86.7% vs 26.7% 的关键差异）；学生端放开可能带来学习损失。<br>
+<b>价值：</b>龙高全班批改 1h→5-10min；莱州 6000 教师人手一个 AI 助教，82.6% 认为提效；西温哥华把 AI 素养覆盖全员岗位<br><b>规模：</b>从单校试点到县域/市域全域部署，涉及教师、行政、教研、治理多岗位</div>
+<div class="src" style="margin-top:10px">来源：<a href="https://szjy.sznews.com/PC/content/202609/25/content_3480753.html" target="_blank">全网案例：深圳龙高/宝安/福田、山东莱州、北京海淀、西温哥华学区</a></div></div>
+<div class="card"><h2><span class="n">4</span>输入项说明（我方设计 · 非原文）</h2><div class="item"><span class="k">教师人数</span><span class="v">键：teachers · 演示值 6000 · 全员规模</span></div>
+<div class="item"><span class="k">周备课耗时(前)</span><span class="v">键：before · 演示值 10 · 小时/人/周</span></div>
+<div class="item"><span class="k">周备课耗时(后)</span><span class="v">键：after · 演示值 6 · 小时/人/周</span></div>
+<div class="item"><span class="k">AI素养覆盖率(%)</span><span class="v">键：literacy · 演示值 50 · 是否覆盖行政/助教等全员岗位</span></div>
+<div class="item"><span class="k">制度配套项数</span><span class="v">键：policy · 演示值 2 · 工作量折算/专项奖/职称优先/侵权归属等</span></div></div>
+<div class="card"><h2><span class="n">5</span>星标素材</h2><div class="good">西温哥华经验：AI 素养不只给教师，而是覆盖行政助理、课堂助教等所有岗位——这是「组织变革」与「工具普及」的分水岭。</div></div>
+<div class="card"><h2><span class="n">6</span>正式件产出与成效</h2>
+<b>正式件产出：</b><ul><li>减负审计报告</li><li>教师转型路线图</li><li>研修重建与制度配套清单</li></ul><b>成效（来源口径）：</b><ul><li>把「省下的时间」显性化，并设计再投资方向（教研/个别辅导/课程开发）</li><li>从「教师会用」升级为「全员 AI 素养」——行政助理、课堂助教一并纳入</li><li>把 AI 贡献计入工作量、设专项奖，让使用从热情变制度</li></ul>
+<div class="warn" style="margin-top:12px"><b>人机边界：</b>AI 做：耗时折算、节省测算、阶段判定、制度清单生成；人决定：省下时间的再投资方向、制度设计、是否进入下一阶段。具体效率数字以本单位试点实测为准。<br><b>场景红线：</b>本场景为方法论推演（[推测]），非某一真实项目的完整成效承诺；AI 素养须覆盖全员岗位而非教师专属；学生端不无条件放开；教师须审核后方可用于教学，严禁上传学生敏感信息。</div></div>
+</div><script>
+var ID='EDU-ORG-01';
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fmt(t,v){if(t==='number'){var n=Number(v);return isNaN(n)?'—':(Math.round(n*100)/100).toLocaleString('zh-CN')}return esc(v)}
+function table(headers,rows){var h='<table><thead><tr>';headers.forEach(function(x){h+='<th>'+esc(x)+'</th>'});h+='</tr></thead><tbody>';rows.forEach(function(r){h+='<tr>';r.forEach(function(c){h+='<td>'+esc(c)+'</td>'});h+='</tr>'});return h+'</tbody></table>'}
+function exportCSV(){var lines=LAST.split('\n').filter(Boolean);var s='\ufeff'+['结果'].join(',')+'\n';lines.forEach(function(l){s+='"'+l.replace(/<[^>]+>/g,'').replace(/"/g,'""')+'"\n'});var b=new Blob([s],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=ID+'_结果.csv';a.click()}
+function resetAll(){$$('.f input').forEach(function(e){e.value=e.dataset.d});$('#result').innerHTML='填写输入项后点击「开始计算 / 判定」';LAST=''}
+function run(){var V={};$$('[data-k]').forEach(function(e){var v=e.value;V[e.dataset.k]=(e.dataset.t==='number')?parseFloat(v)||0:v});var o=calc(V);$('#result').innerHTML=o.html;LAST=o.text}
+var LAST='';
+
+
+function calc(V){
+  var t=V.teachers||1, b=V.before||0, a=V.after||0, lit=V.literacy||0, pol=V.policy||0;
+  var save=b-a, rate=b?Math.round(save/b*100):0;
+  var totalH=Math.round(save*t);
+  var stage = pol>=3 && lit>=80 ? '阶段4·制度固化与全域治理' : lit>=60 && pol>=1 ? '阶段3·研修重建与制度配套' : lit>=30 ? '阶段2·教师转型与教研先行' : '阶段1·减负审计与工具普及';
+  var invest = '建议把每周省下的 '+save+'h 再投资：教研 40% / 个别辅导 35% / 课程开发 25%';
+  var h='<b>变革阶段判定：</b>'+stage+'<br>'+table(['指标','数值','说明'],[
+    ['教师规模',t+' 人'],['周备课耗时','前 '+b+'h → 后 '+a+'h'],
+    ['人均每周节省',save+'h（降幅 '+rate+'%）'],['全员节省工时',totalH+' h/周'],
+    ['AI素养覆盖率',lit+'%（全员岗位口径）'],['制度配套项数',pol+' 项']
+  ]);
+  h+='<p style="margin-top:10px"><b>'+invest+'</b></p>';
+  h+='<p style="color:#92400E;font-size:12px">提醒：省时≠提质；须有机制把时间再投资，否则只是多出空闲。学生端不无条件放开，生成内容须教师审核。</p>';
+  return {html:h,text:stage+' 人均省'+save+'h'};
+}
+run();</script></body></html>

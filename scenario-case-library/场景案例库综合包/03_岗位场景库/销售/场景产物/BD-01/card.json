@@ -1,0 +1,21 @@
+{
+  "id": "BD-01",
+  "title": "招标文件实质性条款逐条清单化",
+  "role": "bd",
+  "role_name": "投标操作与合规自查",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "★号条款",
+    "实质性偏差",
+    "响应状态",
+    "页码出处"
+  ],
+  "hook": "一百多页招标文件里星号散落在七个章节 · 漏掉一条不给澄清机会直接废标",
+  "slug": "bid-mandatory-clause",
+  "has_case": true
+}

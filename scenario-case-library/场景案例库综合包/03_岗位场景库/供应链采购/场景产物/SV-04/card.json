@@ -1,0 +1,21 @@
+{
+  "id": "SV-04",
+  "title": "供应商质量损失索赔台账",
+  "role": "sv",
+  "role_name": "供应商风险",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.0",
+  "pain_v": 3,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "损失入账",
+    "年度总账",
+    "谈判筹码",
+    "对账联动"
+  ],
+  "hook": "「去年他家让我们多花了三万七」· 说这话时手里一张单据都拿不出来",
+  "slug": "quality-claim-ledger",
+  "has_case": true
+}

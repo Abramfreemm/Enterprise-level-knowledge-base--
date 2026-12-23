@@ -1,0 +1,23 @@
+{
+  "id": "OP-01",
+  "title": "网优质量周报 —— 数据全在网管里，报告不该再手写一遍",
+  "role": "op",
+  "role_name": "网络质量优化",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.8",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "跨源取数",
+    "模板生成",
+    "异常识别",
+    "历史案例召回"
+  ],
+  "hook": "白天开车测 DT · 晚上通宵写报告",
+  "slug": "kpi-quality-weekly",
+  "has_case": true,
+  "library": "通信运营商场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/LbhUuy6Ciedjp6Sad6zLOi"
+}

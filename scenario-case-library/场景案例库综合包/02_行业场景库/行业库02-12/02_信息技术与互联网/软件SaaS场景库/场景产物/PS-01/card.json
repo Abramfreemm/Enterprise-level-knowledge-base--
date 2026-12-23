@@ -1,0 +1,23 @@
+{
+  "id": "PS-01",
+  "title": "RFP 应答初稿与错承诺拦截 —— 八成题答过，要命的是没答过还敢承诺",
+  "role": "ps",
+  "role_name": "售前解决方案",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "多源整合",
+    "检索复用",
+    "风险拦截",
+    "招投标"
+  ],
+  "hook": "单份 RFP 平均 32 小时、7 人参与 · 其中八成问题是上一份标书里答过的",
+  "slug": "rfp-response-draft-and-overcommit-guard",
+  "has_case": true,
+  "library": "软件SaaS场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/UW9oFxX8IIjiM6vMpVwg4x"
+}

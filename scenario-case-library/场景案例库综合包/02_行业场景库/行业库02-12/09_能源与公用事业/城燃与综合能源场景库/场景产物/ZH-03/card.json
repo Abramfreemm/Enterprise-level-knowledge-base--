@@ -1,0 +1,23 @@
+{
+  "id": "ZH-03",
+  "title": "煤改气补贴申报底表 —— 两次表底数、名单交叉核对与公示材料的组装",
+  "role": "zh",
+  "role_name": "综合能源与政策申报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "5.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "申报核对",
+    "名单交叉",
+    "程序合规",
+    "防骗补"
+  ],
+  "hook": "补贴源头是两张手抄表底数 · 骗补追刑责，漏补挨骂，名单核对是两头都不敢错的事",
+  "slug": "coal-gas-subsidy-claims",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

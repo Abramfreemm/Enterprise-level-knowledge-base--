@@ -1,0 +1,23 @@
+{
+  "id": "FO-02",
+  "title": "投流素材衰退与亏损诊断",
+  "role": "fo",
+  "role_name": "场次与流量运营负责人",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "10.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "素材归因",
+    "投流诊断",
+    "退款回填",
+    "预算保护"
+  ],
+  "hook": "素材 A-17 仍在带来支付订单 · 退款与授权到期把它从明星素材变成风险项",
+  "slug": "traffic-material-loss",
+  "has_case": true,
+  "library": "直播电商与内容带货场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Zlv4zS5zKSS2RH4QtN5UJr"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lib-9164abf2ae",
+  "name": "银行场景库",
+  "group": "金融",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "客户经理与贷前尽调",
+    "授信审查审批",
+    "放款与贷后管理",
+    "消费者权益保护专员"
+  ],
+  "builtAt": "2026-12-22T19:29:30+08:00",
+  "source": "02_行业场景库/行业库02-12/05_金融/银行场景库",
+  "digest": "a6888a4dbdc1355e4bc209d70bd8ff77a670958e1975074dfc3dab5e23eb63f2",
+  "workbench": "工作台.html",
+  "sig": "kszt8fMN5AfEWRtWkBYDM_bgiMSgEKil8frvu4Nb_90L8aOC26H20GgRwZT9ddcAH0lYYjI7TyIuX_Aa5M4bDw"
+}

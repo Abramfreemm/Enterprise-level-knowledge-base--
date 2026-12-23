@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-NET-03",
+  "title": "VOC 聚类预警器",
+  "industry": "互联网 / 游戏 / 软件",
+  "customer": "北京容联七陌",
+  "customer_industry": "智能通讯云与客服 SaaS · 容联云旗下",
+  "scene_original": "会话洞察 Skill（对外产品化）、VOC 自动聚类、市场全链路推广",
+  "value_original": "客服复盘 6-10h→10-15min、会话覆盖从抽样走向全量、0→1 推广两周→2-3 天",
+  "scale_original": "↑96% 复盘提效 · ↓90% VOC 周期",
+  "quote_original": "",
+  "tool_type": "monitor",
+  "tool_logic": "覆盖率=抽样/总量；负面占比=负面/抽样；占比>5% 或 主题数≥7 触发专题复盘",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "覆盖率",
+    "负面占比",
+    "预警建议"
+  ]
+}

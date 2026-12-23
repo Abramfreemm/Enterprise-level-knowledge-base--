@@ -1,0 +1,23 @@
+{
+  "id": "BB-01",
+  "title": "课堂表现随手记 —— 下课前说的一句话，胜过课后补十条",
+  "role": "bb",
+  "role_name": "授课教师",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "语音转结构化",
+    "多源对齐",
+    "成长档案原料",
+    "零录入成本"
+  ],
+  "hook": "成长档案缺的从来不是展示模板 · 缺的是没人记下来的原始素材",
+  "slug": "classroom-notes",
+  "has_case": true,
+  "library": "教育企业场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/nuqXfHiAGlCxX5rZ6KXoZ2"
+}

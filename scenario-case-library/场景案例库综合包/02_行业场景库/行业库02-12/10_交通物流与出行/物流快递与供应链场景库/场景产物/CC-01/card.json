@@ -1,0 +1,23 @@
+{
+  "id": "CC-01",
+  "title": "库存账实差异归因",
+  "role": "cc",
+  "role_name": "仓储履约",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "账实差异",
+    "盘点归因",
+    "出入库流水",
+    "责任追溯"
+  ],
+  "hook": "账面 500 件，翻个底朝天只有 460 · 差的 40 件到底哪票、谁的责任，从没人归因",
+  "slug": "inventory-variance-rootcause",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

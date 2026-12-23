@@ -1,0 +1,23 @@
+{
+  "id": "ZH-02",
+  "title": "EMC 节能量月度对账 —— 基准线、修正因子与分享金额的三方核对单",
+  "role": "zh",
+  "role_name": "综合能源与政策申报",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "对账核算",
+    "修正规则",
+    "合同条款",
+    "争议预防"
+  ],
+  "hook": "节能量=基准减报告加调整 · 判决书里「调整量没写死」的每一个字都是以后的官司",
+  "slug": "emc-settlement-reconcile",
+  "has_case": true,
+  "library": "城燃与综合能源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PVxaPoGj8mzTkQGQeooza9"
+}

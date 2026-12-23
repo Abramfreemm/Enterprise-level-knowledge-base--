@@ -1,0 +1,24 @@
+{
+  "id": "GM-02",
+  "title": "巡查日志 → 工单转化 —— 走过的路生成日报",
+  "role": "gm",
+  "role_name": "网格员 · 事件采集与巡查",
+  "tier": "S标准",
+  "truth": "T2",
+  "score": "9.6",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "巡查日志",
+    "线索挖掘",
+    "日报自动生成",
+    "未诉先办",
+    "事件分类目录"
+  ],
+  "hook": "网格员每天走 2 万步 · 大半走了等于白走",
+  "slug": "patrol-log-to-ticket",
+  "has_case": true,
+  "library": "城市治理与园区场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/N9RLrixES59CeQoHHNkdSy"
+}

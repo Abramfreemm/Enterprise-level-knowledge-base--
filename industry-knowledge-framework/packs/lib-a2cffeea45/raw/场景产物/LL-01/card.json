@@ -1,0 +1,23 @@
+{
+  "id": "LL-01",
+  "title": "干线承运商账单审核",
+  "role": "ll",
+  "role_name": "零担干线",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "承运商账单",
+    "运单对齐",
+    "回单核对",
+    "错付拦截"
+  ],
+  "hook": "承运商账单和自家运单一对，差的那几万块哪来的 · 计费重量取实重还是体积重，从来没人对齐",
+  "slug": "carrier-bill-audit",
+  "has_case": true,
+  "library": "物流快递与供应链场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/PmXumdTzW3d6XXUeg0sEBb"
+}

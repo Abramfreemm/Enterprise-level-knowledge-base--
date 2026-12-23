@@ -1,0 +1,23 @@
+{
+  "id": "CO-02",
+  "title": "承包商资质审查与人员证书到期预警 —— 外包队出一次事，业主单位跟着吃处罚",
+  "role": "co",
+  "role_name": "证照与承包商管理",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "8.0",
+  "pain_v": 4,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "台账稽核",
+    "跨源核对",
+    "清单生成",
+    "风险预警"
+  ],
+  "hook": "合同里资质栏写着「证照齐全有效」 · 电工证过期两个月，没人翻过那个文件盒",
+  "slug": "contractor-qualification",
+  "has_case": true,
+  "library": "油气与矿产资源场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/62gZsZK9U3aVIMPTo0KUkP"
+}

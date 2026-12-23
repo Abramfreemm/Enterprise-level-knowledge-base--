@@ -1,0 +1,23 @@
+{
+  "id": "MA-02",
+  "title": "文献综述初稿与证据表",
+  "role": "ma",
+  "role_name": "医学事务",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "7.3",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 3,
+  "tags": [
+    "文献综合",
+    "检索可复现",
+    "证据表",
+    "合规措辞"
+  ],
+  "hook": "综述写得像那么回事 · 被追问「检索式是什么」时没人答得上来",
+  "slug": "lit-review-draft",
+  "has_case": true,
+  "library": "医药与生物科技场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/6VmnpcVHO7I6ZPzpFXKb4P"
+}

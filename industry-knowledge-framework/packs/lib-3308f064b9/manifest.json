@@ -1,0 +1,18 @@
+{
+  "id": "lib-3308f064b9",
+  "name": "游戏场景库",
+  "group": "信息技术与互联网",
+  "version": "1.0.0",
+  "sceneCount": 8,
+  "roles": [
+    "发行与本地化",
+    "数值与关卡策划",
+    "版号与合规",
+    "运营与玩家之声"
+  ],
+  "builtAt": "2026-12-22T19:29:29+08:00",
+  "source": "02_行业场景库/行业库02-12/02_信息技术与互联网/游戏场景库",
+  "digest": "101b4e10fc1ad50dc22bc6d689c19f00a2a05ca20be4b60b55a618eeb330043b",
+  "workbench": "工作台.html",
+  "sig": "b3hHM_DOM0GzLA-U5FH7MkY_v89SLYlTY8qO4A4iBwBVXaPWlgf1RimMwEeNkQuespeh0UGRnZJb6fm85fl9DQ"
+}

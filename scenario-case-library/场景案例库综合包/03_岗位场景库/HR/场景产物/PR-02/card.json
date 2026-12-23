@@ -1,0 +1,21 @@
+{
+  "id": "PR-02",
+  "title": "社保基数三数比对体检",
+  "role": "pr",
+  "role_name": "薪酬与社保数据拼图",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "6.7",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 3,
+  "tags": [
+    "金税四期",
+    "三表比对",
+    "稽查敞口",
+    "滞纳金测算"
+  ],
+  "hook": "按最低基数缴了三年 · 稽查通知到的那天，滞纳金已经是本金的一半",
+  "slug": "social-insurance-base-check",
+  "has_case": true
+}

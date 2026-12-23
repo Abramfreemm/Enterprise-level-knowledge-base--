@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>广告 ACOS 周复盘器 · 广告花费与 ACOS 周复盘 · WorkBuddy 场景案例库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,'Microsoft YaHei',sans-serif;background:#F5F8FC;color:#1D2129;line-height:1.6;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+.banner{background:#FFF7E6;border:1px solid #F5D9A0;border-radius:8px;padding:10px 14px;font-size:12px;color:#92400E;margin-bottom:16px}
+.banner b{font-weight:600}
+.header{background:#0052D9;color:#fff;border-radius:12px;padding:22px 26px;margin-bottom:16px}
+.header h1{font-size:22px;font-weight:600;margin-bottom:6px}
+.header .meta{font-size:13px;opacity:.9}
+.header .intro{font-size:13px;margin-top:10px;opacity:.95;line-height:1.7}
+.card{background:#FFFFFF;border:1px solid #D6E4FF;border-radius:12px;padding:20px 24px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:#0052D9;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card h2 .n{background:#0052D9;color:#fff;width:22px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.lbl{font-size:13px;color:#4E5969;font-weight:500}
+input[type=text],input[type=number],textarea{width:100%;padding:9px 11px;border:1px solid #D6E4FF;border-radius:7px;font-size:13px;font-family:inherit;background:#fff;color:#1D2129}
+input:focus,textarea:focus{outline:none;border-color:#0052D9}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 10px;background:#F5F8FC;border-radius:7px;cursor:pointer}
+.chk input{width:16px;height:16px;accent-color:#0052D9}
+.hint{font-size:11px;color:#92400E}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+button{border:none;border-radius:7px;padding:10px 18px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn-p{background:#0052D9;color:#fff}
+.btn-p:hover{background:#003CAB}
+.btn-g{background:#F5F8FC;color:#4E5969;border:1px solid #D6E4FF}
+.result{background:#F5F8FC;border-radius:9px;padding:16px;min-height:60px;margin-top:10px}
+.result .item{padding:7px 0;border-bottom:1px solid #D6E4FF;font-size:13px;display:flex;justify-content:space-between}
+.result .item:last-child{border-bottom:none}
+.result .k{color:#4E5969}
+.result .v{font-weight:600}
+.v-red{color:#D54941}
+.v-green{color:#2BA471}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th{background:#E8F0FE;padding:8px;text-align:left;color:#0052D9;font-weight:600}
+td{padding:8px;border-bottom:1px solid #D6E4FF}
+tr.red td{background:#FEF0EF}
+tr.green td{background:#E8F8F2}
+.approval{background:#FFF7E6;border-left:3px solid #92400E;padding:12px 14px;border-radius:0 8px 8px 0;font-size:12px;color:#92400E}
+.src{font-size:11px;color:#4E5969;margin-top:14px;text-align:center}
+.src a{color:#0052D9;text-decoration:none}
+</style></head>
+<body><div class="wrap">
+<div class="banner"><b>腾讯场景库页面原文</b> · 痛点/闭环/产出物为腾讯原文；<b>我方设计 · 非腾讯原文</b> · 交互与计算逻辑为我方设计。演示数据均为虚构设定。
+<a href="../scenario/SCN-CROSS-AD-01.html" style="float:right;color:#0052D9;font-weight:600;margin-left:12px">查看完整场景资料 →</a>
+<a href="javascript:toggleData()" style="float:right;color:#92400E;font-weight:600">📥 数据从哪来？</a></div>
+<div id="dataPanel" style="display:none;background:#E8F0FE;border:2px solid #0052D9;border-radius:10px;padding:18px 22px;margin-bottom:16px">
+  <h2 style="font-size:15px;color:#0052D9;margin-bottom:10px">数据从哪来 · 怎么接（腾讯场景库原文）</h2>
+  <div style="background:#fff;border-radius:6px;padding:10px 14px;font-size:13px;color:#4E5969;margin-bottom:12px">
+  <b style="color:#1D2129">接入方式：</b>不需要整理格式、不需要改文件名 · 直接拖进对话框</div>
+  <table style="width:100%;border-collapse:collapse;font-size:12px">
+  <thead><tr style="background:#0052D9;color:#fff"><th style="padding:8px;text-align:left">输入文件</th><th style="padding:8px;text-align:left">内容</th><th style="padding:8px;text-align:left">来源与更新频率</th></tr></thead>
+  <tbody><tr><td>01_BX-500广告搜索词报告.csv</td><td>Amazon 近 7 天搜索词报告，几百行</td><td>广告后台导出 · 每周</td></tr><tr><td>02_TikTok广告投放导出.csv</td><td>TikTok Shop 近 7 天投放，口径与 Amazon 不同</td><td>TikTok 后台导出 · 每周</td></tr><tr><td>03_BX-500毛利率与到手成本.xlsx</td><td>财务口径的真实毛利率，广告优化师平时不知道这个数</td><td>财务维护 · 投手平时用错的毛利率</td></tr><tr><td>04_上周否词建议记录.xlsx</td><td>上周复盘给出的否词建议，用于查是否已执行</td><td></td></tr></tbody></table>
+  <div style="font-size:12px;color:#4E5969;margin-top:12px"><b>还要准备：</b></div><ul style="padding-left:20px;font-size:12px;color:#4E5969;margin-top:6px"><li>BX-500 广告搜索词报告（Amazon）（近 7 天，含曝光/点击/花费/订单/ACOS，几百行）</li><li>TikTok Shop 广告投放导出（近 7 天，含花费/GMV/完播率，口径与 Amazon 不同）</li><li>BX-500 毛利率与盈亏平衡口径（算盈亏平衡 ACOS，判断哪些活动在亏卖）</li></ul>
+  <div style="background:#FFF7E6;border-left:3px solid #92400E;padding:10px 12px;font-size:12px;color:#92400E;margin-top:12px">
+  <b>接入边界：</b>WorkBuddy 只读这些文件做核对与判定，不写回业务系统；改价、停播、赔付、对外承诺由人签批。要接 API 可后续做，首期用现有导出文件即可跑。</div>
+  <button class="btn-g" onclick="toggleData()" style="margin-top:10px">收起</button>
+</div>
+<div class="header" style="padding:14px 20px">
+  <h1 style="font-size:19px;margin-bottom:4px">广告 ACOS 周复盘器</h1>
+  <div class="meta">AD-01 · 旗舰 · 自述评分 13.8 · 流量与广告投放</div>
+</div>
+<div class="card" style="border:2px solid #0052D9">
+  <h2><span class="n">1</span>输入项 · 演示数据已预填（虚构案例 · 演示设定）</h2>
+  <div class="grid"><div class="fld"><label class="lbl">广告活动</label><input type="text" data-k="campaign" value="DEMO-Campaign-01"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">花费（美元）</label><input type="number" data-k="spend" value="10000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">广告销售额（美元）</label><input type="number" data-k="sales" value="40000" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">毛利率（%）</label><input type="number" data-k="margin" value="25" step="any"><div class="hint">演示设定</div></div>
+<div class="fld"><label class="lbl">高花费无转化词</label><input type="text" data-k="keywords" value="cheap,free"><div class="hint">演示设定</div></div></div>
+  <div class="actions"><button class="btn-p" onclick="run()">开始计算 / 判定</button><button class="btn-g" onclick="resetAll()">重置</button><button class="btn-g" onclick="doExport()">导出 CSV</button></div>
+</div>
+<div class="card">
+  <h2><span class="n">2</span>输出结果</h2>
+  <div class="result" id="result">填写输入项后点击「开始计算 / 判定」</div>
+  <div class="hint" style="margin-top:10px">判定逻辑（我方设计）：ACOS = 花费 ÷ 广告销售额；盈亏平衡 ACOS = 毛利率；ACOS &gt; 盈亏平衡 = 亏损，列否定词。</div>
+</div>
+<div class="card">
+  <h2><span class="n">3</span>执行闭环（页面原文 5 步）</h2>
+  <div class="result"><div class="item"><span class="k">第1步 要素校验 · 先判断报表能不能算 ACOS</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">逐项检查曝光/点击/花费/订单字段是否齐、毛利率是否提供；缺项标出影响</span></div><div class="item"><span class="k">第2步 口径归一 · 多平台并到一张复盘表</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">Amazon 与 TikTok 花费口径折算统一，按活动/搜索词两级汇总</span></div><div class="item"><span class="k">第3步 无效花费识别 · 拎出白烧的词与活动</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">花费高于阈值且订单为 0 的搜索词、ACOS 高于盈亏平衡的活动逐条列出并合计</span></div><div class="item"><span class="k">第4步 否词建议 · 生成可执行的否定清单</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">给出建议否定的精确/词组匹配词，标注上周已否但仍在花费的</span></div><div class="item"><span class="k">第5步 留证与签批 · 生成周复盘底稿</span><span class="v" style="font-weight:400;font-size:12px;max-width:55%%;text-align:right">花费结构、无效花费合计、否词建议、盈亏平衡对照一次生成，含编制审核栏</span></div></div>
+</div>
+<div class="card">
+  <h2><span class="n">4</span>业务触发与痛点（页面原文）</h2>
+  <div style="font-size:13px;color:#4E5969;margin-bottom:10px">BX-500 这周广告花费又超了，ACOS 冲到 32% 逼近毛利，老板要一份「钱到底花在哪、哪些是白烧的」的周复盘，周一晨会要讲，还得给出这周该否掉哪些词。</div>
+  <ul style="padding-left:18px;font-size:13px"><li>行业平均 CPC 约 $0.91、ACOS 逼近毛利率，约两成卖家在广告上根本看不到利润<div class="hint">依据：亚马逊广告真实成本（Autron）：行业平均 CPC 约 $0.91，约 22% 的卖家在广告上看不到利润；理想 ACOS 应低于毛利率</div></li><li>搜索词报告几百上千行，靠人筛「有花费没出单」的词，一周筛一次都嫌慢，漏一批就白烧一周预算<div class="hint">依据：亚马逊广告 2024 表现（BidX）：行业平均 ACOS 约 18.9%，CPC 同比上涨至 $0.61（+9.2%）</div></li><li>多平台各一套报表（Amazon/TikTok/Meta），口径不一，拼一张总的复盘表要半天<div class="hint">依据：电商多平台对账指南（Acenteus）：亚马逊每 14 天结算一次，结算到账金额远小于毛销售，差额是被扣的 FBA 费/佣金/广告/退款；只记到账会同时低报收入和费用，手工对账每月需 10-20 小时</div></li><li>ROAS 是滞后信号，等它掉了钱已经花完了，该盯的曝光频次和 CTR 前置指标没人天天看<div class="hint">依据：TikTok Shop 素材疲劳（MomentIQ 引 TikTok Commerce Insights）：创意疲劳占 Shop 广告表现下滑约 68%，53% 用户会主动忽略看过 2 次以上的广告，素材常 3-5 天见顶、7-10 天跳崖</div></li></ul>
+</div>
+<div class="approval"><b>人工审批边界：</b>预算调整与关键词否決由投放负责人执行（页面原文）。</div>
+<div class="src">来源：<a href="https://workbuddy-space-static.codebuddy.work/page/03xzT4SKhY3pCkk27khqr8/0/deep-dives/ad-acos-weekly-waste.html" target="_blank">腾讯场景库 · AD-01 场景引入页</a> · 演示数据均为虚构设定，不代表真实客户成果</div>
+</div>
+<script>
+function $(s){return document.querySelector(s)}
+function $$(s){return Array.from(document.querySelectorAll(s))}
+function esc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function val(k){var e=$('[data-k="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''}
+function num(k){var v=parseFloat(val(k));return isNaN(v)?0:v}
+function money(n){if(isNaN(n))return String(n);return (Math.round(n*100)/100).toLocaleString('zh-CN')}
+function pct(n){if(isNaN(n))return String(n);return (Math.round(n*10)/10)+'%'}
+function fmt(fmtType,v){
+  if(fmtType==='money')return money(v);
+  if(fmtType==='percent')return pct(v);
+  if(fmtType==='int')return String(Math.round(v));
+  if(fmtType==='table')return v;
+  if(fmtType==='list')return Array.isArray(v)?v.join('、'):String(v);
+  return String(v);
+}
+function row(k,v,cls){return '<div class="item"><span class="k">'+k+'</span><span class="v '+(cls||'')+'">'+v+'</span></div>'}
+function table(headers,rows){var h='<table><thead><tr>'+headers.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>';rows.forEach(function(r){h+='<tr class="'+(r.cls||'')+'">'+r.cells.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'});return h+'</tbody></table>'}
+function exportCSV(name,headers,rows){var csv='\ufeff'+headers.join(',')+'\n'+rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();}
+var LAST='';
+function toggleData(){var d=document.getElementById('dataPanel');if(!d)return;d.style.display=(d.style.display==='none'||d.style.display==='')?'block':'none';d.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function run(){
+  var acos=num('sales')?num('spend')/num('sales')*100:0;
+  var be=num('margin');
+  var kws=String(val('keywords')||'').split(',').filter(Boolean);
+  var html=row('ACOS',pct(acos),acos>be?'v-red':'v-green')+row('盈亏平衡ACOS',pct(be))+row('否定关键词建议',kws.join('、')||'无');
+  $('#result').innerHTML=html;LAST=html;
+}
+
+
+function doExport(){
+  var name='SCN-CROSS-AD-01_结果.csv';
+  var lines=LAST.split('\n').filter(Boolean);
+  exportCSV(name,['结果'],lines.map(function(l){return [l.replace(/<[^>]+>/g,'')]}));
+}
+function resetAll(){
+  $$('input,textarea').forEach(function(e){if(e.type==='checkbox')e.checked=false;else if(e.dataset.k)e.value=''});
+  $('#result').innerHTML='';LAST='';
+}
+run();
+</script>
+</body></html>

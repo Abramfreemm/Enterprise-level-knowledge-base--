@@ -1,0 +1,23 @@
+{
+  "id": "BD-02",
+  "title": "认证与检测报告条款符合性核对",
+  "role": "bd",
+  "role_name": "投标与方案工程师",
+  "tier": "S标准",
+  "truth": "T2+T3",
+  "score": "13.8",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "条款级覆盖比对",
+    "标准版本识别",
+    "报告页码取证",
+    "跨界取数"
+  ],
+  "hook": "证书在手上、报告在柜子里、都在有效期内 · 但招标要的那一条，恰好不在它们的覆盖范围里",
+  "slug": "cert-clause-coverage-check",
+  "has_case": false,
+  "library": "新能源与储能装备",
+  "source_url": "https://www.workbuddy.cn/space/d/PctkhQKEWecm41pCRNrKPG"
+}

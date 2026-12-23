@@ -1,0 +1,23 @@
+{
+  "id": "MD-01",
+  "title": "供应商费用返利核对",
+  "role": "md",
+  "role_name": "商品与采购（品类经理/采购）",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.5",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "合同抽取",
+    "跨系统比对",
+    "应收漏收",
+    "结算留痕"
+  ],
+  "hook": "超市向供应商收进场费海报费节庆费堆头费十几种钱 · 但没人逐条核对过合同应收和实际入账",
+  "slug": "supplier-rebate-check",
+  "has_case": true,
+  "library": "商超连锁零售场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/ce0ohSIWZFqPeGsIpv88m4"
+}

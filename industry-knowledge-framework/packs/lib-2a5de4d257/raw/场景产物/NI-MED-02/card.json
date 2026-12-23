@@ -1,0 +1,24 @@
+{
+  "card_id": "NI-MED-02",
+  "title": "注册申报资料核对器",
+  "industry": "医药健康",
+  "customer": "科伦药业",
+  "customer_industry": "制药",
+  "scene_original": "注册申报资料辅助",
+  "value_original": "",
+  "scale_original": "",
+  "quote_original": "",
+  "tool_type": "checklist",
+  "tool_logic": "任一“否”列为缺项；数据不可溯源为阻断项；最终由注册负责人签署",
+  "truth": {
+    "original": "腾讯资源包原文（客户名/行业/规模/场景/价值/金句）",
+    "design": "我方设计 · 非腾讯原文（工具判定逻辑/工作流）",
+    "demo": "虚构案例 · 演示设定（输入演示值）",
+    "source": "https://www.workbuddy.cn/space/d/ZTBBPDTIe7cwgzo8dx5R6X"
+  },
+  "outputs": [
+    "缺项清单",
+    "阻断项",
+    "签署栏"
+  ]
+}

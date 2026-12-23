@@ -1,0 +1,23 @@
+{
+  "id": "JY-02",
+  "title": "库存车毛利与库龄预警",
+  "role": "jy",
+  "role_name": "经营与库存",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "11.0",
+  "pain_v": 5,
+  "fit": 4,
+  "diff": 2,
+  "tags": [
+    "库存车毛利",
+    "库龄预警",
+    "库融利息",
+    "处置建议"
+  ],
+  "hook": "库存车停一天就烧一天利息 · 老板却算不出哪台车在亏、该先清哪台",
+  "slug": "inventory-margin-alert",
+  "has_case": true,
+  "library": "汽车流通与出行服务场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/Mf7UeWIN8dCa54nrYHGJ4P"
+}

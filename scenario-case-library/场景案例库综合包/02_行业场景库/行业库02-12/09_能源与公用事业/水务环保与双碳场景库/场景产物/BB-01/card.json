@@ -1,0 +1,23 @@
+{
+  "id": "BB-01",
+  "title": "污水厂运行日报与月报编制 —— 水量药耗泥量与达标天数一表拼齐",
+  "role": "bb",
+  "role_name": "污水运营与达标排放",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "12.0",
+  "pain_v": 4,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "运行月报",
+    "物料平衡",
+    "达标天数",
+    "集团上报"
+  ],
+  "hook": "每天的数据都在产生 · 但月底拼月报时，水量在运行手里、药耗在库房手里、泥量在处置单位手里",
+  "slug": "wwtp-monthly-report",
+  "has_case": true,
+  "library": "水务环保与双碳场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/SdLDYgQ5jWmaAaDSIQn2py"
+}

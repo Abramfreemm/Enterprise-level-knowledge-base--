@@ -1,0 +1,23 @@
+{
+  "id": "OM-01",
+  "title": "舆情监控与热点响应简报",
+  "role": "om",
+  "role_name": "舆情监测专员",
+  "tier": "F旗舰",
+  "truth": "T2+T3",
+  "score": "15.0",
+  "pain_v": 5,
+  "fit": 5,
+  "diff": 2,
+  "tags": [
+    "舆情监测",
+    "热点响应",
+    "影响评估",
+    "应对建议"
+  ],
+  "hook": "黄金窗口期只有 2 小时，但从看到预警到写出回应初稿要 6 小时 · 等领导批完，热点已经翻篇了",
+  "slug": "opinion-monitoring-response",
+  "has_case": true,
+  "library": "新闻出版与媒体场景库",
+  "source_url": "https://www.workbuddy.cn/space/d/5g3JdLa74UYSSzsn0dVJfP"
+}
