@@ -18,3 +18,6 @@ Thumbs.db
 
 # Build outputs (client release zip is produced by build_release.py)
 **/dist/
+
+# 换机迁移打包产物
+/企业Ontology开发-完整包-*.zip
