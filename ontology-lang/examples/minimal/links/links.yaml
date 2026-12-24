@@ -1,0 +1,6 @@
+- apiName: supplies
+  displayName: 供应物料
+  from: Supplier
+  to: Material
+  cardinality: many-to-many
+  description: 供应商供应某物料

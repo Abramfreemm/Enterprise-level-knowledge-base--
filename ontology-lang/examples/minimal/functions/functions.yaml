@@ -1,0 +1,13 @@
+functions:
+  - name: supplier_risk
+    version: 1.0.0
+    description: 计算供应商风险评分（示例）
+    runtime: python
+    entry: demo:supplier_risk
+    inputs:
+      - {name: supplierId, type: string}
+    outputs:
+      - {name: score, type: number}
+    determinism: deterministic
+    timeoutSeconds: 10
+    failureMode: fail-closed

@@ -1,0 +1,17 @@
+apiName: Material
+displayName: 物料
+primaryKey: materialId
+owner: 供应链部
+description: 生产所需的原材料或零部件
+properties:
+  - name: materialId
+    type: string
+    required: true
+    description: 物料编号（业务主键）
+  - name: name
+    type: string
+    required: true
+    description: 物料名称
+  - name: stockQty
+    type: decimal
+    description: 当前库存

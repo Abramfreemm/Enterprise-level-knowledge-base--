@@ -1,0 +1,7 @@
+bindings:
+  - asset: kb:demo-sop
+    target: {kind: scenario, apiName: SCN-DEMO-01}
+    role: playbook
+  - asset: kb:term-supplier
+    target: {kind: object, apiName: Supplier}
+    role: definition

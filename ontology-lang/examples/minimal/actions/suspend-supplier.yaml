@@ -1,0 +1,15 @@
+apiName: SuspendSupplier
+displayName: 暂停供应商
+description: 将供应商状态置为 suspended
+params:
+  - {name: supplierId, type: string, required: true}
+  - {name: reason, type: string, required: true}
+preconditions:
+  - "supplier.status == 'active'"
+mutations:
+  - "supplier.status = 'suspended'"
+authorization:
+  submitRoles: [supply_chain_analyst]
+  approveRoles: [supply_chain_director]
+idempotencyKey: "{supplierId}"
+audit: true

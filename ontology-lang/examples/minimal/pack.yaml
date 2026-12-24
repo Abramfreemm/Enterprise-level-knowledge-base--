@@ -1,0 +1,11 @@
+apiName: minimal-demo
+displayName: 最小本体包示例
+version: 0.1.0
+ontologyVersion: 2
+owner: 示例组
+description: 用于验证 ontology-lang 加载器的最小本体包
+dependsOn: []
+targets:
+  - object: Supplier
+    scenario: SCN-DEMO-01
+    decision: 供应商暂停与物料供应评估

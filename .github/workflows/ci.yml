@@ -6,6 +6,21 @@ on:
   pull_request:
 
 jobs:
+  ontology-lang:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ontology-lang
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependency
+        run: pip install pyyaml
+      - name: Loader tests
+        run: python -m unittest discover -s tests -v
+
   ontology-kit:
     runs-on: ubuntu-latest
     defaults:

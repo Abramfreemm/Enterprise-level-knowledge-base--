@@ -1,0 +1,7 @@
+policies:
+  - id: pol-supplier-read
+    description: 供应链分析师可读取供应商
+    effect: allow
+    subjects: ["role == supply_chain_analyst"]
+    actions: [read]
+    resources: ["Supplier"]

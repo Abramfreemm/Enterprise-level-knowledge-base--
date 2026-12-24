@@ -1,0 +1,18 @@
+apiName: Supplier
+displayName: 供应商
+primaryKey: supplierId
+owner: 供应链部
+description: 提供原材料的供应商
+properties:
+  - name: supplierId
+    type: string
+    required: true
+    description: 供应商编号（业务主键）
+  - name: name
+    type: string
+    required: true
+    description: 供应商名称
+  - name: status
+    type: enum
+    values: [active, suspended, stopped]
+    description: 供应商状态

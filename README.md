@@ -10,6 +10,7 @@
 | [`enterprise-ontology-kit/`](enterprise-ontology-kit/) | 零依赖 Python 原型：13 类对象、24 类关系、2 个 Action、5 个函数、脱敏、审计、血缘、图谱浏览器 | 运行引擎（Engine）与本体语言（Language）原型 |
 | [`industry-knowledge-framework/`](industry-knowledge-framework/) | 62 个行业包 / 515 个场景、选择-锁定-授权码、包签名、状态防篡改、Web 界面、分发构建 | 知识库内容层（Knowledge）与授权治理（Governance） |
 | [`scenario-case-library/`](scenario-case-library/) | 原始《场景案例库综合包》：场景卡、SOP、Prompt、样例数据、Skill 文档 | 内容生产流水线的输入语料 |
+| [`ontology-lang/`](ontology-lang/README.md) | v2 声明式本体语言工具包（进行中：P1-01 包加载器已完成） | 本体语言层（Language）
 
 ## 增强方案（本次新增）
 
@@ -23,6 +24,9 @@
 | [06-技术选型与风险决策](docs/06-技术选型与风险决策.md) | 存储、服务形态、LLM 边界、授权升级等关键决策及理由与风险。 |
 | [07-接口与Agent接入设计](docs/07-接口与Agent接入设计.md) | 对外 API、对象集查询、Action 生命周期、MCP 工具与 Agent 安全边界。 |
 | [00-迁移包总览](docs/00-迁移包总览.md) | 原迁移说明（保留存档）。 |
+| [08-任务拆分与每日计划](docs/08-任务拆分与每日计划.md) | 每日任务看板、状态与完成定义。 |
+| [09-开发进度总结](docs/09-开发进度总结.md) | 截至 2026-12-24 的进度、测试基线、换机指南。 |
+| [HANDOFF.md](HANDOFF.md) | 每日交接记录：当前状态、下一个任务、开工提示。 |
 
 ## 目标架构一图流
 
